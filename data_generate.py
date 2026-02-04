@@ -22,18 +22,6 @@ class DataGenerator:
         llm_weight: float = 0.7,
         bm25_weight: float = 0.3
     ):
-        """
-        Initialize DataGenerator.
-
-        Args:
-            api_key: OpenAI API key (if None, will use OPENAI_API_KEY env var)
-            model: LLM model to use
-            chunk_size: Target size for each chunk (in characters)
-            min_chunk_size: Minimum chunk size to avoid tiny chunks
-            eval_threshold: Threshold score to keep generated questions
-            llm_weight: Weight for LLM evaluation (default 0.7)
-            bm25_weight: Weight for BM25 evaluation (default 0.3)
-        """
         self.api_key = api_key or os.getenv("OPENAI_API_KEY")
         self.model = model
         self.chunk_size = chunk_size
