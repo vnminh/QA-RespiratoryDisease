@@ -1,0 +1,138 @@
+[
+  {
+    "question": "Những triệu chứng điển hình của viêm đường hô hấp trên là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng viêm đường hô hấp trên có thể bao gồm ho, sổ mũi, đau họng, và khó thở nhẹ. Những triệu chứng này có thể tự khỏi nhưng lại gây ra phiền toái đáng kể cho người bệnh.",
+    "citation": "Viêm đường hô hấp trên là một chứng bệnh thường gặp hàng năm, mắc tái diễn, nhiều lần và là một chứng bệnh chủ yếu gây giảm giờ làm và giờ học của nhóm người mắc bệnh.",
+    "source_chunk_id": 0,
+    "eval_score": 0.829
+  },
+  {
+    "question": "Nguyên nhân chính gây ra viêm đường hô hấp trên là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây ra viêm đường hô hấp trên chủ yếu là các loại virus, bên cạnh đó còn có vi khuẩn, nấm, bụi và khí độc. Các virus như Rhino, Corona, và virus hô hấp hợp bào RSV được biết đến rộng rãi.",
+    "citation": "Bằng những nghiên cứu và thử nghiệm khoa học, người ta thấy đa phần nguyên nhân gây ra viêm đường hô hấp trên là các virus.",
+    "source_chunk_id": 0,
+    "eval_score": 0.958
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa viêm đường hô hấp trên cho trẻ em?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa viêm đường hô hấp trên cho trẻ em, cần chú ý đến việc giữ ấm cho trẻ, hạn chế tiếp xúc với môi trường ô nhiễm và chú trọng vệ sinh cá nhân. Ngoài ra, cần tăng cường hệ miễn dịch cho trẻ bằng chế độ dinh dưỡng hợp lý.",
+    "citation": "Bên cạnh đối tượng là trẻ em, những người dễ mẫn cảm với viêm đường hô hấp trên bao gồm người bị bệnh bạch cầu (leukemia), suy tủy, suy giảm miễn dịch... Vì thế, ở những đối tượng này cần được chăm sóc dự phòng, đặc biệt vào mùa lạnh, mùa hanh khô.",
+    "source_chunk_id": 0,
+    "eval_score": 0.849
+  },
+  {
+    "question": "Những ai là nhóm đối tượng có nguy cơ cao mắc viêm đường hô hấp trên?",
+    "topic": "risk_group",
+    "answer": "Nhóm đối tượng có nguy cơ cao mắc viêm đường hô hấp trên bao gồm trẻ em, người bệnh bạch cầu, suy tủy, suy giảm miễn dịch sau ghép tạng, và những người điều trị ức chế miễn dịch.",
+    "citation": "Đối tượng mắc bệnh chủ yếu thường là trẻ em. Tính trên toàn thế giới, hàng năm có hàng triệu trẻ em mắc bệnh.",
+    "source_chunk_id": 0,
+    "eval_score": 0.868
+  },
+  {
+    "question": "Việc chẩn đoán viêm đường hô hấp trên được thực hiện như thế nào?",
+    "topic": "diagnosis",
+    "answer": "Chẩn đoán viêm đường hô hấp trên thường dựa trên triệu chứng lâm sàng và tiền sử bệnh, không cần xét nghiệm phức tạp trừ khi có biến chứng nghiêm trọng. Bác sĩ sẽ đánh giá tình trạng sức khỏe tổng quát của bệnh nhân.",
+    "citation": "Điều quan trọng nhất trong lâm sàng hô hấp không phải là phát hiện chính xác loại nguyên nhân nào gây bệnh mà là thẩm định cho được những biến chứng có thể xảy ra để có phương án dự phòng tốt.",
+    "source_chunk_id": 0,
+    "eval_score": 0.858
+  },
+  {
+    "question": "Các triệu chứng chính của viêm đường hô hấp trên là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng chính của viêm đường hô hấp trên bao gồm sốt cao, hắt hơi, sổ mũi, chảy mũi, ngạt mũi, tắc mũi, đau rát họng, ho, khàn tiếng, và mệt mỏi.",
+    "citation": "Những triệu chứng chủ yếu bao gồm: sốt cao, hắt hơi, sổ mũi, chảy mũi, ngạt mũi, tắc mũi, đau rát họng, ho, khàn tiếng, lạc tiếng, giọng mũi, khản đặc có khi mất tiếng, mệt mỏi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.916
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến viêm đường hô hấp trên?",
+    "topic": "cause",
+    "answer": "Viêm đường hô hấp trên có thể do virus và vi khuẩn gây ra. Một số loại vi rút như virus Rhino, Corona, và Adeno cùng với vi khuẩn như liên cầu khuẩn tan máu nhóm A thường gặp trong trường hợp này.",
+    "citation": "Có thể kể ra đây một số loại vi rút điển hình như: virus Rhino, Corona, Á cúm Parainfluenza, Adeno, virus hô hấp hợp bào RSV. Một số loại vi khuẩn cũng thường gặp trong bệnh viêm đường hô hấp trên là liên cầu khuẩn tan máu nhóm A.",
+    "source_chunk_id": 1,
+    "eval_score": 0.883
+  },
+  {
+    "question": "Làm thế nào để điều trị viêm đường hô hấp trên và cần lưu ý điều gì?",
+    "topic": "treatment",
+    "answer": "Điều trị viêm đường hô hấp trên thường là tự khỏi, nhưng cần theo dõi triệu chứng và điều trị kịp thời để tránh biến chứng. Nếu triệu chứng nặng hơn hoặc không cải thiện sau vài ngày, nên đi khám bác sĩ.",
+    "citation": "Viêm đường hô hấp trên đa phần là những bệnh tự khỏi, chỉ sau 5-6 ngày là bệnh đã bắt đầu lui dần tiến tới khỏi sau 2 tuần.",
+    "source_chunk_id": 1,
+    "eval_score": 0.854
+  },
+  {
+    "question": "Ai là những nhóm người có nguy cơ cao bị bệnh viêm đường hô hấp trên?",
+    "topic": "risk_group",
+    "answer": "Những nhóm người có nguy cơ cao bị viêm đường hô hấp trên bao gồm trẻ em dưới 1 tuổi, người già, và những người bị suy giảm miễn dịch, vì vậy cần đặc biệt chú ý chăm sóc cho các nhóm này.",
+    "citation": "...có thể nặng lên ở những đối tượng mẫn cảm như trẻ em dưới 1 tuổi, người già, người bị suy giảm miễn dịch...",
+    "source_chunk_id": 1,
+    "eval_score": 0.895
+  },
+  {
+    "question": "Tại sao cần phải điều trị kịp thời bệnh viêm đường hô hấp trên?",
+    "topic": "complication",
+    "answer": "Cần điều trị kịp thời bệnh viêm đường hô hấp trên để tránh các biến chứng như viêm phổi và biến chứng viêm đường hô hấp dưới. Việc không xử trí đúng mức có thể dẫn đến những di chứng nghiêm trọng.",
+    "citation": "Cần điều trị kịp thời và triệt để bệnh viêm đường hô hấp trên để tránh biến chứng.",
+    "source_chunk_id": 1,
+    "eval_score": 0.868
+  },
+  {
+    "question": "Nguyên nhân chính gây ra viêm đường hô hấp trên là gì?",
+    "topic": "cause",
+    "answer": "Viêm đường hô hấp trên thường chủ yếu là do virus gây ra.",
+    "citation": "Cho đến nay, bệnh viêm đường hô hấp trên đã có nhiều phương án điều trị. Nhưng vì chủ yếu là do virus gây ra nên tất cả những phương án đó đều là những phương án điều trị triệu chứng.",
+    "source_chunk_id": 2,
+    "eval_score": 0.916
+  },
+  {
+    "question": "Cách điều trị viêm đường hô hấp trên là gì?",
+    "topic": "treatment",
+    "answer": "Phương pháp điều trị chủ yếu cho viêm đường hô hấp trên là giảm đau, hạ sốt, chống viêm, và thuốc kháng histamin nhằm điều trị triệu chứng mà không có điều trị căn nguyên.",
+    "citation": "Các thuốc chủ yếu được sử dụng là thuốc giảm đau, hạ sốt, chống viêm dòng NSAID nhằm ngăn chặn sốt quá cao và tai biến co giật do sốt cao.",
+    "source_chunk_id": 2,
+    "eval_score": 0.841
+  },
+  {
+    "question": "Tại sao cần có biện pháp dự phòng đối với viêm đường hô hấp trên?",
+    "topic": "prevention",
+    "answer": "Cần có biện pháp dự phòng vì viêm đường hô hấp trên là bệnh lây, dễ lây truyền từ người bệnh sang người khỏe mạnh, nhất là ở các đối tượng nhạy cảm.",
+    "citation": "Vì đây là một bệnh lây nên hạn chế tiếp xúc trực tiếp với người bệnh là điều cần thiết.",
+    "source_chunk_id": 2,
+    "eval_score": 0.818
+  },
+  {
+    "question": "Những đối tượng nào có nguy cơ cao khi mắc viêm đường hô hấp trên?",
+    "topic": "risk_group",
+    "answer": "Trẻ em dưới 1 tuổi, người già và những người có hệ miễn dịch suy giảm là những đối tượng có nguy cơ cao khi mắc viêm đường hô hấp trên.",
+    "citation": "có thể nặng lên ở những đối tượng mẫn cảm như trẻ em dưới 1 tuổi, người già, người bị suy giảm miễn dịch.",
+    "source_chunk_id": 2,
+    "eval_score": 0.909
+  },
+  {
+    "question": "Nguyên nhân chính gây ra bệnh viêm đường hô hấp trên là gì?",
+    "topic": "cause",
+    "answer": "Bệnh viêm đường hô hấp trên chủ yếu do virus gây ra, dẫn đến các triệu chứng và tình trạng viêm tại đường hô hấp trên.",
+    "citation": "vì chủ yếu là do vi rút gây ra",
+    "source_chunk_id": 3,
+    "eval_score": 0.827
+  },
+  {
+    "question": "Có những phương pháp điều trị nào cho bệnh viêm đường hô hấp trên?",
+    "topic": "treatment",
+    "answer": "Đến nay, đã có nhiều phương án điều trị cho bệnh viêm đường hô hấp trên. Tuy nhiên, những phương án điều trị này chủ yếu tập trung vào triệu chứng, vì không có điều trị căn nguyên cho bệnh này.",
+    "citation": "đã có nhiều phương án điều trị. Nhưng vì chủ yếu là do vi rút gây ra nên tất cả những phương án đó đều là những phương án điều trị triệu chứng mà chưa có điều trị căn nguyên",
+    "source_chunk_id": 3,
+    "eval_score": 0.861
+  },
+  {
+    "question": "Làm thế nào để phòng tránh viêm đường hô hấp trên?",
+    "topic": "prevention",
+    "answer": "Để phòng tránh viêm đường hô hấp trên, cần đeo khẩu trang khi tiếp xúc với người bệnh, tránh nằm trong môi trường điều hòa quá lạnh và giữ ấm cơ thể, đặc biệt là khi ra ngoài hoặc khi ngủ.",
+    "citation": "Khi tiếp xúc với người bệnh nên đeo khẩu trang dự phòng... Giữ ấm cơ thể khi đi đường, giữ ấm cổ khi ngủ là những biện pháp... giúp ta phòng tránh khá tốt với những căn bệnh thuộc loại này.",
+    "source_chunk_id": 3,
+    "eval_score": 0.851
+  }
+]

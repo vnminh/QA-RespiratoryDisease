@@ -1,0 +1,170 @@
+[
+  {
+    "question": "Các phương pháp điều trị bệnh đường hô hấp trên và dưới có điểm gì khác biệt?",
+    "topic": "treatment",
+    "answer": "Việc phân biệt giữa bệnh đường hô hấp trên và đường hô hấp dưới là vô cùng cần thiết, bởi vì chúng có tính chất bệnh và phương pháp điều trị đặc hiệu khác nhau.",
+    "citation": "Việc phân biệt giữa bệnh đường hô hấp trên và đường hô hấp dưới là vô cùng cần thiết, bởi vì chúng có tính chất bệnh và phương pháp điều trị đặc hiệu khác nhau.",
+    "source_chunk_id": 0,
+    "eval_score": 0.715
+  },
+  {
+    "question": "Tại sao việc phân biệt giữa bệnh đường hô hấp trên và dưới lại quan trọng?",
+    "topic": "prevention",
+    "answer": "Phân biệt giữa bệnh đường hô hấp trên và dưới là rất quan trọng vì chúng có phương pháp điều trị khác nhau; điều này giúp áp dụng phương pháp điều trị đặc hiệu cho từng loại bệnh.",
+    "citation": "Việc phân biệt giữa bệnh đường hô hấp trên và đường hô hấp dưới là vô cùng cần thiết, bởi vì chúng có tính chất bệnh và phương pháp điều trị đặc hiệu khác nhau.",
+    "source_chunk_id": 0,
+    "eval_score": 0.925
+  },
+  {
+    "question": "Bệnh đường hô hấp trên có những triệu chứng gì và mức độ nghiêm trọng của chúng ra sao?",
+    "topic": "symptom",
+    "answer": "Bệnh đường hô hấp trên thường xuất hiện với các triệu chứng như chảy nước mũi, hắt hơi, nghẹt mũi và ít gây sốt, nhưng một số trường hợp vẫn có thể kèm theo sốt. Triệu chứng này thường không nghiêm trọng và kéo dài, nhưng nếu không được kiểm soát và điều trị có thể nhanh chóng trở nên nặng.",
+    "citation": "Triệu chứng của bệnh đường hô hấp trên thường không nghiêm trọng và kéo dài. Tuy nhiên, bệnh không được kiểm soát và điều trị có thể nhanh chóng trở nên nặng.",
+    "source_chunk_id": 1,
+    "eval_score": 0.906
+  },
+  {
+    "question": "Nguyên nhân phổ biến gây bệnh đường hô hấp trên là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây bệnh đường hô hấp trên chủ yếu là do virus tấn công, tuy nhiên cũng có thể do vi khuẩn như viêm họng do Streptococcus pyogenes.",
+    "citation": "Bệnh đường hô hấp trên thường phổ biến hơn là do tác nhân gây bệnh tấn công dễ dàng hơn, chủ yếu là do virus. Bệnh do vi khuẩn gây ra như viêm họng do Streptococcus pyogenes.",
+    "source_chunk_id": 1,
+    "eval_score": 0.9
+  },
+  {
+    "question": "Phương pháp điều trị cho bệnh đường hô hấp dưới có gì khác biệt so với bệnh đường hô hấp trên?",
+    "topic": "treatment",
+    "answer": "Việc điều trị bệnh đường hô hấp dưới thường yêu cầu những phương pháp chuyên biệt hơn, dựa vào nguyên nhân gây bệnh, bởi vì các bệnh này như viêm phổi, viêm phế quản có thể nghiêm trọng hơn và do virus hoặc vi khuẩn gây ra. Điều quan trọng là bác sĩ sẽ chẩn đoán chính xác để đưa ra phác đồ điều trị hiệu quả.",
+    "citation": "Do tính chất bệnh khác nhau đòi hỏi cách điều trị khác nhau nên việc phân biệt giữa bệnh đường hô hấp trên và dưới là rất quan trọng.",
+    "source_chunk_id": 1,
+    "eval_score": 0.915
+  },
+  {
+    "question": "Có những nhóm đối tượng nào có nguy cơ cao mắc bệnh đường hô hấp dưới hơn?",
+    "topic": "risk_group",
+    "answer": "Trẻ sơ sinh và trẻ nhỏ là những đối tượng có nguy cơ cao mắc bệnh đường hô hấp dưới, đặc biệt là viêm thanh quản, có thể gây ra tình trạng nguy hiểm nếu không được xử lý kịp thời.",
+    "citation": "Bệnh viêm thanh quản sẽ gây nguy hiểm đối với trẻ sơ sinh và trẻ nhỏ.",
+    "source_chunk_id": 1,
+    "eval_score": 0.89
+  },
+  {
+    "question": "Làm thế nào để nhận biết và phân biệt các bệnh đường hô hấp trên và dưới?",
+    "topic": "diagnosis",
+    "answer": "Để phân biệt giữa bệnh đường hô hấp trên và dưới, bác sĩ cần xem xét nguyên nhân gây bệnh (virus hay vi khuẩn) và triệu chứng của bệnh. Đường hô hấp trên thường có triệu chứng nhẹ hơn trong khi đường hô hấp dưới có triệu chứng nặng hơn như ho có đờm, đau ngực, và khó thở.",
+    "citation": "Dựa vào triệu chứng và thể bệnh, bác sĩ sẽ nhận định sơ bộ để xác định tác nhân gây bệnh trong đường hô hấp là do virus hay vi khuẩn.",
+    "source_chunk_id": 1,
+    "eval_score": 0.898
+  },
+  {
+    "question": "Các triệu chứng chính của bệnh đường hô hấp trên là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng chính của bệnh đường hô hấp trên thường bao gồm chảy nước mũi, hắt hơi, nghẹt mũi và có thể không gây sốt, nhưng một số trường hợp vẫn có thể kèm theo sốt.",
+    "citation": "triệu chứng như chảy nước mũi, hắt hơi, nghẹt mũi và ít gây sốt nhưng một số trường hợp vẫn có thể kèm theo sốt.",
+    "source_chunk_id": 2,
+    "eval_score": 0.841
+  },
+  {
+    "question": "Nguyên nhân phổ biến nào gây ra viêm đường hô hấp dưới ở trẻ nhỏ?",
+    "topic": "cause",
+    "answer": "Nguyên nhân phổ biến gây viêm đường hô hấp dưới ở trẻ nhỏ thường là do virus, đặc biệt là virus hợp bào hô hấp (RSV), có thể dẫn đến viêm tiểu phế quản và viêm phổi.",
+    "citation": "Một trong những tác nhân nguy hiểm gây viêm đường hô hấp dưới ở trẻ sơ sinh và trẻ nhỏ là virus hợp bào hô hấp (RSV).",
+    "source_chunk_id": 2,
+    "eval_score": 0.992
+  },
+  {
+    "question": "Các biện pháp điều trị bệnh đường hô hấp trên do virus gây ra là gì?",
+    "topic": "treatment",
+    "answer": "Đối với bệnh viêm đường hô hấp trên do virus, thường chỉ được điều trị để giảm nhẹ triệu chứng, vì hiện nay chưa có thuốc điều trị đặc hiệu cho các tác nhân này.",
+    "citation": "Nếu bệnh viêm đường hô hấp trên và dưới do virus gây ra thì thường được điều trị để giảm nhẹ triệu chứng vì hiện nay chưa có thuốc điều trị đặc hiệu.",
+    "source_chunk_id": 2,
+    "eval_score": 0.916
+  },
+  {
+    "question": "Những biện pháp nào có thể áp dụng để phòng ngừa các bệnh đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa các bệnh đường hô hấp, nên tiêm phòng các loại vắc xin như vắc-xin phòng phế cầu và vắc-xin phòng Haemophilus influenzae, đặc biệt là cho trẻ nhỏ và những người có nguy cơ cao.",
+    "citation": "Để phòng ngừa, nên tiêm phòng vắc xin, phổ biến là vắc-xin phòng phế cầu và vắc xin phòng Haemophilus influenzae.",
+    "source_chunk_id": 2,
+    "eval_score": 0.938
+  },
+  {
+    "question": "Trẻ nhỏ nào được coi là nhóm nguy cơ cao khi mắc bệnh đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Nhóm trẻ sinh non, trẻ có bệnh tim bẩm sinh hoặc bệnh phổi mạn tính được coi là nhóm nguy cơ cao khi mắc bệnh đường hô hấp, do họ dễ gặp biến chứng nghiêm trọng.",
+    "citation": "đặc biệt ở nhóm trẻ sinh non, trẻ có bệnh tim bẩm sinh hoặc bệnh phổi mạn tính.",
+    "source_chunk_id": 2,
+    "eval_score": 0.941
+  },
+  {
+    "question": "Đâu là biểu hiện của bệnh đường hô hấp trên?",
+    "topic": "symptom",
+    "answer": "Bệnh đường hô hấp trên thường mắc phải biểu hiện điển hình như viêm mũi, đau họng, ho, và ngạt mũi. Đặc biệt, ở trẻ nhỏ và người có hệ miễn dịch yếu, những triệu chứng này có thể trở nên nghiêm trọng hơn và cần được thăm khám y tế ngay.",
+    "citation": "Nhìn chung, bệnh đường hô hấp trên thường phổ biến và ít nguy hiểm hơn, tuy nhiên, mọi đối tượng, đặc biệt là trẻ nhỏ và những người có hệ miễn dịch yếu khi mắc phải sẽ phải đối mặt với nguy cơ nghiêm trọng hơn.",
+    "source_chunk_id": 3,
+    "eval_score": 0.891
+  },
+  {
+    "question": "Vi khuẩn nào là nguyên nhân phổ biến gây bệnh hô hấp và có nguy cơ cao nhất?",
+    "topic": "cause",
+    "answer": "Streptococcus pneumoniae là vi khuẩn phổ biến và nguy hiểm nhất gây ra bệnh hô hấp. Vi khuẩn này có thể dẫn đến các bệnh lý nghiêm trọng nếu bệnh nhân không được điều trị kịp thời.",
+    "citation": "Streptococcus pneumoniae là vi khuẩn phổ biến và nguy hiểm nhất gây ra bệnh hô hấp.",
+    "source_chunk_id": 3,
+    "eval_score": 0.9
+  },
+  {
+    "question": "Có những biện pháp phòng ngừa nào đối với bệnh do Streptococcus pneumoniae?",
+    "topic": "prevention",
+    "answer": "Có vắc xin chống lại vi khuẩn Streptococcus pneumoniae mà mọi người nên tiêm ngừa để giảm nguy cơ mắc bệnh và giảm thiểu biến chứng. Việc tiêm vắc xin là rất quan trọng, đặc biệt đối với các nhóm có nguy cơ cao.",
+    "citation": "Hiện nay đã có vắc xin chống lại vi khuẩn này và quan trọng là tiêm ngừa có thể giảm nguy cơ mắc bệnh và giảm biến chứng do vi khuẩn này gây ra, đặc biệt đối với những đối tượng có nguy cơ cao.",
+    "source_chunk_id": 3,
+    "eval_score": 0.912
+  },
+  {
+    "question": "Ai là nhóm có nguy cơ cao khi mắc các bệnh hô hấp?",
+    "topic": "risk_group",
+    "answer": "Trẻ nhỏ và những người có hệ miễn dịch yếu là hai nhóm đối tượng có nguy cơ cao khi mắc các bệnh hô hấp. Họ có thể phải đối mặt với biến chứng nghiêm trọng hơn so với những người trưởng thành khỏe mạnh.",
+    "citation": "các đối tượng, đặc biệt là trẻ nhỏ và những người có hệ miễn dịch yếu khi mắc phải sẽ phải đối mặt với nguy cơ nghiêm trọng hơn.",
+    "source_chunk_id": 3,
+    "eval_score": 0.963
+  },
+  {
+    "question": "Khi nào người bệnh nên tìm kiếm sự trợ giúp y tế khi có triệu chứng bệnh hô hấp?",
+    "topic": "treatment",
+    "answer": "Nếu xuất hiện các triệu chứng của bệnh đường hô hấp, người bệnh nên tới các cơ sở y tế để được thăm khám và điều trị thích hợp. Không nên tự ý điều trị tại nhà mà không có sự tư vấn của bác sĩ.",
+    "citation": "khi xuất hiện các triệu chứng cần nên tới các cơ sở y tế để được thăm khám và điều trị thích hợp.",
+    "source_chunk_id": 3,
+    "eval_score": 0.885
+  },
+  {
+    "question": "Viêm mũi dị ứng ở trẻ em có những triệu chứng gì thường gặp?",
+    "topic": "symptom",
+    "answer": "Viêm mũi dị ứng ở trẻ em thường có triệu chứng như ngứa mũi, chảy nước mũi, hắt hơi nhiều và có thể có viêm họng đi kèm. Nếu trẻ có những triệu chứng này kéo dài, bố mẹ nên đưa trẻ đi khám để nhận được sự tư vấn từ bác sĩ.",
+    "citation": "Dấu hiệu viêm mũi dị ứng ở trẻ em thường gặp.",
+    "source_chunk_id": 4,
+    "eval_score": 0.769
+  },
+  {
+    "question": "Nguyên nhân nào gây ra viêm phế quản ở trẻ em?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây ra viêm phế quản ở trẻ em có thể do nhiễm virus, vi khuẩn, hoặc do tiếp xúc với các chất gây dị ứng và ô nhiễm môi trường. Cha mẹ cần chú ý đến các yếu tố môi trường xung quanh và sức khỏe tổng thể của trẻ để phòng tránh.",
+    "citation": "Các bệnh hô hấp do ô nhiễm môi trường và cách phòng tránh hiệu quả.",
+    "source_chunk_id": 4,
+    "eval_score": 0.843
+  },
+  {
+    "question": "Cách điều trị viêm phế quản ở người lớn là gì?",
+    "topic": "treatment",
+    "answer": "Điều trị viêm phế quản ở người lớn có thể bao gồm thuốc giảm ho, thuốc kháng sinh nếu có nhiễm khuẩn, cùng với việc nghỉ ngơi và uống nhiều nước. Nếu triệu chứng nặng, người bệnh cần được thăm khám bác sĩ để được chỉ định điều trị phù hợp.",
+    "citation": "Viêm phế quản ở người lớn: Nguyên nhân và cách điều trị.",
+    "source_chunk_id": 4,
+    "eval_score": 0.797
+  },
+  {
+    "question": "Cha mẹ nên phòng ngừa viêm tiểu phế quản cho trẻ bằng cách nào?",
+    "topic": "prevention",
+    "answer": "Cha mẹ có thể phòng ngừa viêm tiểu phế quản cho trẻ bằng cách duy trì môi trường sống sạch sẽ, hạn chế tiếp xúc với khói thuốc lá và ô nhiễm không khí, cũng như đảm bảo trẻ được tiêm chủng đầy đủ theo lịch. Nếu trẻ có triệu chứng nghi ngờ, nên đưa trẻ đi khám ngay.",
+    "citation": "Các bệnh hô hấp do ô nhiễm môi trường và cách phòng tránh hiệu quả.",
+    "source_chunk_id": 4,
+    "eval_score": 0.843
+  }
+]

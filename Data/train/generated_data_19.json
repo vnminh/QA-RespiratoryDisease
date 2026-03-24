@@ -1,0 +1,130 @@
+[
+  {
+    "question": "Những triệu chứng phổ biến của bệnh cảm cúm là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của bệnh cảm cúm bao gồm: đau họng, sổ mũi, ho kéo dài, đau đầu, sốt, đau cơ. Ngoài ra, bệnh có thể kèm theo các biểu hiện liên quan đến tiêu hóa như buồn nôn, tiêu chảy, đặc biệt là ở trẻ em.",
+    "citation": "Các triệu chứng thường gặp ở người mắc bệnh cảm cúm có thể kể đến: đau họng, sổ mũi, ho kéo dài, đau đầu, sốt, đau cơ. Bệnh cũng có thể kèm theo các biểu hiện liên quan đến tiêu hóa như buồn nôn, tiêu chảy, nhất là với đối tượng trẻ em.",
+    "source_chunk_id": 0,
+    "eval_score": 0.916
+  },
+  {
+    "question": "Nguyên nhân chính gây ra bệnh cảm cúm là gì?",
+    "topic": "cause",
+    "answer": "Bệnh cảm cúm là do virus cúm (Influenza virus) gây ra, và bệnh lây từ người bệnh sang người lành thông qua giọt bắn khi ho, hắt hơi hoặc qua tiếp xúc gián tiếp.",
+    "citation": "Bệnh truyền nhiễm đường hô hấp do virus cúm (Influenza virus) gây ra. Bệnh lây từ người bệnh sang người lành thông qua tiếp xúc trực tiếp với giọt bắn khi người bệnh ho, hắt hơi hoặc gián tiếp qua tiếp xúc tay rồi đưa lên mắt, mũi, miệng.",
+    "source_chunk_id": 0,
+    "eval_score": 0.918
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh đường hô hấp khi giao mùa?",
+    "topic": "risk_group",
+    "answer": "Nhóm người có nguy cơ cao mắc bệnh đường hô hấp khi giao mùa thường là người già, trẻ nhỏ và những người có hệ miễn dịch kém.",
+    "citation": "Bệnh có thể xảy ra với bất cứ ai, thường thấy nhất ở người già, trẻ nhỏ, người có hệ miễn dịch kém.",
+    "source_chunk_id": 0,
+    "eval_score": 0.92
+  },
+  {
+    "question": "Trong trường hợp cảm cúm, khi nào người bệnh nên tìm kiếm sự chăm sóc y tế?",
+    "topic": "treatment",
+    "answer": "Người bệnh nên tìm kiếm sự chăm sóc y tế khi có các triệu chứng diễn biến nghiêm trọng như viêm tai, viêm phế quản, viêm phổi hoặc có các dấu hiệu bất thường như sốt cao kéo dài, khó thở hoặc đau ngực.",
+    "citation": "Tuy nhiên, đối với các đối tượng nguy cơ cao, bệnh có thể diễn biến nặng hơn gồm viêm tai, viêm phế quản, viêm phổi, thậm chí viêm não và tử vong.",
+    "source_chunk_id": 0,
+    "eval_score": 0.828
+  },
+  {
+    "question": "Cảm cúm có những triệu chứng gì thường gặp?",
+    "topic": "symptom",
+    "answer": "Cảm cúm có thể biểu hiện qua nhiều triệu chứng như: đau họng, sổ mũi, ho kéo dài, đau đầu, sốt, đau cơ. Ngoài ra, có thể kèm theo triệu chứng tiêu hóa như buồn nôn, tiêu chảy, đặc biệt là ở trẻ em.",
+    "citation": "Các triệu chứng thường gặp ở người mắc bệnh cảm cúm có thể kể đến: đau họng, sổ mũi, ho kéo dài, đau đầu, sốt, đau cơ. Bệnh cũng có thể kèm theo các biểu hiện liên quan đến tiêu hóa như buồn nôn, tiêu chảy, nhất là với đối tượng trẻ em.",
+    "source_chunk_id": 1,
+    "eval_score": 0.878
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến tình trạng viêm phế quản?",
+    "topic": "cause",
+    "answer": "Viêm phế quản phần lớn do các tác nhân như bụi bẩn, ô nhiễm, khói thuốc. Ngoài ra, bệnh còn có thể do sức đề kháng kém, công việc tiếp xúc với hóa chất, khói bụi hoặc bệnh trào ngược dạ dày thực quản.",
+    "citation": "Người bệnh mắc viêm phế quản phần lớn do các tác nhân đến từ bụi bẩn, ô nhiễm, khói thuốc... Ngoài ra còn có thể do sức đề kháng kém, ảnh hưởng từ công việc phải tiếp xúc với hóa chất, khói bụi, ảnh hưởng của bệnh trào ngược dạ dày thực quản gây tổn thương ống phế quản...",
+    "source_chunk_id": 1,
+    "eval_score": 0.926
+  },
+  {
+    "question": "Nguyên nhân chính gây ra viêm tiểu phế quản là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây ra viêm tiểu phế quản là do virus hợp bào (RSV).",
+    "citation": "Hầu hết các trường hợp nguyên nhân viêm tiểu phế quản là do virus hợp bào (RSV) gây ra.",
+    "source_chunk_id": 2,
+    "eval_score": 0.94
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp ở người mắc viêm phổi cấp tính?",
+    "topic": "symptom",
+    "answer": "Người mắc viêm phổi cấp tính thường biểu hiện các triệu chứng như tức ngực, khó thở, suy nhược cơ thể, mệt mỏi, sốt cao, tiết nhiều mồ hôi. Một số trường hợp còn có thể bị tiêu chảy, nôn ói khó kiểm soát.",
+    "citation": "Người mắc viêm phổi cấp tính thường biểu hiện các triệu chứng rõ ràng ngay ngày đầu nhiễm virus như: tức ngực, khó thở, suy nhược cơ thể, mệt mỏi, sốt cao, tiết nhiều mồ hôi... Một số trường hợp có thể bị tiêu chảy, nôn ói khó kiểm soát.",
+    "source_chunk_id": 2,
+    "eval_score": 0.914
+  },
+  {
+    "question": "Cách điều trị bệnh đường hô hấp thường được áp dụng là gì?",
+    "topic": "treatment",
+    "answer": "Cách điều trị bệnh đường hô hấp thường phụ thuộc vào từng bệnh lý cụ thể, mức độ nghiêm trọng và thể trạng của bệnh nhân, tuy nhiên, mục tiêu chung là điều trị các triệu chứng bệnh.",
+    "citation": "Tùy vào từng bệnh lý cụ thể, mức độ nghiêm trọng của bệnh và thể trạng của bệnh nhân mà bác sĩ sẽ có những chỉ định điều trị phù hợp. Tuy nhiên, nhìn chung, mục tiêu trong điều trị bệnh đường hô hấp thường hướng đến điều trị các triệu chứng bệnh.",
+    "source_chunk_id": 2,
+    "eval_score": 0.875
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc viêm phổi và cần cảnh giác?",
+    "topic": "risk_group",
+    "answer": "Người già và trẻ nhỏ là những đối tượng có nguy cơ cao mắc viêm phổi, vì vậy họ cần hết sức cẩn trọng và nên đi khám ngay khi có triệu chứng nghi ngờ.",
+    "citation": "Viêm phổi có thể gây nguy hiểm với người già, trẻ nhỏ, do đó các đối tượng này cần hết sức cần trọng, nên đi khám ngay khi nghi ngờ các triệu chứng bệnh.",
+    "source_chunk_id": 2,
+    "eval_score": 0.943
+  },
+  {
+    "question": "Khi nào người bệnh cần đi khám bác sĩ khi gặp phải triệu chứng bệnh hô hấp?",
+    "topic": "prevention",
+    "answer": "Người bệnh cần đi khám bác sĩ khi các triệu chứng có dấu hiệu diễn biến nặng hơn và không thuyên giảm, để được thăm khám và tư vấn về các loại thuốc cần thiết để điều trị.",
+    "citation": "Trường hợp các triệu chứng có dấu hiệu diễn biến nặng hơn, người bệnh cần đến cơ sở y tế để được thăm khám và tư vấn về các loại thuốc cần thiết để điều trị.",
+    "source_chunk_id": 2,
+    "eval_score": 0.891
+  },
+  {
+    "question": "Dấu hiệu nào cho thấy có thể bị suy hô hấp ở người lớn?",
+    "topic": "symptom",
+    "answer": "Triệu chứng chính của suy hô hấp có thể bao gồm khó thở, giảm năng lực hô hấp và chỉ số SpO2 thấp. Điều này đặc biệt rõ rệt vào ban đêm.",
+    "citation": "Hiện tượng này thường rõ rệt hơn vào ban đêm.",
+    "source_chunk_id": 3,
+    "eval_score": 0.72
+  },
+  {
+    "question": "Khi nào cần lo lắng về triệu chứng viêm phế quản ở người lớn?",
+    "topic": "symptom",
+    "answer": "Người bệnh cần lo lắng khi triệu chứng viêm phế quản không cải thiện trong vòng một tuần hoặc xuất hiện kèm theo sốt cao, khó thở nghiêm trọng.",
+    "citation": "Triệu chứng viêm phế quản ở người lớn: Khi nào cần lo lắng và đi khám?",
+    "source_chunk_id": 3,
+    "eval_score": 0.818
+  },
+  {
+    "question": "Chỉ số SpO2 bao nhiêu thì được coi là suy hô hấp?",
+    "topic": "diagnosis",
+    "answer": "Chỉ số SpO2 dưới 90% có thể được coi là dấu hiệu của suy hô hấp, tuy nhiên, cần tham khảo ý kiến bác sĩ để có chẩn đoán chính xác.",
+    "citation": "Chỉ số SpO2 bao nhiêu là suy hô hấp?",
+    "source_chunk_id": 3,
+    "eval_score": 0.844
+  },
+  {
+    "question": "Những yếu tố nào có thể làm tăng nguy cơ mắc hội chứng suy hô hấp cấp ở người lớn?",
+    "topic": "risk_group",
+    "answer": "Yếu tố nguy cơ bao gồm tuổi tác cao, có bệnh nền như bệnh tim mạch hoặc bệnh phổi mãn tính, và hệ miễn dịch suy yếu.",
+    "citation": "Hội chứng suy hô hấp cấp ở người lớn.",
+    "source_chunk_id": 3,
+    "eval_score": 0.837
+  },
+  {
+    "question": "Có phương pháp nào để điều trị triệu chứng lao phổi không?",
+    "topic": "treatment",
+    "answer": "Điều trị triệu chứng lao phổi thường bao gồm việc sử dụng thuốc kháng sinh mà bác sĩ chỉ định, kết hợp với chế độ dinh dưỡng hợp lý và nghỉ ngơi.",
+    "citation": "Triệu chứng lao phổi điển hình là gì và khi nào cần đi khám?",
+    "source_chunk_id": 3,
+    "eval_score": 0.831
+  }
+]

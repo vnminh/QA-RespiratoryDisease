@@ -1,0 +1,114 @@
+[
+  {
+    "question": "Viêm đường hô hấp là gì và có những loại nào?",
+    "topic": "diagnosis",
+    "answer": "Viêm đường hô hấp là một tình trạng bệnh lý ảnh hưởng đến các bộ phận của hệ thống hô hấp, bao gồm mũi, xoang mũi, họng, thanh quản, phế quản và phổi. Viêm đường hô hấp được chia thành hai loại chính: viêm đường hô hấp trên và viêm đường hô hấp dưới.",
+    "citation": "Viêm đường hô hấp là một tình trạng bệnh lý ảnh hưởng đến các bộ phận của hệ thống hô hấp, bao gồm mũi, xoang mũi, họng, thanh quản, phế quản và phổi. Viêm đường hô hấp thường được chia thành hai loại chính: viêm đường hô hấp trên và viêm đường hô hấp dưới.",
+    "source_chunk_id": 0,
+    "eval_score": 0.994
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp khi mắc bệnh cảm lạnh?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của cảm lạnh thường bắt đầu từ 1-2 ngày sau khi tiếp xúc với virus và có thể kéo dài từ 7-10 ngày. Các triệu chứng thông thường bao gồm nghẹt mũi, chảy nước mũi, sổ mũi, đau họng, ho, ho bạch huyết.",
+    "citation": "Triệu chứng của cảm lạnh thường bắt đầu từ 1-2 ngày sau khi tiếp xúc với virus và có thể kéo dài từ 7-10 ngày. Các triệu chứng thông thường bao gồm: Nghẹt mũi, chảy nước mũi, sổ mũi, đau họng, ho, ho bạch huyết, ...",
+    "source_chunk_id": 0,
+    "eval_score": 0.934
+  },
+  {
+    "question": "Viêm họng có thể do nguyên nhân nào gây ra và triệu chứng đi kèm là gì?",
+    "topic": "cause",
+    "answer": "Viêm họng có thể có nguồn gốc từ nhiều loại vi khuẩn như Streptococcus pyogenes, hay từ virus như cúm, Epstein-Barr và virus herpes. Triệu chứng của viêm họng bao gồm đau họng, khó nuốt, sưng hạch cổ, ho khan, khó chịu, mệt mỏi, và sốt.",
+    "citation": "Viêm họng có thể có nguồn gốc từ nhiều loại vi khuẩn, như Streptococcus pyogenes (gây viêm họng hạt), hay từ virus như virus cúm, virus Epstein-Barr (gây viêm họng do nhiễm ký sinh trùng) và virus herpes. Triệu chứng của viêm họng thường bao gồm: Đau họng, khó nuốt, sưng hạch cổ, ho khan, khó chịu và mệt mỏi, sốt.",
+    "source_chunk_id": 0,
+    "eval_score": 0.947
+  },
+  {
+    "question": "Có những biện pháp nào để phòng tránh bệnh viêm đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để phòng tránh bệnh viêm đường hô hấp, cần chú ý đến vệ sinh cá nhân, rửa tay thường xuyên, tránh tiếp xúc với người bị bệnh, và nâng cao hệ miễn dịch bằng chế độ ăn uống lành mạnh.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 0,
+    "eval_score": 0.756
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc viêm đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Nhóm người có nguy cơ cao mắc viêm đường hô hấp bao gồm trẻ em, người lớn tuổi và những người có hệ miễn dịch suy yếu.",
+    "citation": "Viêm đường hô hấp là bệnh theo mùa, bệnh thường xảy ra ở trẻ em, người lớn tuổi, có hệ miễn dịch suy yếu...",
+    "source_chunk_id": 0,
+    "eval_score": 0.883
+  },
+  {
+    "question": "Những triệu chứng của viêm họng là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của viêm họng thường bao gồm: Đau họng, khó nuốt, sưng hạch cổ, ho khan, khó chịu và mệt mỏi, sốt.",
+    "citation": "Triệu chứng của viêm họng thường bao gồm: Đau họng, khó nuốt, sưng hạch cổ, ho khan, khó chịu và mệt mỏi, sốt.",
+    "source_chunk_id": 1,
+    "eval_score": 0.948
+  },
+  {
+    "question": "Nguyên nhân nào gây ra viêm mũi dị ứng?",
+    "topic": "cause",
+    "answer": "Viêm mũi dị ứng được gây ra bởi một phản ứng dị ứng với các tác nhân như phấn hoa, bụi nhà, phấn thực phẩm, nấm mốc và một số loại thú vật.",
+    "citation": "Viêm mũi dị ứng (allergic rhinitis): Đây là dạng phổ biến nhất của viêm mũi và được gây ra bởi một phản ứng dị ứng với các dịch vụ như phấn hoa, bụi nhà, phấn thực phẩm, nấm mốc và cả một số loại thúi mại.",
+    "source_chunk_id": 1,
+    "eval_score": 0.866
+  },
+  {
+    "question": "Viêm phế quản có những triệu chứng gì đặc trưng?",
+    "topic": "symptom",
+    "answer": "Triệu chứng chung của viêm phế quản bao gồm: Ho, khó thở, tiếng rít, đau ngực, và mệt mỏi.",
+    "citation": "Triệu chứng chung của viêm phế quản bao gồm: Ho, khó thở, tiếng rít, đau ngực, mệt mỏi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.876
+  },
+  {
+    "question": "Ai là nhóm có nguy cơ cao bị viêm phổi?",
+    "topic": "risk_group",
+    "answer": "Bệnh viêm phổi có thể đặc biệt nghiêm trọng và thậm chí đe dọa tính mạng ở trẻ sơ sinh, trẻ nhỏ, và người già.",
+    "citation": "Nhiễm trùng có thể ở một hoặc cả hai phổi. Bất cứ ai ở mọi lứa tuổi đều có thể bị viêm phổi, nhưng bệnh này có thể đặc biệt nghiêm trọng và thậm chí đe dọa tính mạng ở trẻ sơ sinh, trẻ nhỏ, người già.",
+    "source_chunk_id": 1,
+    "eval_score": 0.916
+  },
+  {
+    "question": "Viêm xoang có triệu chứng nào điển hình và có ảnh hưởng đến chất lượng cuộc sống không?",
+    "topic": "symptom",
+    "answer": "Triệu chứng chung của viêm xoang bao gồm: Đau và áp lực khu vực xoang, tắc mũi, tiết nhầy, hắt hơi, ngứa mũi, và mệt mỏi. Những triệu chứng này có thể gây khó chịu và ảnh hưởng đến chất lượng cuộc sống.",
+    "citation": "Triệu chứng chung của viêm xoang bao gồm: Đau và áp lực khu vực xoang, tắc mũi, tiết nhầy, hắt hơi và ngứa mũi, mệt mỏi và khó chịu.",
+    "source_chunk_id": 1,
+    "eval_score": 0.951
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao bị viêm phổi?",
+    "topic": "risk_group",
+    "answer": "Trẻ sơ sinh, trẻ nhỏ và người già là những nhóm có nguy cơ cao bị viêm phổi, đây là bệnh có thể đặc biệt nghiêm trọng và thậm chí đe dọa tính mạng ở các nhóm này.",
+    "citation": "Bệnh này có thể đặc biệt nghiêm trọng và thậm chí đe dọa tính mạng ở trẻ sơ sinh, trẻ nhỏ, người già.",
+    "source_chunk_id": 2,
+    "eval_score": 0.862
+  },
+  {
+    "question": "Viêm phổi có thể lây lan qua những con đường nào?",
+    "topic": "cause",
+    "answer": "Viêm phổi do virus và vi khuẩn đều dễ lây lan từ người này qua người khác thông qua đường hô hấp, cụ thể là từ các giọt bắn khi tiếp xúc.",
+    "citation": "Bệnh do virus và vi khuẩn đều dễ lây lan từ người này qua người khác qua theo đường hô hấp từ các giọt bắn khi tiếp xúc.",
+    "source_chunk_id": 2,
+    "eval_score": 0.873
+  },
+  {
+    "question": "Khi nào cần đến khám bệnh nếu có triệu chứng viêm phổi?",
+    "topic": "treatment",
+    "answer": "Nếu xuất hiện các triệu chứng bất thường liên quan đến viêm đường hô hấp, bạn nên nhanh chóng đặt lịch khám để được chẩn đoán và điều trị kịp thời.",
+    "citation": "Nếu có triệu chứng bất thường và có nhu cầu đặt lịch khám sớm.",
+    "source_chunk_id": 2,
+    "eval_score": 0.874
+  },
+  {
+    "question": "Viêm phổi thường gặp ở độ tuổi nào?",
+    "topic": "diagnosis",
+    "answer": "Bất cứ ai ở mọi lứa tuổi đều có thể mắc viêm phổi, tuy nhiên đặc biệt có nguy cơ cao ở trẻ sơ sinh, trẻ nhỏ, và người già.",
+    "citation": "Bất cứ ai ở mọi lứa tuổi đều có thể bị viêm phổi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.851
+  }
+]

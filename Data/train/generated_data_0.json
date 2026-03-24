@@ -1,0 +1,162 @@
+[
+  {
+    "question": "Nguyên nhân nào gây ra bệnh hen suyễn?",
+    "topic": "cause",
+    "answer": "Nguyên nhân của hen suyễn chưa được hiểu rõ, nhưng được cho rằng do sự phối hợp giữa yếu tố di truyền và môi trường. Các dị nguyên như nhiễm khuẩn hô hấp, không khí lạnh, bụi, khói thuốc, stress, tập luyện thể lực, một số loại thuốc và thức ăn cũng có thể khởi phát cơn hen.",
+    "citation": "Nhiều chuyên gia cho rằng tác nhân gây bệnh có sự phối hợp giữa yếu tố môi trường và các yếu tố di truyền. Việc phơi nhiễm với các dị nguyên có thể khởi phát các triệu chứng của bệnh hen suyễn trên lâm sàng.",
+    "source_chunk_id": 0,
+    "eval_score": 0.959
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp ở bệnh nhân hen suyễn?",
+    "topic": "symptom",
+    "answer": "Triệu chứng hen suyễn có thể bao gồm thở nhanh, thở dốc, ho, khạc đàm, thở rít, cảm giác bóp nghẹn hoặc đau ngực, và rối loạn giấc ngủ do khó thở hay ho. Triệu chứng có thể nặng hơn khi có nhiễm trùng đường hô hấp.",
+    "citation": "Bệnh hen suyễn có các biểu hiện lâm sàng đặc trưng như: Thở nhanh, thở dốc Ho, khạc đàm, nặng hơn khi có nhiễm trùng đường hô hấp trên Thở rít, thở khò khè.",
+    "source_chunk_id": 0,
+    "eval_score": 0.931
+  },
+  {
+    "question": "Biện pháp điều trị nào có thể được sử dụng để kiểm soát bệnh hen suyễn?",
+    "topic": "treatment",
+    "answer": "Mặc dù hen suyễn không thể chữa khỏi hoàn toàn, nhưng việc tuân thủ các phương pháp điều trị, như sử dụng thuốc cắt cơn đường hít theo chỉ định của bác sĩ có thể giúp kiểm soát các triệu chứng một cách hiệu quả.",
+    "citation": "Hen suyễn là bệnh lý không thể chữa khỏi hoàn toàn nhưng việc tuân thủ điều trị giúp ích trong kiểm soát các triệu chứng của bệnh.",
+    "source_chunk_id": 0,
+    "eval_score": 0.861
+  },
+  {
+    "question": "Ai là đối tượng có nguy cơ cao mắc bệnh hen suyễn?",
+    "topic": "risk_group",
+    "answer": "Bệnh hen suyễn có thể gặp ở cả trẻ em và người lớn, và các yếu tố nguy cơ như dị ứng, phơi nhiễm với các tác nhân từ môi trường như bụi, khói thuốc lá, và một vài bệnh lý khác như trào ngược dạ dày thực quản cũng có thể làm tăng nguy cơ mắc bệnh.",
+    "citation": "Hen suyễn là bệnh lý hô hấp mãn tính có thể gặp ở cả trẻ em và người lớn.",
+    "source_chunk_id": 0,
+    "eval_score": 0.869
+  },
+  {
+    "question": "Cách phòng ngừa bệnh hen suyễn hiệu quả là gì?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh hen suyễn, người bệnh nên hạn chế tiếp xúc với các dị nguyên như bụi, khói thuốc lá, và thực hiện lối sống lành mạnh, bao gồm việc kiểm soát stress và tập luyện thể lực một cách an toàn.",
+    "citation": "Không khí lạnh Bụi, khói thuốc lá, hóa chất trong không khí... Một số loại thức ăn và nước uống cụ thể như: tôm, khoai tây chế biến sẵn, trái cây sấy khô, bia, rượu.",
+    "source_chunk_id": 0,
+    "eval_score": 0.794
+  },
+  {
+    "question": "Các triệu chứng chính của bệnh hen suyễn là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng chính của bệnh hen suyễn bao gồm thở nhanh, thở dốc, ho, khạc đàm, thở rít, thở khò khè, cảm giác bóp nghẹn hoặc đau ngực, rối loạn giấc ngủ và các triệu chứng thường xuất hiện vào ban đêm. Người bệnh cũng có thể gặp khó khăn khi thở trong cơn khủng hoảng.",
+    "citation": "Bệnh hen suyễn có các biểu hiện lâm sàng đặc trưng như: Thở nhanh, thở dốc Ho, khạc đàm, nặng hơn khi có nhiễm trùng đường hô hấp trên Thở rít, thở khò khè. Đây là dấu hiệu giúp hướng tới chẩn đoán hen suyễn ở trẻ.",
+    "source_chunk_id": 1,
+    "eval_score": 0.941
+  },
+  {
+    "question": "Những yếu tố nào có thể gây ra cơn hen suyễn ở bệnh nhân?",
+    "topic": "cause",
+    "answer": "Có nhiều yếu tố gây khởi phát cơn hen suyễn, bao gồm nhiễm khuẩn hô hấp, không khí lạnh, bụi, khói thuốc lá, mạt nhà, xúc cảm mạnh, tập luyện thể lực, một số loại thuốc và thức ăn cụ thể như tôm hay trái cây sấy khô.",
+    "citation": "Yếu tố dị nguyên gây hen rất đa dạng và khác nhau tùy theo từng bệnh nhân, bao gồm: Nhiễm khuẩn hô hấp trên do vi khuẩn, virus Không khí lạnh Bụi, khói thuốc lá, hóa chất trong không khí Mạt nhà Xúc cảm mạnh, stress Tập luyện thể lực.",
+    "source_chunk_id": 1,
+    "eval_score": 0.814
+  },
+  {
+    "question": "Các biện pháp phòng ngừa hen suyễn là gì?",
+    "topic": "prevention",
+    "answer": "Mặc dù không có biện pháp nào giúp phòng tránh hoàn toàn bệnh hen suyễn, người bệnh có thể dự phòng các cơn hen phế quản bằng cách tiêm vắc xin phòng cúm, xác định và tránh tiếp xúc với các dị nguyên khởi phát, nhận diện các dấu hiệu cảnh báo của một cơn hen, và tuân thủ điều trị.",
+    "citation": "Cần khẳng định rằng không có biện pháp nào giúp phòng tránh bệnh hen suyễn. Tuy nhiên, người mắc bệnh hoàn toàn có thể dự phòng các cơn hen phế quản bằng các cách sau: Tiêm vắc xin phòng cúm, Xác định và tránh tiếp xúc với các dị nguyên khởi phát cơn hen.",
+    "source_chunk_id": 1,
+    "eval_score": 0.873
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh hen suyễn?",
+    "topic": "risk_group",
+    "answer": "Các nhóm người có nguy cơ cao mắc bệnh hen suyễn bao gồm trẻ em trai, những người có tiền sử gia đình mắc bệnh hen suyễn, người mắc các bệnh lý dị ứng như viêm da dị ứng, viêm mũi dị ứng, người thừa cân, béo phì và những người phơi nhiễm với khói thuốc lá.",
+    "citation": "Hầu hết đều liên quan đến việc gia tăng sự tiếp xúc với các yếu tố khởi phát bệnh, bao gồm: Có người thân trong gia đình mắc bệnh, Trẻ trai có khả năng mắc hen suyễn cao hơn trẻ gái, Tiền sử dị ứng, mắc các bệnh lý như viêm da dị ứng, viêm mũi dị ứng.",
+    "source_chunk_id": 1,
+    "eval_score": 0.934
+  },
+  {
+    "question": "Khi nào người bệnh hen suyễn cần đến cơ sở y tế ngay lập tức?",
+    "topic": "complication",
+    "answer": "Người bệnh hen suyễn cần đến cơ sở y tế ngay lập tức khi các triệu chứng thở dốc, thở rít tiến triển nặng nề hơn một cách nhanh chóng, triệu chứng không giảm sau khi dùng thuốc giãn phế quản tác dụng nhanh, hoặc triệu chứng xuất hiện ngay cả khi đang nghỉ ngơi hay chỉ hoạt động nhẹ.",
+    "citation": "Người bệnh cần nhận biết được các dấu hiệu của một cơn hen phế quản nặng, đe dọa tính mạng để đến các cơ sở y tế kịp thời: Thở dốc hoặc thở rít tiến triển nặng nề hơn một cách nhanh chóng.",
+    "source_chunk_id": 1,
+    "eval_score": 0.936
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp trong bệnh hen suyễn?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của bệnh hen suyễn bao gồm ho, thở dốc và thở rít. Đây là những dấu hiệu báo trước của một cơn hen mà người bệnh nên lưu ý để có thể điều trị kịp thời.",
+    "citation": "Nhận diện các dấu hiệu báo trước của một cơn hen ho, thở dốc hay thở rít.",
+    "source_chunk_id": 2,
+    "eval_score": 0.859
+  },
+  {
+    "question": "Các yếu tố nguy cơ nào có thể làm tăng khả năng mắc bệnh hen suyễn?",
+    "topic": "risk_group",
+    "answer": "Các yếu tố nguy cơ mắc bệnh hen suyễn bao gồm tiền sử dị ứng, mắc các bệnh lý như viêm da dị ứng, viêm mũi dị ứng, thừa cân, béo phì, hút thuốc lá hoặc phơi nhiễm với khói thuốc, và các yếu tố nghề nghiệp như khói bụi và hóa chất.",
+    "citation": "Tiền sử dị ứng, mắc các bệnh lý như viêm da dị ứng, viêm mũi dị ứng Thừa cân, béo phì Hút thuốc lá hoặc phơi nhiễm với khói thuốc lá Các yếu tố liên quan đến nghề nghiệp như khói bụi, hóa chất.",
+    "source_chunk_id": 2,
+    "eval_score": 0.915
+  },
+  {
+    "question": "Những biện pháp nào có thể giúp phòng ngừa các cơn hen phế quản?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa cơn hen phế quản, người bệnh nên tiêm vaccine phòng cúm, xác định và tránh tiếp xúc với các dị nguyên khởi phát, điều trị các cơn hen phế quản càng sớm càng tốt và tuân thủ điều trị. Cũng cần chú ý khi có dấu hiệu tăng tần suất sử dụng thuốc hít cắt cơn nhanh.",
+    "citation": "Tiêm vắc xin phòng cúm Xác định và tránh tiếp xúc với các dị nguyên khởi phát cơn hen... Điều trị các cơn hen phế quản càng sớm càng tốt...",
+    "source_chunk_id": 2,
+    "eval_score": 0.868
+  },
+  {
+    "question": "Cách chẩn đoán bệnh hen suyễn được thực hiện như thế nào?",
+    "topic": "diagnosis",
+    "answer": "Chẩn đoán bệnh hen suyễn chủ yếu dựa vào tiền sử bệnh, thăm khám lâm sàng và các xét nghiệm cận lâm sàng như hô hấp ký, đo lưu lượng đỉnh và xét nghiệm miễn dịch để xác định dị nguyên gây bệnh. Xét nghiệm hô hấp ký giúp đánh giá mức độ hẹp phế quản.",
+    "citation": "Chẩn đoán hen suyễn thường phối hợp giữa, tiền sử, thăm khám lâm sàng và các xét nghiệm cận lâm sàng... Hô hấp kí: đánh giá mức độ hẹp phế quản.",
+    "source_chunk_id": 2,
+    "eval_score": 0.849
+  },
+  {
+    "question": "Các phương pháp điều trị nào được khuyến nghị cho bệnh hen suyễn?",
+    "topic": "treatment",
+    "answer": "Điều trị hen suyễn bao gồm việc nhận diện và tránh các yếu tố khởi phát cơn hen, sử dụng các loại thuốc như corticoid dạng hít, corticoid dạng uống và thuốc kháng Leukotriene. Tuy nhiên, người bệnh nên chú ý rằng thuốc corticoid dạng uống có nhiều tác dụng phụ nếu sử dụng lâu dài.",
+    "citation": "Điều trị hen suyễn bao gồm các mục tiêu sau: Nhận diện và tránh các yếu tố khởi phát cơn hen... Nhiều loại thuốc được chỉ định trong việc điều trị hen suyễn, bao gồm: Thuốc corticoid dạng hít... Thuốc corticosteroid dạng uống...",
+    "source_chunk_id": 2,
+    "eval_score": 0.873
+  },
+  {
+    "question": "Tại sao bệnh hen suyễn ở trẻ em lại khó chẩn đoán hơn so với người lớn?",
+    "topic": "diagnosis",
+    "answer": "Bệnh hen suyễn ở trẻ em khó chẩn đoán hơn do chưa có các đồng thuận và thống nhất một định nghĩa phù hợp, và triệu chứng có thể giống với các bệnh lý khác như nhiễm khuẩn đường hô hấp hoặc bệnh phổi tắc nghẽn mãn tính.",
+    "citation": "tuy nhiên hen suyễn ở trẻ không dễ để được chẩn đoán vì chưa có các đồng thuận và thống nhất một định nghĩa phù hợp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.869
+  },
+  {
+    "question": "Những triệu chứng chính của bệnh hen suyễn là gì?",
+    "topic": "symptom",
+    "answer": "Bệnh hen suyễn thường gây ra các triệu chứng hô hấp như khó thở, thở khò khè, ho và cảm giác nặng ngực. Những triệu chứng này có thể trầm trọng hơn khi tiếp xúc với các yếu tố kích thích hay dị nguyên.",
+    "citation": "\"Điều trị hen suyễn bao gồm các mục tiêu sau: Nhận diện và tránh các yếu tố khởi phát cơn hen\".",
+    "source_chunk_id": 3,
+    "eval_score": 0.758
+  },
+  {
+    "question": "Nguyên nhân gây ra bệnh hen suyễn là gì?",
+    "topic": "cause",
+    "answer": "Bệnh hen suyễn có thể do nhiều yếu tố gây ra, bao gồm dị nguyên như phấn hoa, bụi, mạt nhà, và các tác nhân khác như khói thuốc lá, ô nhiễm môi trường.",
+    "citation": "\"Nhận diện và tránh các yếu tố khởi phát cơn hen\".",
+    "source_chunk_id": 3,
+    "eval_score": 0.73
+  },
+  {
+    "question": "Các phương pháp điều trị nào thường được sử dụng cho bệnh nhân hen suyễn?",
+    "topic": "treatment",
+    "answer": "Điều trị hen suyễn bao gồm thuốc corticoid dạng hít, thuốc kháng leukotriene, thuốc chủ vận beta, và liệu pháp miễn dịch. Điều quan trọng là chọn đúng loại thuốc phù hợp với mức độ tình trạng của bệnh nhân.",
+    "citation": "\"Nhiều loại thuốc được chỉ định trong việc điều trị hen suyễn, bao gồm: Thuốc corticoid dạng hít, thuốc corticosteroid dạng uống, thuốc kháng Leukotriene, thuốc chủ vận beta tác dụng ngắn (SABAS)...\".",
+    "source_chunk_id": 3,
+    "eval_score": 0.854
+  },
+  {
+    "question": "Bệnh nhân hen suyễn cần thay đổi lối sống như thế nào để cải thiện tình trạng?",
+    "topic": "prevention",
+    "answer": "Bệnh nhân hen suyễn cần chú ý thay đổi lối sống bằng cách tránh xa các dị nguyên gây bệnh, chẳng hạn như bụi bẩn, khói thuốc và ô nhiễm môi trường. Nguyên tắc sống lành mạnh có thể giúp tăng cường hiệu quả điều trị.",
+    "citation": "\"Ngoài việc sử dụng các loại thuốc kể trên, bệnh nhân hen suyễn cần thay đổi lối sống, nghề nghiệp, tránh các dị nguyên gây bệnh để tăng hiệu quả điều trị.\"",
+    "source_chunk_id": 3,
+    "eval_score": 0.928
+  }
+]

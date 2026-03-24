@@ -1,0 +1,154 @@
+[
+  {
+    "question": "Các triệu chứng của bệnh cúm ở trẻ em là gì?",
+    "topic": "symptom",
+    "answer": "Bệnh cúm ở trẻ em thường gây ra sốt cao kéo dài từ 5 – 7 ngày, kèm theo các triệu chứng như ho, sổ mũi, mệt mỏi, và đau cơ.",
+    "citation": "Trẻ bị cúm thường sốt cao kéo dài kèm các triệu chứng ho, sổ mũi, mệt mỏi, đau cơ.",
+    "source_chunk_id": 0,
+    "eval_score": 0.946
+  },
+  {
+    "question": "Nguyên nhân gây ra bệnh cảm lạnh ở trẻ em là gì?",
+    "topic": "cause",
+    "answer": "Bệnh cảm lạnh ở trẻ em là do virus gây ra, đây là một trong các bệnh hô hấp phổ biến ở trẻ.",
+    "citation": "Cảm lạnh cũng là một trong các bệnh hô hấp ở trẻ em do virus gây ra và khá phổ biến.",
+    "source_chunk_id": 0,
+    "eval_score": 0.96
+  },
+  {
+    "question": "Phương pháp điều trị cúm cho trẻ em là gì?",
+    "topic": "treatment",
+    "answer": "Hiện tại chưa có loại thuốc nào có thể chữa dứt điểm bệnh cúm. Tuy nhiên, các thuốc kháng virus như Tamiflu (oseltamivir) có thể giúp giảm bớt triệu chứng nếu được cho trẻ uống trong 48 giờ đầu tiên.",
+    "citation": "Tuy nhiên, các thuốc kháng virus như Tamiflu (oseltamivir) có thể giúp giảm bớt triệu chứng bệnh nếu cho trẻ uống trong 48 giờ đầu tiên.",
+    "source_chunk_id": 0,
+    "eval_score": 0.847
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh cúm cho trẻ em?",
+    "topic": "prevention",
+    "answer": "Bố mẹ có thể đưa trẻ đi tiêm phòng cúm khi trẻ được 6 tháng tuổi trở lên. Vắc xin thường có hiệu lực sau 2 tuần và cần tiêm nhắc lại hàng năm để phòng ngừa các chủng virus cúm mới.",
+    "citation": "Các bậc phụ huynh có thể đưa trẻ đi tiêm phòng cúm khi trẻ được 6 tháng tuổi trở lên.",
+    "source_chunk_id": 0,
+    "eval_score": 0.851
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp khi trẻ mắc bệnh cảm lạnh?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng điển hình của bệnh cảm lạnh ở trẻ em bao gồm: hắt hơi, sổ mũi, ho, đau họng, nhức đầu và đau nhức cơ.",
+    "citation": "các triệu chứng điển hình như: hắt hơi, sổ mũi, ho, đau họng, nhức đầu, đau nhức cơ,...",
+    "source_chunk_id": 1,
+    "eval_score": 0.901
+  },
+  {
+    "question": "Nguyên nhân gây ra bệnh viêm họng liên cầu khuẩn ở trẻ em là gì?",
+    "topic": "cause",
+    "answer": "Bệnh viêm họng liên cầu khuẩn là do vi khuẩn Streptococcus pyogenes gây ra.",
+    "citation": "Viêm họng liên cầu khuẩn là bệnh nhiễm trùng ở cổ họng do vi khuẩn Streptococcus pyogenes gây ra.",
+    "source_chunk_id": 1,
+    "eval_score": 0.976
+  },
+  {
+    "question": "Cách điều trị viêm thanh khí phế quản cấp cho trẻ là gì?",
+    "topic": "treatment",
+    "answer": "Bố mẹ có thể điều trị bệnh cho trẻ bằng cách cho trẻ nghỉ ngơi, truyền dịch, và sử dụng thuốc chống viêm hoặc thuốc giảm đau không kê đơn như ibuprofen hoặc acetaminophen.",
+    "citation": "Bố mẹ có thể điều trị bệnh cho trẻ bằng cách cho trẻ nghỉ ngơi, truyền dịch, dùng thuốc chống viêm/ thuốc giảm đau không kê đơn như ibuprofen, acetaminophen.",
+    "source_chunk_id": 1,
+    "eval_score": 0.949
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh cúm ở trẻ em?",
+    "topic": "prevention",
+    "answer": "Cách phòng ngừa bệnh cúm hiệu quả là tiêm vắc xin phòng ngừa khi trẻ được 6 tháng tuổi trở lên và đưa trẻ đi tiêm nhắc lại hàng năm để phòng ngừa các chủng virus cúm mới.",
+    "citation": "Các bậc phụ huynh có thể đưa trẻ đi tiêm phòng cúm khi trẻ được 6 tháng tuổi trở lên. ... mỗi năm, bố mẹ cần đưa trẻ đi tiêm nhắc lại để phòng ngừa các chủng virus cúm mới.",
+    "source_chunk_id": 1,
+    "eval_score": 0.936
+  },
+  {
+    "question": "Những ai là nhóm có nguy cơ cao mắc bệnh viêm thanh khí phế quản?",
+    "topic": "risk_group",
+    "answer": "Trẻ em từ 3 tháng đến 5 tuổi là nhóm có nguy cơ cao mắc bệnh viêm thanh khí phế quản.",
+    "citation": "Viêm thanh khí phế quản cấp cũng là một bệnh lý phổ biến ở trẻ em, đặc biệt là trẻ ở độ tuổi từ 3 tháng đến 5 tuổi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.959
+  },
+  {
+    "question": "Triệu chứng của viêm thanh khí phế quản cấp ở trẻ em là gì?",
+    "topic": "symptom",
+    "answer": "Khi trẻ mắc viêm thanh khí phế quản cấp, triệu chứng chính bao gồm sưng thanh quản và khí quản, gây khó khăn cho không khí vào phổi, xuất hiện tiếng rít khi hít thở, và giọng nói của trẻ có thể bị khàn hơn bình thường.",
+    "citation": "Viêm thanh khí phế quản cấp cũng là một bệnh lý phổ biến ở trẻ em, đặc biệt là trẻ ở độ tuổi từ 3 tháng đến 5 tuổi. Bệnh do virus gây ra, làm sưng thanh quản và khí quản, khiến không khí không thể đi vào phổi trơn tru và tạo ra tiếng rít khi trẻ hít thở. Giọng của trẻ cũng sẽ bị khàn hơn so với bình thường khi mắc bệnh này.",
+    "source_chunk_id": 2,
+    "eval_score": 0.877
+  },
+  {
+    "question": "Nguyên nhân gây viêm phế quản ở trẻ em là gì?",
+    "topic": "cause",
+    "answer": "Viêm phế quản thường xảy ra do virus gây ra và có thể phát triển sau khi trẻ bị cảm lạnh hoặc cúm, dẫn đến tình trạng viêm của các ống thở lớn trong phổi.",
+    "citation": "Bệnh thường do virus gây ra, có thể phát triển sau khi trẻ bị cảm lạnh hoặc cúm, gây viêm các ống thở lớn trong phổi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.969
+  },
+  {
+    "question": "Bố mẹ nên điều trị viêm thanh khí phế quản cấp cho trẻ như thế nào?",
+    "topic": "treatment",
+    "answer": "Bố mẹ có thể điều trị cho trẻ bằng cách cho trẻ nghỉ ngơi, truyền dịch, và sử dụng thuốc chống viêm hoặc thuốc giảm đau không kê đơn như ibuprofen hoặc acetaminophen. Đồng thời cũng cần giữ không khí trong nhà ẩm và sạch để giúp trẻ dễ thở hơn.",
+    "citation": "Bố mẹ có thể điều trị bệnh cho trẻ bằng cách cho trẻ nghỉ ngơi, truyền dịch, dùng thuốc chống viêm/ thuốc giảm đau không kê đơn như ibuprofen, acetaminophen. Ngoài ra, bố mẹ cần lưu ý giữ không khí trong nhà ẩm, sạch để giúp trẻ dễ thở hơn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.936
+  },
+  {
+    "question": "Làm thế nào để nhận biết triệu chứng viêm phổi ở trẻ em?",
+    "topic": "diagnosis",
+    "answer": "Các triệu chứng của viêm phổi ở trẻ em gồm có sốt cao và ớn lạnh, ho, thở gấp, đau ngực (đặc biệt là khi thở), mệt mỏi, và trạng thái bơ phờ. Nếu phát hiện trẻ có các triệu chứng này, bố mẹ cần nhanh chóng đưa trẻ đến cơ sở y tế để được chẩn đoán và điều trị kịp thời.",
+    "citation": "Các triệu chứng mà trẻ thường gặp khi bị viêm phổi gồm có: sốt cao và ớn lạnh, ho, thở gấp, đau ngực (đặc biệt là khi thở), mệt mỏi, bơ phờ ... Viêm phổi là một bệnh lý hô hấp nghiêm trọng, có thể gây tử vong cho trẻ (đặc biệt là trẻ dưới 5 tuổi) nếu không được phát hiện sớm và điều trị kịp thời.",
+    "source_chunk_id": 2,
+    "eval_score": 0.883
+  },
+  {
+    "question": "Hãy cho biết nhóm đối tượng nào có nguy cơ cao mắc viêm phổi?",
+    "topic": "risk_group",
+    "answer": "Trẻ em dưới 5 tuổi đặc biệt có nguy cơ cao mắc viêm phổi, và nếu không được phát hiện và điều trị kịp thời, bệnh lý này có thể gây tử vong cho trẻ.",
+    "citation": "Viêm phổi là một bệnh lý hô hấp nghiêm trọng, có thể gây tử vong cho trẻ (đặc biệt là trẻ dưới 5 tuổi) nếu không được phát hiện sớm và điều trị kịp thời.",
+    "source_chunk_id": 2,
+    "eval_score": 0.97
+  },
+  {
+    "question": "Các triệu chứng nào cho thấy trẻ có thể bị viêm phổi?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của viêm phổi ở trẻ bao gồm ho nặng tiếng, thở nhanh, thở gắng sức, đau tức ngực, và môi tím tái. Nếu phát hiện các triệu chứng này, bố mẹ cần đưa trẻ đến cơ sở y tế để được chăm sóc kịp thời.",
+    "citation": "Ngay khi thấy trẻ có các triệu chứng như ho nặng tiếng, thở nhanh, thở gắng sức, đau tức ngực, môi tím tái... bố mẹ cần đưa trẻ đến ngay cơ sở y tế để được chăm sóc, điều trị kịp thời.",
+    "source_chunk_id": 3,
+    "eval_score": 0.901
+  },
+  {
+    "question": "Viêm phổi có thể gây nguy hiểm như thế nào cho trẻ em, đặc biệt là cho nhóm trẻ dưới 5 tuổi?",
+    "topic": "risk_group",
+    "answer": "Viêm phổi là một bệnh lý hô hấp nghiêm trọng có thể gây tử vong cho trẻ em, đặc biệt là trẻ dưới 5 tuổi, nếu không được phát hiện và điều trị kịp thời.",
+    "citation": "Viêm phổi là một bệnh lý hô hấp nghiêm trọng, có thể gây tử vong cho trẻ (đặc biệt là trẻ dưới 5 tuổi) nếu không được phát hiện sớm và điều trị kịp thời.",
+    "source_chunk_id": 3,
+    "eval_score": 0.844
+  },
+  {
+    "question": "Những biện pháp nào các bậc cha mẹ nên thực hiện khi nghi ngờ trẻ bị viêm phổi?",
+    "topic": "treatment",
+    "answer": "Khi nghi ngờ trẻ bị viêm phổi, các bậc cha mẹ nên nhanh chóng đưa trẻ đến cơ sở y tế gần nhất để được chẩn đoán và điều trị kịp thời. Điều này giúp giảm thiểu nguy cơ biến chứng và đảm bảo sức khỏe của trẻ.",
+    "citation": "Ngay khi thấy trẻ có các triệu chứng như ho nặng tiếng, thở nhanh, thở gắng sức... bố mẹ cần đưa trẻ đến ngay cơ sở y tế để được chăm sóc, điều trị kịp thời.",
+    "source_chunk_id": 3,
+    "eval_score": 0.907
+  },
+  {
+    "question": "Tại sao các thông tin về viêm phổi chỉ mang tính chất tham khảo và không thay thế cho việc chăm sóc y tế thực tế?",
+    "topic": "prevention",
+    "answer": "Các thông tin về viêm phổi chỉ mang tính chất tham khảo vì chúng không thể thay thế cho việc thăm khám, chẩn đoán hoặc điều trị y khoa. Người bệnh cần tuân theo hướng dẫn của bác sĩ để đảm bảo an toàn cho sức khỏe.",
+    "citation": "Các thông tin trên chỉ dành cho mục đích tham khảo và tra cứu, không thay thế cho việc thăm khám, chẩn đoán hoặc điều trị y khoa.",
+    "source_chunk_id": 3,
+    "eval_score": 0.888
+  },
+  {
+    "question": "Khi nào phụ huynh cần lưu ý và hành động khẩn cấp liên quan đến sức khỏe hô hấp của trẻ?",
+    "topic": "warning_sign",
+    "answer": "Phụ huynh cần hành động khẩn cấp khi trẻ xuất hiện các triệu chứng như thở gắng sức, thở nhanh, đau tức ngực, hoặc môi tím tái. Đây là những dấu hiệu nghiêm trọng có thể cho thấy trẻ đang gặp nguy hiểm về sức khỏe.",
+    "citation": "Ngay khi thấy trẻ có các triệu chứng như ho nặng tiếng, thở nhanh, thở gắng sức, đau tức ngực, môi tím tái... bố mẹ cần đưa trẻ đến ngay cơ sở y tế.",
+    "source_chunk_id": 3,
+    "eval_score": 0.892
+  }
+]

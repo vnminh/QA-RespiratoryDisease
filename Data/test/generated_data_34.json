@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Những triệu chứng chính của bệnh hen suyễn là gì?",
+    "topic": "symptom",
+    "answer": "Những triệu chứng chính của bệnh hen suyễn bao gồm thở khò khè, ho khan, tức ngực và khó thở. Đây là các dấu hiệu cho thấy đường thở bị thu hẹp do viêm nhiễm hoặc bị tắc nghẽn bởi đờm.",
+    "citation": "Khi mắc bệnh, hen suyễn gây ra một số triệu chứng như thở khò khè, ho khan, tức ngực, khó thở.",
+    "source_chunk_id": 0,
+    "eval_score": 0.958
+  },
+  {
+    "question": "Nguyên nhân chính nào dẫn đến bệnh phổi tắc nghẽn mạn tính (COPD)?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính dẫn đến bệnh phổi tắc nghẽn mạn tính (COPD) là việc tiếp xúc với khói thuốc lá, chiếm tới 8 trong 10 trường hợp mắc bệnh.",
+    "citation": "Khoảng 8 trong 10 trường hợp có liên quan đến việc tiếp xúc với khói thuốc lá.",
+    "source_chunk_id": 0,
+    "eval_score": 0.9
+  },
+  {
+    "question": "Các lựa chọn điều trị cho bệnh nhân ung thư phổi là gì?",
+    "topic": "treatment",
+    "answer": "Các lựa chọn điều trị cho bệnh nhân ung thư phổi phụ thuộc vào loại và giai đoạn ung thư cụ thể, bao gồm phẫu thuật, xạ trị, hóa trị, liệu pháp nhắm mục tiêu, liệu pháp nội tiết tố và liệu pháp miễn dịch.",
+    "citation": "Các lựa chọn điều trị ung thư phụ thuộc vào loại và giai đoạn ung thư cụ thể và các yếu tố cá nhân như tuổi tác, các tác dụng phụ có thể xảy ra và các tình trạng khác mà bạn có thể mắc phải.",
+    "source_chunk_id": 0,
+    "eval_score": 0.952
+  },
+  {
+    "question": "Những nhóm người nào có nguy cơ cao mắc bệnh hen suyễn?",
+    "topic": "risk_group",
+    "answer": "Những người có tiền sử gia đình mắc bệnh hen suyễn, dị ứng đường hô hấp hoặc bệnh hô hấp nặng ở trẻ em có nguy cơ cao mắc bệnh hen suyễn.",
+    "citation": "Những người có tiền sử gia đình mắc bệnh hen suyễn, dị ứng đường hô hấp hoặc bệnh hô hấp nặng ở trẻ em có nguy cơ cao bị bệnh hen suyễn cao.",
+    "source_chunk_id": 0,
+    "eval_score": 0.961
+  },
+  {
+    "question": "Làm thế nào để phát hiện sớm bệnh lao?",
+    "topic": "diagnosis",
+    "answer": "Phát hiện sớm bệnh lao thường thông qua các xét nghiệm xác định sự hiện diện của vi khuẩn Mycobacterium tuberculosis trong cơ thể, đặc biệt là ở những người có dấu hiệu và triệu chứng nghi ngờ.",
+    "citation": "Bệnh lao do vi khuẩn Mycobacterium tuberculosis gây ra.",
+    "source_chunk_id": 0,
+    "eval_score": 0.78
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp ở bệnh nhân ung thư phổi?",
+    "topic": "symptom",
+    "answer": "Bệnh nhân ung thư phổi thường có các triệu chứng như tức ngực, ho mạn tính, khó thở, thở khò khè, khản tiếng, khó nuốt, mệt mỏi hoặc suy nhược, sưng ở mặt hoặc cổ.",
+    "citation": "Khi nó xuất hiện, người mắc thường có các dấu hiệu như tức ngực, ho mạn tính, khó thở, thở khò khè, khản tiếng, khó nuốt, mệt mỏi hoặc suy nhược, sưng ở mặt hoặc cổ.",
+    "source_chunk_id": 1,
+    "eval_score": 0.907
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến bệnh viêm phế quản?",
+    "topic": "cause",
+    "answer": "Viêm phế quản thường phát triển khi khí quản bị kích thích hoặc viêm, thường do nhiễm trùng hoặc tiếp xúc nhiều lần với các chất gây kích ứng như khói thuốc lá hoặc ô nhiễm.",
+    "citation": "Viêm phế quản là một tình trạng phát triển khi khí quản bị kích thích hoặc viêm. Tình trạng viêm cũng có thể gây sưng đường thở.",
+    "source_chunk_id": 1,
+    "eval_score": 0.905
+  },
+  {
+    "question": "Có những phương pháp điều trị nào cho bệnh ung thư phổi?",
+    "topic": "treatment",
+    "answer": "Các lựa chọn điều trị ung thư phổi phụ thuộc vào loại và giai đoạn ung thư cụ thể, có thể bao gồm phẫu thuật, xạ trị, hóa trị, liệu pháp nhắm mục tiêu, liệu pháp nội tiết tố và liệu pháp miễn dịch.",
+    "citation": "Các lựa chọn điều trị ung thư phụ thuộc vào loại và giai đoạn ung thư cụ thể và các yếu tố cá nhân như tuổi tác, các tác dụng phụ có thể xảy ra và các tình trạng khác mà bạn có thể mắc phải.",
+    "source_chunk_id": 1,
+    "eval_score": 0.889
+  },
+  {
+    "question": "Những người nào có nguy cơ cao mắc bệnh lao?",
+    "topic": "risk_group",
+    "answer": "Những người có hệ thống miễn dịch yếu hơn sẽ có nguy cơ mắc bệnh lao cao hơn, khi vi khuẩn tấn công vào mô phổi và có khả năng lây lan, trong khi những người có hệ thống miễn dịch mạnh có thể chỉ bị bệnh lao tiềm ẩn.",
+    "citation": "Những người có hệ thống miễn dịch mạnh, bệnh biểu hiện ở dạng bệnh không hoạt động, được gọi là bệnh lao tiềm ẩn. Ở những người có hệ thống miễn dịch yếu hơn, vi khuẩn sẽ tấn công mô phổi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.853
+  },
+  {
+    "question": "Các triệu chứng nào cho thấy bệnh viêm phổi cần tìm kiếm sự chăm sóc y tế?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng cần phải chú ý ở bệnh viêm phổi bao gồm sốt, ớn lạnh, ho có đờm, khó thở, đau ngực khi thở, buồn nôn và tiêu chảy.",
+    "citation": "Các triệu chứng phổ biến của bệnh viêm phổi thường được nhắc đến như: sốt, ớn lạnh, ho có đờm, khó thở, đau ngực khi thở, buồn nôn, tiêu chảy.",
+    "source_chunk_id": 1,
+    "eval_score": 0.913
+  }
+]

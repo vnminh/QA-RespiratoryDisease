@@ -1,0 +1,146 @@
+[
+  {
+    "question": "Các triệu chứng chính của viêm họng là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng chính của viêm họng bao gồm đau, đỏ và sưng ở vùng cổ họng, đặc biệt là khi nuốt.",
+    "citation": "Viêm họng (nhiễm trùng cổ họng, viêm họng) xảy ra khi một loại vi-rút (hoặc vi khuẩn) lây nhiễm vào vùng phía sau cổ họng của bạn (hầu) gây đỏ và sưng (viêm) và có thể gây đau, đặc biệt là khi bạn nuốt.",
+    "source_chunk_id": 0,
+    "eval_score": 0.942
+  },
+  {
+    "question": "Nguyên nhân gây ra viêm họng chủ yếu là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây ra viêm họng chủ yếu là do virus, nhưng cũng có thể do vi khuẩn, đặc biệt là vi khuẩn Streptococcus pyogenes.",
+    "citation": "Hầu hết các bệnh nhiễm trùng cổ họng là do virus. Vi khuẩn cũng có thể gây nhiễm trùng cổ họng. Điều này đôi khi được gọi là viêm họng 'strep', theo tên của vi khuẩn gây ra nó - Streptococcus pyogenes.",
+    "source_chunk_id": 0,
+    "eval_score": 0.958
+  },
+  {
+    "question": "Cách điều trị viêm họng hiệu quả là gì?",
+    "topic": "treatment",
+    "answer": "Hầu hết các cơn đau họng đều không nghiêm trọng và có thể được điều trị tại nhà. Các triệu chứng thường sẽ cải thiện trong vòng 7 ngày mà không cần điều trị. Thuốc kháng sinh không hữu ích đối với hầu hết những người bị nhiễm trùng cổ họng.",
+    "citation": "Hầu hết các cơn đau họng đều không nghiêm trọng. Các triệu chứng thường sẽ cải thiện trong vòng 7 ngày và có thể được điều trị tại nhà. Thuốc kháng sinh không hữu ích đối với hầu hết những người bị nhiễm trùng cổ họng.",
+    "source_chunk_id": 0,
+    "eval_score": 0.871
+  },
+  {
+    "question": "Những nhóm người nào có nguy cơ cao mắc viêm đường hô hấp dưới?",
+    "topic": "risk_group",
+    "answer": "Trẻ nhỏ, người lớn tuổi, phụ nữ mang thai và những người có tình trạng sức khỏe lâu dài bị viêm đường hô hấp dưới có thể cần phải đi khám bác sĩ.",
+    "citation": "Hầu hết các viêm đường hô hấp trên cấp có thể được điều trị tại nhà, nhưng trẻ nhỏ, người lớn tuổi, phụ nữ mang thai hoặc những người có tình trạng sức khỏe lâu dài bị viêm đường hô hấp dưới có thể cần phải đi khám bác sĩ.",
+    "source_chunk_id": 0,
+    "eval_score": 0.953
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa viêm đường hô hấp hiệu quả?",
+    "topic": "prevention",
+    "answer": "Để giảm sự lây lan của viêm đường hô hấp, bạn nên rửa tay thường xuyên, che miệng khi ho và hắt hơi, tiêm phòng cúm hàng năm, và duy trì lối sống lành mạnh.",
+    "citation": "Bạn có thể giảm sự lây lan của viêm đường hô hấp bằng cách rửa tay, che miệng khi ho và hắt hơi. Ngoài ra, bạn cần thực hiện tiêm phòng cúm hàng năm và nên duy trì thói quen sinh hoạt lành mạnh như tập thể dục thường xuyên, bỏ thuốc lá, ăn uống điều độ và ngủ đủ giấc.",
+    "source_chunk_id": 0,
+    "eval_score": 0.891
+  },
+  {
+    "question": "Nguyên nhân nào gây ra viêm họng do S. pyogenes ở trẻ em?",
+    "topic": "cause",
+    "answer": "Viêm họng do S. pyogenes ở trẻ em chủ yếu là do nhiễm trùng vi-rút hoặc vi khuẩn, thường lây truyền qua hắt hơi hoặc ho từ người bị nhiễm, làm bắn những giọt chứa vi-rút vào không khí.",
+    "citation": "Bạn có thể bị nhiễm trùng cổ họng khi ai đó bị nhiễm vi-rút hoặc vi khuẩn hắt hơi hoặc ho, làm bắn những giọt chứa vi-rút vào không khí.",
+    "source_chunk_id": 1,
+    "eval_score": 0.889
+  },
+  {
+    "question": "Triệu chứng của cơn đau họng thường gặp là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của cơn đau họng có thể bao gồm đau họng, thường đi kèm với các triệu chứng của bệnh nhiễm trùng đường hô hấp khác như cảm lạnh hoặc cúm. Đau họng rất phổ biến, đặc biệt là ở trẻ em và thanh thiếu niên.",
+    "citation": "Đau họng thường là triệu chứng của một bệnh nhiễm trùng đường hô hấp khác, chẳng hạn như cảm lạnh hoặc cúm.",
+    "source_chunk_id": 1,
+    "eval_score": 0.916
+  },
+  {
+    "question": "Phương pháp điều trị cơn đau họng tại nhà là gì?",
+    "topic": "treatment",
+    "answer": "Cơn đau họng thường sẽ tự khỏi trong vòng 7 ngày mà không cần điều trị. Nếu cần, có thể sử dụng các phương pháp điều trị tại nhà như thuốc giảm đau, hạ sốt và giữ ẩm cho cổ họng.",
+    "citation": "Hầu hết các cơn đau họng đều không nghiêm trọng. Các triệu chứng thường sẽ cải thiện trong vòng 7 ngày và có thể được điều trị tại nhà.",
+    "source_chunk_id": 1,
+    "eval_score": 0.908
+  },
+  {
+    "question": "Có những biện pháp phòng ngừa nào có thể giúp tránh bị cúm?",
+    "topic": "prevention",
+    "answer": "Cúm có thể được ngăn ngừa bằng cách tiêm phòng hàng năm và thực hành vệ sinh tốt, chẳng hạn như thường xuyên rửa tay và duy trì lối sống lành mạnh.",
+    "citation": "Cúm có thể được ngăn ngừa bằng cách tiêm phòng hàng năm cũng như thực hành vệ sinh tốt, chẳng hạn như thường xuyên rửa tay.",
+    "source_chunk_id": 1,
+    "eval_score": 0.887
+  },
+  {
+    "question": "Viêm xoang là gì và nguyên nhân gây ra tình trạng này?",
+    "topic": "cause",
+    "answer": "Viêm xoang là tình trạng nhiễm trùng các xoang, những khoảng trống nhỏ chứa đầy không khí trong xương phía sau trán, quanh mũi, mắt và dưới má. Các hốc xoang bị nhiễm vi-rút hoặc vi khuẩn sẽ bị viêm và tạo ra nhiều chất nhầy hơn bình thường.",
+    "citation": "Viêm xoang là tình trạng nhiễm trùng các xoang, những khoảng trống nhỏ chứa đầy không khí trong xương phía sau trán, quanh mũi, mắt và dưới má. Khi các xoang bị nhiễm vi-rút hoặc vi khuẩn, màng xoang sẽ bị viêm và tạo ra nhiều chất nhầy hơn bình thường.",
+    "source_chunk_id": 2,
+    "eval_score": 0.94
+  },
+  {
+    "question": "Các triệu chứng chính của viêm phế quản là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng chính của viêm phế quản bao gồm ho, viêm niêm mạc đường thở, và tăng tiết chất nhầy. Cơ thể cố gắng loại bỏ chất nhầy bằng cách ho.",
+    "citation": "Khi bị nhiễm trùng, niêm mạc đường thở bị kích thích và sưng lên (viêm) và tiết ra nhiều chất nhầy hơn bình thường. Theo đó, cơ thể bạn cố gắng loại bỏ chất nhầy bằng cách ho.",
+    "source_chunk_id": 2,
+    "eval_score": 0.914
+  },
+  {
+    "question": "Phương pháp điều trị nào được khuyến nghị cho viêm xoang?",
+    "topic": "treatment",
+    "answer": "Đối với viêm xoang, hầu hết các triệu chứng sẽ tự khỏi, tuy nhiên bạn nên tham khảo ý kiến của bác sĩ để có phương pháp điều trị và sử dụng thuốc phù hợp.",
+    "citation": "Hầu hết các bệnh nhiễm trùng xoang là do vi-rút gây ra, vì vậy thuốc kháng sinh sẽ không mang đến hiệu quả điều trị. Vì vậy, hãy tham khảo ý kiến của bác sĩ để có phương pháp điều trị và sử dụng thuốc phù hợp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.877
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa nhiễm trùng đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để ngăn ngừa nhiễm trùng đường hô hấp, bạn nên tránh tiếp xúc gần với người bệnh, lau sạch các đồ vật mà bạn thường chạm vào, che miệng và mũi khi ho, và ở nhà nếu bạn bị bệnh.",
+    "citation": "Các cách tốt nhất để ngăn ngừa sự lây lan của bệnh nhiễm trùng đường hô hấp do vi khuẩn là: Tránh tiếp xúc gần với người bệnh, Lau sạch đồ vật: điều khiển từ xa, điện thoại, tay nắm cửa, bề mặt, Che miệng và mũi (đặc biệt là khi ho),  Ở nhà nếu bạn bị bệnh.",
+    "source_chunk_id": 2,
+    "eval_score": 0.908
+  },
+  {
+    "question": "Những đối tượng nào có nguy cơ cao mắc viêm phổi?",
+    "topic": "risk_group",
+    "answer": "Viêm phổi có thể đặc biệt nghiêm trọng và thậm chí đe dọa tính mạng ở trẻ sơ sinh, trẻ nhỏ, người già, và những người mắc các bệnh có thể làm suy yếu hệ thống miễn dịch như hen suyễn hoặc tiểu đường.",
+    "citation": "Bệnh này có thể đặc biệt nghiêm trọng và thậm chí đe dọa tính mạng ở trẻ sơ sinh, trẻ nhỏ, người già và những người mắc các bệnh khác có thể khiến phổi hoặc hệ thống miễn dịch bị suy yếu.",
+    "source_chunk_id": 2,
+    "eval_score": 0.935
+  },
+  {
+    "question": "Những biện pháp nào có thể thực hiện để ngăn ngừa sự lây lan của bệnh nhiễm trùng đường hô hấp do vi khuẩn?",
+    "topic": "prevention",
+    "answer": "Để ngăn ngừa sự lây lan của bệnh nhiễm trùng đường hô hấp do vi khuẩn, mọi người nên tránh tiếp xúc gần với người bệnh, lau sạch đồ vật như điều khiển từ xa, điện thoại, tay nắm cửa và bề mặt. Ngoài ra, che miệng và mũi khi ho, ở nhà nếu bạn bị bệnh cũng rất quan trọng. Tiêm vắc-xin cúm hằng năm và xây dựng chế độ sinh hoạt, ăn uống hợp lý để tăng cường sức đề kháng cũng là những biện pháp phòng ngừa hiệu quả.",
+    "citation": "Các cách tốt nhất để ngăn ngừa sự lây lan của bệnh nhiễm trùng đường hô hấp do vi khuẩn là: Tránh tiếp xúc gần với người bệnh, Lau sạch đồ vật, Che miệng và mũi (đặc biệt là khi ho), Ở nhà nếu bạn bị bệnh.",
+    "source_chunk_id": 3,
+    "eval_score": 0.892
+  },
+  {
+    "question": "Tại sao việc tiêm vắc-xin cúm hàng năm lại quan trọng trong việc phòng ngừa bệnh hô hấp?",
+    "topic": "prevention",
+    "answer": "Tiêm vắc-xin cúm hàng năm là một phần quan trọng trong việc phòng ngừa bệnh hô hấp bởi vì vắc-xin giúp tăng cường khả năng miễn dịch của cơ thể đối với virus gây bệnh cúm. Điều này giúp giảm nguy cơ nhiễm bệnh và đồng thời hạn chế sự lây lan của virus giữa cộng đồng. Việc tiêm vắc-xin cũng góp phần bảo vệ không chỉ bản thân mà còn cả những người xung quanh, đặc biệt là trẻ nhỏ và người già.",
+    "citation": "Ngoài ra, bạn nên thực hiện tiêm vắc-xin cúm hằng năm.",
+    "source_chunk_id": 3,
+    "eval_score": 0.81
+  },
+  {
+    "question": "Làm thế nào để tăng cường sức đề kháng nhằm phòng ngừa bệnh nhiễm trùng đường hô hấp?",
+    "topic": "treatment",
+    "answer": "Để tăng cường sức đề kháng, bạn nên xây dựng chế độ sinh hoạt hợp lý, bao gồm ăn uống đầy đủ dinh dưỡng, tập thể dục thường xuyên và nghỉ ngơi hợp lý. Một sức đề kháng tốt sẽ giúp cơ thể chống lại các tác nhân gây bệnh hiệu quả hơn. Ngoài ra, việc duy trì thói quen vệ sinh cá nhân tốt cũng góp phần quan trọng trong việc ngăn ngừa sự tấn công của virus và vi khuẩn.",
+    "citation": "Ngoài ra, bạn nên thực hiện tiêm vắc-xin cúm hằng năm, xây dựng chế độ sinh hoạt, ăn uống hợp lý để tăng cường sức đề kháng.",
+    "source_chunk_id": 3,
+    "eval_score": 0.809
+  },
+  {
+    "question": "Ai là nhóm đối tượng có nguy cơ cao mắc bệnh nhiễm trùng đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Mặc dù đoạn văn không nêu rõ nhóm đối tượng có nguy cơ cao, nhưng thường thì trẻ nhỏ, người già và những người có hệ miễn dịch yếu sẽ có nguy cơ mắc bệnh nhiễm trùng đường hô hấp cao hơn. Những nhóm này cần có chế độ chăm sóc và phòng ngừa đặc biệt để giảm thiểu nguy cơ nhiễm bệnh.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 3,
+    "eval_score": 0.761
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Những triệu chứng nào thường gặp ở bệnh viêm phổi?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp ở bệnh viêm phổi bao gồm ho, khạc đờm, đau ngực và khó thở, có thể kèm theo sốt.",
+    "citation": "Hầu hết các bệnh lý hô hấp đều có biểu hiện ho, khạc đờm, đau ngực hoặc khó thở.",
+    "source_chunk_id": 0,
+    "eval_score": 0.896
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến bệnh hen phế quản?",
+    "topic": "cause",
+    "answer": "Bệnh hen phế quản thường gặp ở người trẻ tuổi và có thể có xuất hiện triệu chứng khi tiếp xúc với dị nguyên hoặc thay đổi thời tiết.",
+    "citation": "Hen phế quản thường hay gặp ở người trẻ tuổi, các biểu hiện ho, khó thở thường xuất hiện khi bệnh nhân tiếp xúc dị nguyên hoặc thay đổi thời tiết.",
+    "source_chunk_id": 0,
+    "eval_score": 0.801
+  },
+  {
+    "question": "Các biện pháp điều trị viêm phổi là gì?",
+    "topic": "treatment",
+    "answer": "Để điều trị viêm phổi, cần thực hiện điều trị sớm và triệt để nhằm tránh nhiễm trùng lan xuống phế quản phổi. Tái khám sau điều trị là rất quan trọng để đảm bảo bệnh đã được chữa khỏi.",
+    "citation": "Do đó, khi bị viêm nhiễm đường hô hấp trên, cần điều trị sớm và triệt để tránh nhiễm trùng lan xuống phế quản phổi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.735
+  },
+  {
+    "question": "Có những cách nào để phòng ngừa các bệnh về đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Cách phòng ngừa các bệnh về hô hấp bao gồm nâng cao sức đề kháng bằng cách tiêm phòng cúm hằng năm.",
+    "citation": "Cách phòng ngừa các bệnh về hô hấp – Nâng cao sức đề kháng bằng cách tiêm phòng (chích ngừa) cúm hằng năm.",
+    "source_chunk_id": 0,
+    "eval_score": 0.849
+  },
+  {
+    "question": "Những ai có nguy cơ mắc bệnh lý hô hấp cao hơn?",
+    "topic": "risk_group",
+    "answer": "Nhóm đối tượng có nguy cơ mắc bệnh lý hô hấp cao hơn là trẻ nhỏ dưới 3 tuổi và người già, cùng với những người có bệnh mũi, xoang hoặc khuyết tật về phổi.",
+    "citation": "Viêm phế quản cấp là bệnh rất thường gặp ở Việt Nam, hầu như bất cứ người nào cũng đều đã một hoặc nhiều lần bị viêm phế quản cấp, bệnh thường gặp ở trẻ nhỏ dưới 3 tuổi hoặc người già, những người có bệnh mũi, xoang hoặc khuyết tật về phổi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.881
+  },
+  {
+    "question": "Các triệu chứng phổ biến của bệnh giãn phế quản là gì?",
+    "topic": "symptom",
+    "answer": "Bệnh nhân giãn phế quản thường có triệu chứng ho, khó thở kéo dài nhiều năm, ho khạc đờm nhiều, và đôi khi có ho máu.",
+    "citation": "Các bệnh nhân giãn phế quản thường có ho, khó thở xuất hiện nhiều năm, tuy nhiên, bệnh nhân thường có ho, khạc đờm nhiều, có thể có từng đợt ho máu.",
+    "source_chunk_id": 1,
+    "eval_score": 0.92
+  },
+  {
+    "question": "Nguyên nhân nào có thể dẫn đến bệnh đường hô hấp như giãn phế quản?",
+    "topic": "cause",
+    "answer": "Nguyên nhân thường không được nêu rõ trong tóm tắt, nhưng bệnh lý đường hô hấp có thể phát sinh từ các yếu tố như viêm nhiễm, đặc biệt là viêm nhiễm đường hô hấp trên.",
+    "citation": "Do đó, khi bị viêm nhiễm đường hô hấp trên, cần điều trị sớm và triệt để tránh nhiễm trùng lan xuống phế quản phổi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.724
+  },
+  {
+    "question": "Các biện pháp điều trị cho bệnh nhân mắc các bệnh lý đường hô hấp là gì?",
+    "topic": "treatment",
+    "answer": "Bệnh nhân cần điều trị sớm và triệt để các bệnh hô hấp, đồng thời tuân thủ lịch tái khám và uống thuốc đúng thời gian được chỉ định để đảm bảo bệnh được trị triệt để.",
+    "citation": "Khi điều trị nên uống thuốc đúng thời gian được chỉ định để bảo đảm bệnh được trị triệt để.",
+    "source_chunk_id": 1,
+    "eval_score": 0.867
+  },
+  {
+    "question": "Có những cách nào để phòng ngừa các bệnh đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Cách phòng ngừa bao gồm tiêm phòng cúm hàng năm, ăn uống đầy đủ chất dinh dưỡng, vệ sinh răng miệng, tập thể dục thường xuyên, và tránh nhiễm lạnh đột ngột.",
+    "citation": "Cách phòng ngừa các bệnh về hô hấp – Nâng cao sức đề kháng bằng cách tiêm phòng (chích ngừa) cúm hằng năm. Nhất là trẻ em và người trên 65 tuổi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.855
+  },
+  {
+    "question": "Ai là những đối tượng có nguy cơ cao mắc các bệnh lý đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những nhóm có nguy cơ cao bao gồm trẻ em, người trên 65 tuổi, và những người mắc bệnh phổi tắc nghẽn mạn tính, bệnh tim, đái tháo đường, bệnh gan hoặc suy giảm miễn dịch.",
+    "citation": "Nhất là trẻ em và người trên 65 tuổi, những người mắc bệnh phổi tắc nghẽn mạn tính, bệnh tim, đái tháo đường, bệnh gan hoặc suy giảm miễn dịch.",
+    "source_chunk_id": 1,
+    "eval_score": 0.903
+  },
+  {
+    "question": "Có những biện pháp nào để phòng ngừa lây nhiễm COVID-19 liên quan đến việc sử dụng khẩu trang?",
+    "topic": "prevention",
+    "answer": "Đeo khẩu trang đúng cách là một biện pháp quan trọng để phòng ngừa lây nhiễm COVID-19.",
+    "citation": "ĐEO KHẨU TRANG ĐÚNG CÁCH ĐỂ PHÒNG LÂY NHIỄM COVID-19",
+    "source_chunk_id": 2,
+    "eval_score": 0.742
+  }
+]

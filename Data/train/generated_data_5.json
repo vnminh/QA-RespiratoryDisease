@@ -1,0 +1,162 @@
+[
+  {
+    "question": "Triệu chứng nào điển hình của bệnh phổi tắc nghẽn mãn tính (COPD)?",
+    "topic": "symptom",
+    "answer": "Bệnh phổi tắc nghẽn mãn tính (COPD) gây khó thở do đường thở bị hẹp lại. Triệu chứng chính bao gồm khó thở, có thể dẫn đến suy giảm hô hấp và hạn chế khả năng hoạt động hàng ngày, do đó làm giảm chất lượng cuộc sống của bệnh nhân.",
+    "citation": "Bệnh phổi tắc nghẽn mãn tính (COPD) là bệnh hô hấp gây khó thở vì đường thở bị hẹp lại so với bình thường. Phổi tắc nghẽn mãn tính có thể gây ra tình trạng suy giảm hô hấp, hạn chế khả năng hoạt động hàng ngày, làm giảm chất lượng cuộc sống.",
+    "source_chunk_id": 0,
+    "eval_score": 0.855
+  },
+  {
+    "question": "Nguyên nhân nào là chính gây ra bệnh phổi tắc nghẽn mãn tính?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây ra bệnh phổi tắc nghẽn mãn tính là do tình trạng tổn thương hoặc tắc nghẽn tại các mô phổi, xảy ra khi hít phải các chất kích thích có hại như khói thuốc, bụi bẩn, và ô nhiễm môi trường trong thời gian dài.",
+    "citation": "Tình trạng tổn thương hoặc tắc nghẽn tại các mô phổi gây ra tình trạng phổi tắc nghẽn mãn tính. Các tổn thương này xảy ra khi bạn thường xuyên hít phải các chất kích thích có hại trong thời gian dài.",
+    "source_chunk_id": 0,
+    "eval_score": 0.866
+  },
+  {
+    "question": "Bệnh phổi tắc nghẽn mãn tính thường gặp ở nhóm đối tượng nào?",
+    "topic": "risk_group",
+    "answer": "Bệnh phổi tắc nghẽn mãn tính thường gặp ở người trưởng thành và tỷ lệ mắc bệnh này tăng theo tuổi tác. Nó rất hiếm gặp ở trẻ nhỏ. Tỷ lệ hiện mắc cao hơn ở phụ nữ, nhưng tỷ lệ tử vong là tương tự ở cả hai giới.",
+    "citation": "Bệnh thường gặp ở người trưởng thành, tỷ lệ tăng theo tuổi và rất ít gặp ở trẻ nhỏ. Tỷ lệ hiện mắc cao hơn ở phụ nữ, nhưng tổng tử vong tương tự ở cả hai giới tính.",
+    "source_chunk_id": 0,
+    "eval_score": 0.927
+  },
+  {
+    "question": "Có những biện pháp nào để phòng ngừa bệnh phổi tắc nghẽn mãn tính?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh phổi tắc nghẽn mãn tính, người dân nên tránh hút thuốc lá và hít phải khói thuốc, đồng thời hạn chế tiếp xúc với ô nhiễm môi trường và bụi bặm. Việc duy trì môi trường sống trong sạch và hạn chế tiếp xúc với các chất kích thích độc hại cũng rất quan trọng.",
+    "citation": "COPD đang gia tăng trên toàn thế giới do sự gia tăng hút thuốc ở các nước đang phát triển, giảm tỷ lệ tử vong do các bệnh truyền nhiễm, và việc sử dụng rộng rãi nhiên liệu sinh học.",
+    "source_chunk_id": 0,
+    "eval_score": 0.868
+  },
+  {
+    "question": "Bệnh phổi tắc nghẽn mãn tính có thể gây ra những biến chứng gì?",
+    "topic": "complication",
+    "answer": "Bệnh phổi tắc nghẽn mãn tính có thể gây ra suy giảm hô hấp nghiêm trọng, ảnh hưởng tới khả năng hoạt động hàng ngày và làm giảm chất lượng sống của bệnh nhân. Trong trường hợp nghiêm trọng, bệnh có thể dẫn tới tử vong.",
+    "citation": "Bệnh phổi tắc nghẽn mãn tính có thể gây ra tình trạng suy giảm hô hấp, hạn chế khả năng hoạt động hàng ngày, làm giảm chất lượng cuộc sống.",
+    "source_chunk_id": 0,
+    "eval_score": 0.859
+  },
+  {
+    "question": "Nguyên nhân chính gây ra bệnh phổi tắc nghẽn mãn tính là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây ra bệnh phổi tắc nghẽn mãn tính là do tình trạng tổn thương hoặc tắc nghẽn tại các mô phổi, thường xảy ra khi hít phải các chất kích thích có hại lâu dài, điển hình là hút thuốc lá và khói thuốc lá.",
+    "citation": "Các tổn thương này xảy ra khi bạn thường xuyên hít phải các chất kích thích có hại trong thời gian dài. Và bất cứ đối tượng nào cũng có nguy cơ mắc bệnh kể cả trẻ em hay người lớn.",
+    "source_chunk_id": 1,
+    "eval_score": 0.865
+  },
+  {
+    "question": "Những triệu chứng phổ biến nào của bệnh phổi tắc nghẽn mãn tính thường gặp?",
+    "topic": "symptom",
+    "answer": "Những triệu chứng phổ biến của bệnh phổi tắc nghẽn mãn tính bao gồm ho mãn tính, ho có đờm (màu trắng, vàng xám, xanh lá cây), khó thở, thở khò khè, cảm giác thắt chặt ở ngực, mệt mỏi và sốt nhẹ.",
+    "citation": "Bệnh phổi tắc nghẽn mãn tính gây ra những tác động, dấu hiệu trực tiếp ở hệ thống hô hấp, cụ thể là: Tình trạng ho mãn tính, kéo dài. Ho có đờm, đờm có màu trắng, màu vàng xám, màu xanh lá cây... Khó thở, thở gấp sức, thở gấp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.856
+  },
+  {
+    "question": "Cách điều trị bệnh phổi tắc nghẽn mãn tính là gì?",
+    "topic": "treatment",
+    "answer": "Cách điều trị bệnh phổi tắc nghẽn mãn tính là cần đi khám sớm khi có biểu hiện triệu chứng để được chẩn đoán và điều trị kịp thời. Tại bệnh viện, người bệnh sẽ được thực hiện các xét nghiệm và chẩn đoán cận lâm sàng như xét nghiệm chức năng phổi, chụp X-quang hay CT scan ngực.",
+    "citation": "Khi bắt đầu thấy những triệu chứng kể trên dù ở trẻ em hay người lớn cần đi khám sớm nhất có thể để được chẩn đoán chính xác tình trạng sức khỏe của bản thân.",
+    "source_chunk_id": 1,
+    "eval_score": 0.872
+  },
+  {
+    "question": "Những biến chứng nguy hiểm nào có thể xảy ra nếu bệnh phổi tắc nghẽn mãn tính không được điều trị kịp thời?",
+    "topic": "complication",
+    "answer": "Nếu không được điều trị sớm, bệnh phổi tắc nghẽn mãn tính có thể gây ra biến chứng nghiêm trọng như rối loạn nhịp tim, suy tim, tăng huyết áp và nhiễm trùng hô hấp thường xuyên.",
+    "citation": "Bệnh phổi tắc nghẽn mãn tính nếu không được điều trị sớm và dứt điểm sẽ gây ra nhiều biến chứng cực kỳ nguy hiểm.",
+    "source_chunk_id": 1,
+    "eval_score": 0.968
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh phổi tắc nghẽn mãn tính?",
+    "topic": "risk_group",
+    "answer": "Nhóm người có nguy cơ cao mắc bệnh phổi tắc nghẽn mãn tính bao gồm những người từ 65-74 tuổi, có tiền sử bệnh hô hấp, người có tiền sử hút thuốc hoặc sống trong môi trường có khói thuốc lá.",
+    "citation": "Các yếu tố kết hợp sau khiến khả năng mắc phổi tắc nghẽn mãn tính càng cao là người trong độ tuổi từ 65-74, có tiền sử bệnh hen hay các bệnh hô hấp khác, người có tiền sử hút thuốc hoặc hít nhiều khói thuốc trước đây.",
+    "source_chunk_id": 1,
+    "eval_score": 0.947
+  },
+  {
+    "question": "Bệnh phổi tắc nghẽn mãn tính có những triệu chứng gì?",
+    "topic": "symptom",
+    "answer": "Người bệnh phổi tắc nghẽn mãn tính thường có các triệu chứng như khó thở, nhịp tim nhanh và các triệu chứng của cảm lạnh hoặc cúm thường xuyên.",
+    "citation": "...người bệnh phổi tắc nghẽn mãn tính sẽ bị nhịp tim nhanh, gây rối loạn nhịp tim, dẫn đến suy tim... người bệnh sẽ có triệu chứng bị cảm lạnh thường xuyên, cúm hoặc viêm phổi nặng mà không thể chữa khỏi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.793
+  },
+  {
+    "question": "Những biến chứng nào có thể xảy ra khi mắc bệnh phổi tắc nghẽn mãn tính?",
+    "topic": "complication",
+    "answer": "Các biến chứng của bệnh phổi tắc nghẽn mãn tính bao gồm các bệnh về tim như nhịp tim nhanh, bệnh cao huyết áp và nhiễm trùng hô hấp.",
+    "citation": "Một số biến chứng bao gồm: Các bệnh về tim: Khi ở giai đoạn nặng... Bệnh cao huyết áp... Nhiễm trùng hô hấp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.827
+  },
+  {
+    "question": "Phương pháp điều trị nào được khuyến nghị cho bệnh phổi tắc nghẽn mãn tính?",
+    "topic": "treatment",
+    "answer": "Phương pháp điều trị cho bệnh phổi tắc nghẽn mãn tính bao gồm sử dụng thuốc giãn phế quản, thuốc long đờm, tiêm vaccine phòng ngừa, liệu pháp oxy và phẫu thuật ghép phổi trong trường hợp nặng.",
+    "citation": "...có nhiều phương pháp để điều trị, phòng ngừa bệnh phát triển... Sử dụng thuốc: Các loại thuốc giãn phế quản, long đờm... Vaccine phòng ngừa... Phẫu thuật: Là phương pháp điều trị cuối cùng.",
+    "source_chunk_id": 2,
+    "eval_score": 0.912
+  },
+  {
+    "question": "Người bệnh phổi tắc nghẽn mãn tính nên có những biện pháp phòng ngừa nào?",
+    "topic": "prevention",
+    "answer": "Người bệnh cần bỏ thuốc lá, giữ môi trường sống trong sạch, tập thể dục đều đặn, và tiêm phòng cúm hàng năm, tiêm phòng phế cầu mỗi 5 năm.",
+    "citation": "Bệnh nhân phổi tắc nghẽn mãn tính cần đến khám bác sĩ... Bỏ thuốc lá, thuốc lào;... luyện tập thể dục, ăn uống đầy đủ chất dinh dưỡng. Hàng năm cần tiêm phòng cúm, 5 năm 1 lần tiêm phòng phế cầu.",
+    "source_chunk_id": 2,
+    "eval_score": 0.918
+  },
+  {
+    "question": "Khi nào người bệnh phổi tắc nghẽn mãn tính cần đi khám bác sĩ?",
+    "topic": "risk_group",
+    "answer": "Người bệnh cần đến bác sĩ ngay khi có dấu hiệu khó thở tăng hoặc sốt, đặc biệt là khi triệu chứng bệnh nặng hơn.",
+    "citation": "Khi thấy biểu hiện khó thở tăng, hoặc sốt cần phải đến ngay các cơ sở y tế để khám bệnh.",
+    "source_chunk_id": 2,
+    "eval_score": 0.864
+  },
+  {
+    "question": "Biểu hiện nào cho thấy cần phải đến cơ sở y tế ngay lập tức?",
+    "topic": "symptom",
+    "answer": "Khi thấy biểu hiện khó thở tăng hoặc sốt, người bệnh cần đến ngay các cơ sở y tế để khám bệnh.",
+    "citation": "Khi thấy biểu hiện khó thở tăng, hoặc sốt cần phải đến ngay các cơ sở y tế để khám bệnh.",
+    "source_chunk_id": 3,
+    "eval_score": 0.854
+  },
+  {
+    "question": "Bệnh viện nào chuyên khám và điều trị các bệnh lý hô hấp, bao gồm cả bệnh phổi tắc nghẽn mãn tính?",
+    "topic": "treatment",
+    "answer": "Bệnh viện Đa khoa Quốc tế Vinmec là địa chỉ thăm khám, phòng ngừa và điều trị nhiều bệnh lý hô hấp, trong đó có bệnh phổi tắc nghẽn mãn tính.",
+    "citation": "Bệnh viện Đa khoa Quốc tế Vinmec là địa chỉ thăm khám, phòng ngừa và điều trị nhiều bệnh lý hô hấp, trong đó có bệnh phổi tắc nghẽn mãn tính.",
+    "source_chunk_id": 3,
+    "eval_score": 0.961
+  },
+  {
+    "question": "Ai là những người có nguy cơ cao mắc bệnh phổi tắc nghẽn mãn tính?",
+    "topic": "risk_group",
+    "answer": "Những người thường xuyên hút thuốc lá hoặc có tiền sử mắc bệnh phổi tắc nghẽn mãn tính là những nhóm có nguy cơ cao mắc căn bệnh này.",
+    "citation": "đặc biệt hữu ích với những người bệnh thường xuyên hút và tiếp xúc với thuốc lá hoặc có tiền sử mắc bệnh phổi tắc nghẽn mãn tính.",
+    "source_chunk_id": 3,
+    "eval_score": 0.866
+  },
+  {
+    "question": "Vinmec cung cấp những dịch vụ gì để nâng cao chất lượng chăm sóc sức khỏe?",
+    "topic": "prevention",
+    "answer": "Vinmec hiện triển khai các dịch vụ y tế tiện ích như gói tầm soát ung thư phổi, nhằm nâng cao chất lượng dịch vụ và chăm sóc sức khỏe toàn diện.",
+    "citation": "Để nâng cao chất lượng dịch vụ cũng như phục vụ yêu cầu chăm sóc sức khỏe toàn diện, hiện nay Vinmec còn triển khai các dịch vụ y tế tiện ích đi kèm như gói tầm soát ung thư phổi.",
+    "source_chunk_id": 3,
+    "eval_score": 0.829
+  },
+  {
+    "question": "Làm thế nào để đặt lịch khám tại bệnh viện Vinmec?",
+    "topic": "diagnosis",
+    "answer": "Người bệnh có thể đặt lịch khám tại bệnh viện Vinmec bằng cách gọi số HOTLINE hoặc đặt lịch trực tiếp qua ứng dụng MyVinmec.",
+    "citation": "Để đặt lịch khám tại viện, Quý khách vui lòng bấm số HOTLINE hoặc đặt lịch trực tiếp TẠI ĐÂY . Tải và đặt lịch khám tự động trên ứng dụng MyVinmec.",
+    "source_chunk_id": 3,
+    "eval_score": 0.93
+  }
+]

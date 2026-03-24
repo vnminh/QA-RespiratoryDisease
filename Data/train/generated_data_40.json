@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Nguyên nhân chính gây ra viêm đường hô hấp trên là gì?",
+    "topic": "nguyên nhân",
+    "answer": "Viêm đường hô hấp trên chủ yếu do sự xâm lấn trực tiếp của các virus hoặc vi khuẩn vào niêm mạc của đường hô hấp trên. Các tác nhân này cần phải vượt qua hàng rào vật lý và miễn dịch của cơ thể để gây bệnh.",
+    "citation": "Viêm đường hô hấp trên nhìn chung có nguyên nhân từ sự xâm lấn trực tiếp của các virus hoặc vi khuẩn vào niêm mạc của đường hô hấp trên.",
+    "source_chunk_id": 0,
+    "eval_score": 0.97
+  },
+  {
+    "question": "Việc điều trị viêm đường hô hấp trên thường được thực hiện như thế nào?",
+    "topic": "điều trị",
+    "answer": "Thông tin chi tiết về các biện pháp điều trị cụ thể không được cung cấp trong đoạn văn. Tuy nhiên, điều trị viêm đường hô hấp trên thường bao gồm việc sử dụng thuốc giảm triệu chứng, nghỉ ngơi và cung cấp đủ nước cho cơ thể.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 0,
+    "eval_score": 0.7
+  },
+  {
+    "question": "Các triệu chứng nào phổ biến nhất của viêm đường hô hấp trên?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp của viêm đường hô hấp trên bao gồm: nghẹt mũi, chảy nước mũi, hắt hơi, đau rát họng, đau khi nuốt, ho, mệt mỏi, đau đầu, đau mỏi cơ khớp, và sốt cao.",
+    "citation": "Các triệu chứng thường gặp của nhiễm trùng hô hấp trên bao gồm: Nghẹt mũi, Chảy nước mũi, Hắt hơi, Đau rát họng, Đau khi nuốt, Ho, Mệt mỏi, đau đầu, đau mỏi cơ khớp, sốt cao.",
+    "source_chunk_id": 1,
+    "eval_score": 0.893
+  },
+  {
+    "question": "Có những cơ chế nào giúp các tác nhân gây bệnh xâm nhập vào cơ thể?",
+    "topic": "cause",
+    "answer": "Các virus và vi khuẩn có thể sản sinh ra các chất độc để điều chỉnh hệ thống phòng ngự của cơ thể hoặc biến đổi hình dạng, cấu trúc protein bao bọc bên ngoài để tránh bị phát hiện bởi hệ miễn dịch, điều này góp phần giúp chúng xâm nhập vào cơ thể.",
+    "citation": "Chúng có thể sản sinh ra các chất độc để điều chỉnh hệ thống phòng ngự của cơ thể, hoặc biến đổi hình dạng, cấu trúc protein bao bọc bên ngoài để tránh bị phát hiện bởi hệ miễn dịch.",
+    "source_chunk_id": 1,
+    "eval_score": 0.843
+  },
+  {
+    "question": "Cần làm gì để phòng ngừa mắc viêm đường hô hấp trên?",
+    "topic": "prevention",
+    "answer": "Một số biện pháp phòng ngừa bao gồm ngừng hút thuốc, giảm stress, cung cấp dinh dưỡng đầy đủ và cân bằng, tập thể dục thường xuyên, và cho trẻ bú sữa mẹ để tăng cường hệ miễn dịch.",
+    "citation": "Có một số biện pháp được sử dụng để ngăn ngừa mắc viêm đường hô hấp trên. Ngừng hút thuốc, giảm stress, cung cấp dinh dưỡng đầy đủ và cân bằng, tập thể dục thường xuyên là các biện pháp tăng cường hệ miễn dịch và giảm nguy cơ mắc bệnh.",
+    "source_chunk_id": 1,
+    "eval_score": 0.922
+  },
+  {
+    "question": "Ai là nhóm đối tượng có nguy cơ cao mắc viêm đường hô hấp trên?",
+    "topic": "risk_group",
+    "answer": "Các yếu tố nguy cơ dẫn đến nhiễm trùng đường hô hấp trên bao gồm: tiếp xúc với người bệnh, không rửa tay sau khi tiếp xúc, tiếp xúc với trẻ em ở trường học hoặc nơi làm việc, hút thuốc hoặc hút thuốc thụ động, và những người có hệ miễn dịch bị suy yếu.",
+    "citation": "Các yếu tố nguy cơ dẫn đến nhiễm trùng đường hô hấp trên bao gồm: Tiếp xúc với người bệnh, Không rửa tay sau khi tiếp xúc với người bệnh, Tiếp xúc với trẻ em ở trường học, hoặc một nhóm người ở nơi làm việc, du lịch... Hút thuốc hoặc hút thuốc thụ động.",
+    "source_chunk_id": 1,
+    "eval_score": 0.931
+  },
+  {
+    "question": "Cần nhận biết dấu hiệu nào để đánh giá tình trạng viêm đường hô hấp trên có nghiêm trọng hay không?",
+    "topic": "complication",
+    "answer": "Nếu triệu chứng của viêm đường hô hấp trên kéo dài hơn 14 ngày hoặc có dấu hiệu khó thở, đau vùng xoang, hoặc triệu chứng nặng hơn thì cần tìm kiếm sự tư vấn y tế ngay lập tức, vì điều này có thể gợi ý đến các bệnh lý nghiêm trọng hơn như viêm phổi hay viêm phế quản.",
+    "citation": "Các triệu chứng của nhiễm trùng đường hô hấp trên thường kéo dài từ 3 đến 14 ngày, nếu dài hơn có thể gợi ý đến các bệnh khác như viêm dị ứng, viêm phổi, viêm phế quản.",
+    "source_chunk_id": 1,
+    "eval_score": 0.893
+  },
+  {
+    "question": "Các yếu tố nào được coi là nguy cơ gây nhiễm trùng đường hô hấp trên?",
+    "topic": "risk_group",
+    "answer": "Các yếu tố nguy cơ bao gồm tiếp xúc với người bệnh, không rửa tay sau khi tiếp xúc, tiếp xúc với trẻ em ở trường học hoặc nhóm người tại nơi làm việc, hút thuốc hoặc hút thuốc thụ động, tình trạng suy yếu miễn dịch, và có bất thường về giải phẫu hoặc sinh lý đường hô hấp.",
+    "citation": "Các yếu tố nguy cơ dẫn đến nhiễm trùng đường hô hấp trên bao gồm: Tiếp xúc với người bệnh, Không rửa tay sau khi tiếp xúc với người bệnh, Tiếp xúc với trẻ em ở trường học, hoặc một nhóm người ở nơi làm việc, du lịch..., Hút thuốc hoặc hút thuốc thụ động, Các trường suy yếu miễn dịch như bệnh nhân có HIV, ghép tạng, sử dụng corticoid dài ngày, Những bệnh nhân có bất thường về giải phẫu, sinh lý đường hô hấp như chấn thương vùng mặt, chấn thương đường hô hấp trên, polyp mũi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.942
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh viêm đường hô hấp trên?",
+    "topic": "prevention",
+    "answer": "Có một số biện pháp phòng ngừa bao gồm ngừng hút thuốc, giảm stress, cung cấp dinh dưỡng đầy đủ, tập thể dục thường xuyên, rửa tay thường xuyên, và tránh tiếp xúc với người bệnh. Tiêm vắc xin cúm cũng được khuyến cáo cho một số đối tượng có nguy cơ cao.",
+    "citation": "Có một số biện pháp được sử dụng để ngăn ngừa mắc viêm đường hô hấp trên. Ngừng hút thuốc, giảm stress, cung cấp dinh dưỡng đầy đủ và cân bằng, tập thể dục thường xuyên là các biện pháp tăng cường hệ miễn dịch và giảm nguy cơ mắc bệnh. Rửa tay thường xuyên, đặc biệt trong mùa lạnh hoặc khi tiếp xúc với người bệnh, Tránh tiếp xúc với người bệnh trong thời kỳ ủ bệnh, phát bệnh và khỏi bệnh. Tiêm vắc xin phòng cúm được khuyến cáo cho một số đối tượng như người già, người có bệnh mạn tính, nhân viên y tế có nguy cơ tiếp xúc cao.",
+    "source_chunk_id": 2,
+    "eval_score": 0.935
+  },
+  {
+    "question": "Triệu chứng nào thường gặp trong bệnh viêm đường hô hấp trên?",
+    "topic": "symptom",
+    "answer": "Triệu chứng thường gặp bao gồm sưng và đỏ niêm mạc mũi và họng, phì đại amidan, và các hạch bạch huyết ở cổ và đầu có thể bị sưng. Ngoài ra, có thể xuất hiện triệu chứng đỏ mắt liên quan đến viêm xoang.",
+    "citation": "Khi thăm khám lâm sàng, bác sĩ sẽ đánh giá mức độ sưng và đỏ niêm mạc mũi và họng, đánh giá mức độ phì đại của amidan và các hạch bạch huyết xung quanh cổ và đầu, mức độ đỏ mắt liên quan đến viêm xoang.",
+    "source_chunk_id": 2,
+    "eval_score": 0.919
+  },
+  {
+    "question": "Những phương pháp điều trị nào có thể áp dụng đối với bệnh viêm đường hô hấp trên?",
+    "topic": "treatment",
+    "answer": "Đối với viêm đường hô hấp trên do virus, bệnh nhân thường tự điều trị tại nhà với các thuốc giảm triệu chứng như paracetamol, ibuprofen, thuốc kháng histamin, hoặc thuốc giảm ho. Nghỉ ngơi và bổ sung nước là rất quan trọng.",
+    "citation": "Người bệnh có thể tự điều trị triệu chứng ở nhà mà không cần thăm khám bác sĩ hoặc sử dụng thuốc. Nghỉ ngơi là một bước quan trọng trong điều trị nhiễm trùng hô hấp trên. Cần uống nước nhiều để bù lại lượng nước mất đi do chảy nước mũi, sốt và ăn uống kém do viêm đường hô hấp trên.",
+    "source_chunk_id": 2,
+    "eval_score": 0.877
+  },
+  {
+    "question": "Cách nào bác sĩ chẩn đoán bệnh viêm đường hô hấp trên?",
+    "topic": "diagnosis",
+    "answer": "Chẩn đoán bệnh viêm đường hô hấp trên thường dựa vào đánh giá triệu chứng, thăm khám lâm sàng, và có thể bao gồm một số xét nghiệm để phân biệt với các bệnh khác có triệu chứng tương tự.",
+    "citation": "Thường thì việc chẩn đoán viêm đường hô hấp trên được thực hiện dựa trên đánh giá về triệu chứng, thăm khám lâm sàng, và đôi khi là một số xét nghiệm.",
+    "source_chunk_id": 2,
+    "eval_score": 0.954
+  },
+  {
+    "question": "Nguyên nhân nào khiến cần sử dụng kháng sinh trong điều trị nhiễm khuẩn đường hô hấp trên?",
+    "topic": "cause",
+    "answer": "Kháng sinh được sử dụng trong một số trường hợp nhiễm trùng đường hô hấp trên liên quan đến vi khuẩn.",
+    "citation": "Kháng sinh được sử dụng trong một số trường hợp nhiễm trùng đường hô hấp trên liên quan đến vi khuẩn.",
+    "source_chunk_id": 3,
+    "eval_score": 0.903
+  },
+  {
+    "question": "Các loại thuốc nào thường được kê đơn để điều trị triệu chứng của các vấn đề hô hấp trên?",
+    "topic": "treatment",
+    "answer": "Các thuốc điều trị triệu chứng bao gồm Paracetamol, ibuprofen, thuốc kháng histamin, thuốc điều trị ho như dextromethorphan, guaifenesin, codein, cũng như steroid như dexamethasone và prednisolone.",
+    "citation": "Một số các thuốc điều trị triệu chứng: Paracetamol, ibuprofen: thuốc hạ sốt Các thuốc kháng histamin để giảm tiết và nghẹt mũi Thuốc điều trị ho như dextromethorphan, guaifenesin, codein Steroids như dexamethasone, prednisolone.",
+    "source_chunk_id": 3,
+    "eval_score": 0.854
+  },
+  {
+    "question": "Tại sao việc sử dụng kháng sinh cần phải thận trọng?",
+    "topic": "complication",
+    "answer": "Việc sử dụng kháng sinh cần thận trọng vì chúng có thể gây ra tác dụng không mong muốn và thúc đẩy đề kháng kháng sinh cũng như nhiễm khuẩn thứ phát.",
+    "citation": "... việc sử dụng kháng sinh liên quan đến một số tác dụng không mong muốn và có thể thúc đẩy đề kháng kháng sinh và nhiễm khuẩn thứ phát, nên kháng sinh cần được sử dụng thận trọng theo chỉ định của bác sĩ.",
+    "source_chunk_id": 3,
+    "eval_score": 0.928
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "question": "Tình trạng viêm phế quản có triệu chứng gì đặc trưng?",
+    "topic": "symptom",
+    "answer": "Người bệnh viêm phế quản thường có triệu chứng ho và khạc đờm.",
+    "citation": "Khi bị mắc viêm phế quản, người bệnh thường ho, khạc đờm.",
+    "source_chunk_id": 0,
+    "eval_score": 0.897
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến bệnh viêm phế quản cấp tính?",
+    "topic": "cause",
+    "answer": "Bệnh viêm phế quản cấp tính chủ yếu do vi- rút gây ra, bên cạnh đó cũng có thể do nhiễm trùng vi khuẩn hoặc tiếp xúc với các chất gây kích thích như khói thuốc và ô nhiễm không khí.",
+    "citation": "Nguyên nhân chính gây nên bệnh viêm phế quản cấp tính thường là do vi- rút, bệnh còn có thể xảy ra do nhiễm trùng vi khuẩn hoặc tiếp xúc nhiều với các chất gây kích thích phổi, ví dụ như khói thuốc, bụi, ô nhiễm không khí.",
+    "source_chunk_id": 0,
+    "eval_score": 0.93
+  },
+  {
+    "question": "Viêm phế quản mãn tính có mức độ nghiêm trọng như thế nào khi so với viêm phế quản cấp tính?",
+    "topic": "complication",
+    "answer": "Viêm phế quản mãn tính có mức độ nghiêm trọng hơn rất nhiều so với viêm phế quản cấp tính, và có thể kéo dài hàng tháng hoặc nhiều năm.",
+    "citation": "Viêm phế quản mãn tính có cấp độ nghiêm trọng hơn nhiều so với viêm phế quản cấp tính.",
+    "source_chunk_id": 0,
+    "eval_score": 0.899
+  },
+  {
+    "question": "Những ai là nhóm người có nguy cơ cao mắc bệnh viêm phế quản mãn tính?",
+    "topic": "risk_group",
+    "answer": "Nhóm người có nguy cơ cao mắc viêm phế quản mãn tính thường là những người làm nghề tiếp xúc với các chất kích thích phổi như công nhân xây dựng, thợ mỏ than, và những người nghiện thuốc lá.",
+    "citation": "Những đối tượng có nguy cơ cao mắc phải viêm phế quản mãn tính là những người thường xuyên phải tiếp xúc với các chất kích thích phổi do nghề nghiệp (như công nhân xây dựng, thợ mỏ than, công nhân kim loại,..), và những người nghiện hút thuốc lá.",
+    "source_chunk_id": 0,
+    "eval_score": 0.936
+  },
+  {
+    "question": "Việc bảo vệ sức khỏe phổi nên thực hiện như thế nào để phòng ngừa viêm phế quản?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa viêm phế quản, cần tránh xa khói thuốc lá và ô nhiễm không khí, đồng thời đảm bảo môi trường làm việc an toàn cho những người làm việc trong các ngành nghề tiếp xúc với chất kích thích.",
+    "citation": "Khói thuốc lá là yếu tố nguy cơ hàng đầu làm phát triển viêm phế quản.",
+    "source_chunk_id": 0,
+    "eval_score": 0.868
+  },
+  {
+    "question": "Nguyên nhân nào gây ra bệnh viêm phế quản cấp tính?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây nên bệnh viêm phế quản cấp tính thường là do vi rút. Bệnh cũng có thể xảy ra do nhiễm trùng vi khuẩn hoặc tiếp xúc với các chất gây kích thích phổi như khói thuốc, bụi, ô nhiễm không khí.",
+    "citation": "Nguyên nhân chính gây nên bệnh viêm phế quản cấp tính thường là do vi- rút, bệnh còn có thể xảy ra do nhiễm trùng vi khuẩn hoặc tiếp xúc nhiều với các chất gây kích thích phổi, ví dụ như khói thuốc, bụi, ô nhiễm không khí.",
+    "source_chunk_id": 1,
+    "eval_score": 0.957
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp ở bệnh nhân viêm phế quản?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp ở người bị mắc viêm phế quản bao gồm: ho, khạc đờm (có thể có màu trắng, vàng hoặc xanh lá cây), mệt mỏi, sốt, ớn lạnh, khó thở hoặc tức ngực.",
+    "citation": "Các dấu hiệu và triệu chứng thường thấy ở những người bị mắc viêm phế quản bao gồm: Ho, Khạc đờm, có thể là màu trắng, màu vàng hoặc xanh lá cây (hiếm thấy), ho có thể kèm theo máu. Mệt mỏi, Sốt, ớn lạnh, Khó thở hoặc tức ngực.",
+    "source_chunk_id": 1,
+    "eval_score": 0.919
+  },
+  {
+    "question": "Khi nào bệnh nhân nên đến khám bác sĩ về viêm phế quản?",
+    "topic": "treatment",
+    "answer": "Bệnh nhân nên đến khám bác sĩ nếu có cơn ho kéo dài hơn 3 tuần hoặc xuất hiện các dấu hiệu như khó ngủ, sốt cao hơn 38 độ C, ho có đờm nhầy lẫn máu, hoặc khó thở, tức ngực.",
+    "citation": "Bạn nên tới khám bác sĩ nếu những cơn ho kéo dài hơn 3 tuần. Bạn nên đi khám bác sĩ nếu xuất hiện bất kỳ dấu hiệu nào dưới đây: Ho kéo dài hơn 3 tuần, Khó ngủ, Sốt cao hơn 38 độ C, Ho có đờm nhầy lẫn máu, Khó thở, tức ngực.",
+    "source_chunk_id": 1,
+    "eval_score": 0.913
+  },
+  {
+    "question": "Ai là những đối tượng có nguy cơ cao mắc bệnh viêm phế quản mãn tính?",
+    "topic": "risk_group",
+    "answer": "Những đối tượng có nguy cơ cao mắc viêm phế quản mãn tính bao gồm những người thường xuyên tiếp xúc với các chất kích thích phổi do nghề nghiệp như công nhân xây dựng, thợ mỏ than, công nhân kim loại, và những người nghiện hút thuốc lá.",
+    "citation": "Những đối tượng có nguy cơ cao mắc phải viêm phế quản mãn tính là những người thường xuyên phải tiếp xúc với các chất kích thích phổi do nghề nghiệp (như công nhân xây dựng, thợ mỏ than, công nhân kim loại,..), và những người nghiện hút thuốc lá.",
+    "source_chunk_id": 1,
+    "eval_score": 0.951
+  },
+  {
+    "question": "Phương pháp nào được sử dụng để chẩn đoán viêm phế quản cấp tính?",
+    "topic": "diagnosis",
+    "answer": "Chẩn đoán viêm phế quản cấp tính có thể được thực hiện thông qua việc xem xét các triệu chứng và khám sức khỏe, bao gồm việc sử dụng ống nghe để nghe âm thanh thở, chụp X-quang phổi và xét nghiệm đờm.",
+    "citation": "Có thể chẩn đoán được viêm phế quản cấp tính thông qua việc xem xét mức độ phát triển của các triệu chứng và khám sức khỏe. Bác sĩ sẽ sử dụng ống nghe để nghe âm thanh thở của người bệnh, từ đó có thể phát hiện ra các âm thanh bất thường khác ở trong phổi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.952
+  },
+  {
+    "question": "Những triệu chứng nào cho thấy cần đi khám bác sĩ khi bị ho?",
+    "topic": "symptom",
+    "answer": "Bạn nên tới khám bác sĩ nếu những triệu chứng sau xuất hiện: Ho kéo dài hơn 3 tuần, khó ngủ, sốt cao hơn 38 độ C, ho có đờm nhầy lẫn máu, khó thở, tức ngực.",
+    "citation": "Bạn nên đi khám bác sĩ nếu xuất hiện bất kỳ dấu hiệu nào dưới đây: Ho kéo dài hơn 3 tuần, Khó ngủ, Sốt cao hơn 38 độ C, Ho có đờm nhầy lẫn máu, Khó thở, tức ngực.",
+    "source_chunk_id": 2,
+    "eval_score": 0.888
+  },
+  {
+    "question": "Viêm phế quản cấp tính thường được chẩn đoán như thế nào?",
+    "topic": "diagnosis",
+    "answer": "Chẩn đoán viêm phế quản cấp tính được thực hiện thông qua xem xét mức độ phát triển của các triệu chứng và khám sức khỏe. Bác sĩ sẽ sử dụng ống nghe để nghe âm thanh thở của người bệnh và có thể làm thêm các xét nghiệm như chụp X-quang phổi và đo phế dung.",
+    "citation": "Có thể chẩn đoán được viêm phế quản cấp tính thông qua việc xem xét mức độ phát triển của các triệu chứng và khám sức khỏe. Bác sĩ sẽ sử dụng ống nghe để nghe âm thanh thở của người bệnh, từ đó có thể phát hiện ra các âm thanh bất thường khác ở trong phổi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.951
+  },
+  {
+    "question": "Thuốc nào có thể được sử dụng để điều trị viêm phế quản cấp tính?",
+    "topic": "treatment",
+    "answer": "Trong trường hợp viêm phế quản cấp tính, bác sĩ có thể chỉ định một số loại thuốc để giảm triệu chứng, bao gồm thuốc giảm ho và có thể là thuốc kháng sinh nếu cần. Nếu bạn gặp khó khăn trong việc ngủ do ho, thuốc ho có thể được khuyến nghị.",
+    "citation": "Đối với các trường hợp viêm phế quản cấp tính, bác sĩ sẽ chỉ định cho người bệnh sử dụng một số loại thuốc giúp giảm các triệu chứng, bao gồm: Thuốc kháng sinh, Thuốc ho.",
+    "source_chunk_id": 2,
+    "eval_score": 0.827
+  },
+  {
+    "question": "Có những biện pháp nào để phòng ngừa viêm phế quản?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh viêm phế quản, bạn nên tránh xa khói thuốc lá, uống nhiều nước, tiêm chủng hàng năm, rửa tay thường xuyên, tránh tiếp xúc với người bị cảm cúm, và đeo khẩu trang nếu bạn gặp vấn đề về hô hấp.",
+    "citation": "Để giúp giảm nguy cơ và phòng ngừa bệnh viêm phế quản, bạn có thể thực hiện theo các cách sau: Tránh xa khói thuốc lá, Uống nhiều nước, Tiêm chủng hàng năm giúp bảo vệ sức khỏe.",
+    "source_chunk_id": 2,
+    "eval_score": 0.927
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc viêm phế quản?",
+    "topic": "risk_group",
+    "answer": "Những người có vấn đề về sức khỏe như hen suyễn, bệnh phổi tắc nghẽn mãn tính (COPD) có thể nằm trong nhóm có nguy cơ cao mắc viêm phế quản. Nên thận trọng hơn khi tiếp xúc với môi trường ô nhiễm hay đông người.",
+    "citation": "Nếu bị COPD, bạn nên đeo khẩu trang tại nơi làm việc nếu phải tiếp xúc với khói, bụi hoặc khi ở nơi đông người.",
+    "source_chunk_id": 2,
+    "eval_score": 0.856
+  },
+  {
+    "question": "Những biện pháp nào có thể giúp phòng ngừa bệnh viêm phế quản?",
+    "topic": "prevention",
+    "answer": "Để giúp giảm nguy cơ và phòng ngừa bệnh viêm phế quản, bạn có thể thực hiện một số cách như tránh xa khói thuốc lá, uống nhiều nước, tiêm chủng hàng năm, rửa tay thường xuyên và hạn chế tiếp xúc với những người bị cảm lạnh hoặc cúm.",
+    "citation": "Để giúp giảm nguy cơ và phòng ngừa bệnh viêm phế quản, bạn có thể thực hiện theo các cách sau: Tránh xa khói thuốc lá, Uống nhiều nước, Tiêm chủng hàng năm... Rửa tay với nước rửa tay thường xuyên để giảm nguy cơ mắc bệnh.",
+    "source_chunk_id": 3,
+    "eval_score": 0.908
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh viêm phế quản?",
+    "topic": "risk_group",
+    "answer": "Những người bị bệnh COPD (bệnh phổi tắc nghẽn mạn tính) là nhóm có nguy cơ cao mắc bệnh viêm phế quản, đặc biệt nếu họ thường xuyên tiếp xúc với môi trường ô nhiễm như khói và bụi.",
+    "citation": "Đeo khẩu trang y tế: Nếu bị COPD, bạn nên đeo khẩu trang tại nơi làm việc nếu phải tiếp xúc với khói, bụi hoặc khi ở nơi đông người.",
+    "source_chunk_id": 3,
+    "eval_score": 0.857
+  },
+  {
+    "question": "Một trong những cách nào để bảo vệ sức khỏe và phòng ngừa viêm phế quản là gì?",
+    "topic": "prevention",
+    "answer": "Một trong những cách quan trọng để bảo vệ sức khỏe và phòng ngừa viêm phế quản là tiêm chủng hàng năm, giúp bảo vệ chống lại cảm cúm và một số loại viêm phổi.",
+    "citation": "Tiêm chủng hàng năm giúp bảo vệ sức khỏe cũng như tránh bị cảm cúm và bảo vệ chống lại một số loại viêm phổi.",
+    "source_chunk_id": 3,
+    "eval_score": 0.782
+  },
+  {
+    "question": "Người bệnh nên làm gì khi có triệu chứng của viêm phế quản?",
+    "topic": "symptom",
+    "answer": "Khi có triệu chứng của viêm phế quản, người bệnh nên tìm kiếm sự khám và điều trị từ các bác sĩ có chuyên môn tại các cơ sở y tế uy tín như bệnh viện Vinmec.",
+    "citation": "Bệnh viêm phế quản cũng như các bệnh về đường hô hấp được khám và điều trị bởi đội ngũ bác sĩ có trình độ chuyên môn cao và giàu kinh nghiệm tại bệnh viện Vinmec.",
+    "source_chunk_id": 3,
+    "eval_score": 0.797
+  },
+  {
+    "question": "Có những dấu hiệu nào cho thấy bạn nên tìm kiếm sự hỗ trợ y tế khi mắc viêm phế quản?",
+    "topic": "symptom",
+    "answer": "Nếu bạn gặp phải các triệu chứng nghiêm trọng như khó thở, ho kéo dài hay không thuyên giảm sau khi đã thực hiện các biện pháp tại nhà, bạn nên tìm kiếm sự hỗ trợ y tế ngay.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 3,
+    "eval_score": 0.851
+  }
+]

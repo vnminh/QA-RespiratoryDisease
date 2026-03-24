@@ -1,11 +1,11 @@
 import re
 import string
 from collections import Counter
-from typing import List, Optional
+from typing import List, Optional, Dict
 import pandas as pd
 import matplotlib.pyplot as plt
 from wordcloud import WordCloud
-from pyvi import ViTokenizer
+from pyvi import ViTokenizer, ViUtils
 import unicodedata
 
 
@@ -15,6 +15,30 @@ class NLPer:
         self.processed_data = None
         self.tokens = []
         self.stopwords_file = r'vietnamese-stopwords-dash.txt'
+        self.typo_dict: Dict[str, str] = {
+            # Common Vietnamese typos without diacritics
+            'benh': 'bệnh', 'viem': 'viêm', 'phoi': 'phổi',
+            'cum': 'cúm', 'sot': 'sốt', 'dau': 'đau',
+            'thuoc': 'thuốc', 'bac si': 'bác sĩ', 'benh nhan': 'bệnh nhân',
+            'trieu chung': 'triệu chứng', 'dieu tri': 'điều trị',
+            'phong ngua': 'phòng ngừa', 'vi khuan': 'vi khuẩn',
+            'nhiem trung': 'nhiễm trùng', 'ho hap': 'hô hấp',
+            'duong ho hap': 'đường hô hấp', 'phe quan': 'phế quản',
+            'tieu phe quan': 'tiểu phế quản', 'thanh quan': 'thanh quản',
+            'mui': 'mũi', 'hong': 'họng', 'ho': 'ho',
+            'kho tho': 'khó thở', 'met moi': 'mệt mỏi',
+            'virus': 'virus', 'vi rut': 'virus',
+            # Telex typos
+            'aa': 'â', 'aw': 'ă', 'ee': 'ê', 'oo': 'ô',
+            'ow': 'ơ', 'uw': 'ư', 'dd': 'đ',
+        }
+
+        # Tone mark position corrections
+        self.tone_corrections = [
+            ('òa', 'oà'), ('óa', 'oá'), ('ỏa', 'oả'), ('õa', 'oã'), ('ọa', 'oạ'),
+            ('òe', 'oè'), ('óe', 'oé'), ('ỏe', 'oẻ'), ('õe', 'oẽ'), ('ọe', 'oẹ'),
+            ('ùy', 'uỳ'), ('úy', 'uý'), ('ủy', 'uỷ'), ('ũy', 'uỹ'), ('ụy', 'uỵ'),
+        ]
 
     def read_data(self, data_path) -> str:
         try:
@@ -45,6 +69,16 @@ class NLPer:
         print(f"[DEBUG] FINISHED REMOVE PUNCTUATION")
         return result
 
+    def mask_phone_and_url(self, text: str) -> str:
+        url_pattern = r'https?://[^\s]+|www\.[^\s]+|[a-zA-Z0-9][-a-zA-Z0-9]*[\.@][a-zA-Z]{2,}(?:/[^\s]*)?'
+        text = re.sub(url_pattern, '', text, flags=re.IGNORECASE)
+
+        phone_pattern = r'0\d{9,10}|0\d{2,4}[\s\-\.]\d{3,4}[\s\-\.]\d{3,4}|0\d{2,4}[\s\-\.]\d{3,4}[\s\-\.]\d{1}[\s\-\.]\d{3,4}'
+        text = re.sub(phone_pattern, '', text)
+
+        print(f"[DEBUG] FINISHED MASK PHONE AND URL")
+        return text
+
     def standardize_text(self, text: str) -> str:
         text = unicodedata.normalize('NFC', text)
         text = re.sub(r'\s+', ' ', text)
@@ -52,6 +86,31 @@ class NLPer:
         print(f"[DEBUG] FINISHED STANDARDIZE TEXT")
 
         return text
+
+    def correct_vietnamese_typos(self, text: str) -> str:
+        corrected_text = text
+        try:
+            corrected_bytes = ViUtils.add_accents(corrected_text)
+            if isinstance(corrected_bytes, bytes):
+                corrected_text = corrected_bytes.decode('utf-8')
+            else:
+                corrected_text = str(corrected_bytes)
+        except Exception as e:
+            print(f"[WARNING] pyvi add_accents failed: {e}")
+
+        for typo, correct in self.typo_dict.items():
+            corrected_text = re.sub(
+                r'\b' + re.escape(typo) + r'\b',
+                correct,
+                corrected_text,
+                flags=re.IGNORECASE
+            )
+
+        for wrong, correct in self.tone_corrections:
+            corrected_text = corrected_text.replace(wrong, correct)
+
+        print(f"[DEBUG] FINISHED VIETNAMESE TYPO CORRECTION")
+        return corrected_text
 
     def tokenize(self, text: str) -> List[str]:
         tokenized_text = ViTokenizer.tokenize(text)
@@ -76,8 +135,10 @@ class NLPer:
         if not text:
             return []
         text = self.lowercase(text)
+        text = self.mask_phone_and_url(text)
         text = self.remove_punctuation(text)
         text = self.standardize_text(text)
+        text = self.correct_vietnamese_typos(text)
         tokens = self.tokenize(text)
         tokens = self.remove_stopwords(tokens)
         self.tokens = tokens
@@ -126,7 +187,17 @@ class NLPer:
             fig.savefig(save_path, dpi=300, bbox_inches='tight')
         
 
-# if __name__ == "__main__":
-#     nlper = NLPer(data_path='./RawData/domain_raw_1.txt')
-#     tokens = nlper.preprocess()
-#     nlper.plot_statiscal(top_n=20,max_words=100, saved = True)
+if __name__ == "__main__":
+
+    import ssl
+    context = ssl.SSLContext(ssl.PROTOCOL_TLSv1_2)
+    context.set_ciphers('DEFAULT@SECLEVEL=1')
+    nlper = NLPer()
+    DATA = './Data'
+    for id in [0,1]:
+        file_raw = f'{DATA}/raw_{id}.txt'
+        file_processed = f'{DATA}/processed_{id}.txt'
+        image = f'{DATA}/statiscal_{id}.png'
+
+        nlper.preprocess(file_raw, file_processed)
+        nlper.plot_statiscal(save_path=image)

@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Các triệu chứng nào thường gặp ở bệnh viêm đường hô hấp trên?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp ở bệnh viêm đường hô hấp trên bao gồm viêm họng, viêm amidan, viêm tai giữa, viêm xoang, và viêm thanh quản. Các triệu chứng này có thể xuất hiện khi các vị trí này bị tác động bởi các tác nhân gây hại từ môi trường.",
+    "citation": "Một số tổn thương điển hình gặp trong các bệnh viêm nhiễm đường hô hấp trên như: Viêm họng, Viêm tai giữa, Viêm xoang, Viêm thanh quản.",
+    "source_chunk_id": 0,
+    "eval_score": 0.881
+  },
+  {
+    "question": "Nguyên nhân nào thường gây ra bệnh viêm đường hô hấp trên?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chủ yếu gây ra bệnh viêm đường hô hấp trên là do các tác nhân từ môi trường bên ngoài xâm nhập và gây hại cho cơ thể, làm tổn thương các khu vực như tai, mũi, họng, và thanh quản.",
+    "citation": "Do có chức năng đặc thù trong việc hấp thu và làm ẩm không khí từ bên ngoài đưa vào cơ thể trước khi đến phổi, cho nên đây là những vị trí xuất hiện triệu chứng sớm nhất do phải tiếp xúc trực tiếp với các tác nhân gây hại từ môi trường bên ngoài.",
+    "source_chunk_id": 0,
+    "eval_score": 0.902
+  },
+  {
+    "question": "Biện pháp điều trị nào hiệu quả cho các bệnh viêm đường hô hấp trên?",
+    "topic": "treatment",
+    "answer": "Biện pháp điều trị hiệu quả cho các bệnh viêm đường hô hấp trên thường bao gồm việc sử dụng thuốc chống viêm, kháng sinh (nếu có nhiễm khuẩn), và các phương pháp hỗ trợ như xông hơi, uống nhiều nước ấm. Cần tham khảo ý kiến bác sĩ để có phác đồ điều trị phù hợp.",
+    "citation": "Không có thông tin.",
+    "source_chunk_id": 0,
+    "eval_score": 0.775
+  },
+  {
+    "question": "Có các nhóm đối tượng nào có nguy cơ cao mắc bệnh viêm đường hô hấp trên?",
+    "topic": "risk_group",
+    "answer": "Các nhóm đối tượng có nguy cơ cao mắc bệnh viêm đường hô hấp trên bao gồm trẻ em, người già, những người có hệ miễn dịch yếu, và những người sống trong môi trường ô nhiễm hoặc đông đúc.",
+    "citation": "Không có thông tin.",
+    "source_chunk_id": 0,
+    "eval_score": 0.705
+  },
+  {
+    "question": "Bệnh viêm đường hô hấp có thể gây ra những biến chứng nào nếu không được điều trị kịp thời?",
+    "topic": "complication",
+    "answer": "Nếu không được điều trị kịp thời, bệnh viêm đường hô hấp có thể dẫn đến các biến chứng nghiêm trọng như viêm đa xoang, viêm tai giữa có dịch tiết kéo dài hoặc thậm chí là mất thị lực.",
+    "citation": "Nếu tình trạng bệnh kéo dài có thể dẫn đến viêm đa xoang, thậm chí là gây mất thị lực.",
+    "source_chunk_id": 0,
+    "eval_score": 0.792
+  },
+  {
+    "question": "Các triệu chứng điển hình của bệnh viêm đường hô hấp là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng điển hình của bệnh viêm đường hô hấp bao gồm: sổ mũi, nghẹt mũi, chảy nước mũi (có thể có màu vàng hoặc xanh), hắt hơi, ho (có thể là ho khan hoặc ho có đờm), đau họng, họng sưng đỏ, khàn tiếng, nuốt khó và/hoặc đau, sốt nhẹ hoặc sốt cao. Nếu tình trạng trở nên nghiêm trọng, bệnh nhân có thể gặp khó thở, choáng, ngất xỉu, hoặc suy hô hấp.",
+    "citation": "Một số triệu chứng điển hình có thể kể đến là Sổ mũi, nghẹt mũi, chảy nước mũi (màu vàng, xanh,...), hắt hơi,... Ho (ho khan và/hoặc ho có đờm), đau họng, họng sưng đỏ, khàn tiếng, nuốt khó và/hoặc đau,... Sốt nhẹ hoặc sốt cao, một số bệnh nhân sẽ gặp phải cơn sốt nóng, tùy vào mỗi tình trạng và thể trạng của người bệnh.",
+    "source_chunk_id": 1,
+    "eval_score": 0.915
+  },
+  {
+    "question": "Nguyên nhân gây ra các bệnh viêm nhiễm đường hô hấp là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây ra các bệnh viêm nhiễm đường hô hấp bao gồm vi khuẩn như Haemophilus Influenzae, Bordetella, Streptococcus Pneumoniae, Chlamydia pneumoniae và các loại tụ cầu, liên cầu. Virus cũng là nguyên nhân phổ biến, trong đó có virus cúm A H5N1, H1N1, Adenovirus, Parainfluenza. Ngoài ra, không khí ô nhiễm như bụi bặm, hóa chất, khói thuốc, và các yếu tố dị ứng như mỹ phẩm, hóa chất từ sơn, xà phòng cũng có thể làm tăng nguy cơ mắc bệnh.",
+    "citation": "Vi khuẩn: một số loại điển hình gây ra tình trạng viêm nhiễm tại đường hô hấp như Haemophilus Influenzae (Hib), Bordetella, Streptococcus Pneumoniae, Chlamydia pneumoniae, một số loại tụ cầu, liên cầu,... Virus: virus cúm A H5N1, H1N1, Adenovirus, Parainfluenza,... Không khí: bụi bặm, hóa chất, khói thuốc, phấn hoa,... từ không khí đều có thể tác động xấu đến các cơ quan hô hấp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.918
+  },
+  {
+    "question": "Cách điều trị cho bệnh viêm đường hô hấp được khuyến nghị là gì?",
+    "topic": "treatment",
+    "answer": "Việc điều trị bệnh viêm đường hô hấp phụ thuộc vào nguyên nhân và mức độ nghiêm trọng của bệnh. Trong trường hợp bệnh do vi khuẩn, bác sĩ có thể chỉ định kháng sinh. Nếu là bệnh do virus, điều trị chủ yếu là hỗ trợ triệu chứng như dùng thuốc hạ sốt, giảm đau, hoặc sử dụng thuốc ho. Trong trường hợp bệnh nặng, bệnh nhân cần được theo dõi chặt chẽ và có thể cần điều trị tại bệnh viện.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 1,
+    "eval_score": 0.812
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh viêm đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những đối tượng có nguy cơ cao mắc bệnh viêm đường hô hấp bao gồm các nhóm có hệ miễn dịch suy giảm, như bệnh nhân HIV, ung thư, trẻ nhỏ, sơ sinh và người cao tuổi. Ngoài ra, những người đang mắc các bệnh lý nền như bệnh tim mạch, gan, thận, đái tháo đường, và các bệnh lý mạn tính khác cũng có nguy cơ cao hơn.",
+    "citation": "Thế nhưng, một số trường hợp có tỷ lệ mắc bệnh cao mà bạn nên lưu ý như: Hệ miễn dịch suy giảm: có thể liên quan đến các bệnh lý mắc phải như HIV, ung thư,... hoặc do tình hình thể trạng yếu kém như trẻ nhỏ, sơ sinh, người cao tuổi,... Cơ thể hiện đang mắc bệnh khác: ví dụ như các bệnh về tim mạch, gan, thận,... bệnh đái tháo đường, các bệnh lý mạn tính,... đều là những yếu tố nguy cơ khiến cơ thể không đủ sức chống chọi với các yếu tố gây hại.",
+    "source_chunk_id": 1,
+    "eval_score": 0.937
+  },
+  {
+    "question": "Khi nào bệnh viêm thanh quản trở thành mãn tính?",
+    "topic": "diagnosis",
+    "answer": "Bệnh viêm thanh quản được coi là mãn tính khi triệu chứng kéo dài trên 3 tuần. Nếu bệnh chỉ kéo dài dưới 3 tuần thì được xem là tình trạng viêm thanh quản cấp tính. Trong trường hợp bệnh kéo dài, cần tìm nguyên nhân tiềm ẩn, có thể liên quan đến một số bệnh lý khác như lao hay trào ngược dạ dày - thực quản (GERD).",
+    "citation": "Nếu tình trạng chỉ kéo dài dưới 3 tuần thì bệnh chỉ mang tính cấp tính, còn trên 3 tuần là đã chuyển biến sang mạn tính.",
+    "source_chunk_id": 1,
+    "eval_score": 0.939
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp trong bệnh viêm đường hô hấp?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp bao gồm ho (có thể là ho khan hoặc ho có đờm), đau họng, họng sưng đỏ, khàn tiếng, nuốt khó và/hoặc đau, cùng với sốt (nhẹ hoặc cao).",
+    "citation": "Ho (ho khan và/hoặc ho có đờm), đau họng, họng sưng đỏ, khàn tiếng, nuốt khó và/hoặc đau,... Sốt nhẹ hoặc sốt cao, một số bệnh nhân sẽ gặp phải cơn sốt nóng, tùy vào mỗi tình trạng và thể trạng của người bệnh (thường gặp trong hầu hết các trường hợp)",
+    "source_chunk_id": 2,
+    "eval_score": 0.921
+  },
+  {
+    "question": "Ai là những đối tượng dễ mắc bệnh viêm đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những đối tượng có nguy cơ mắc bệnh viêm đường hô hấp cao bao gồm người có hệ miễn dịch suy giảm (như bệnh nhân HIV, ung thư), trẻ nhỏ, sơ sinh, người cao tuổi, hoặc những người mắc các bệnh lý mạn tính như bệnh tim mạch, gan, thận, đái tháo đường, và những người làm việc trong môi trường có nguy cơ cao.",
+    "citation": "Một số trường hợp có tỷ lệ mắc bệnh cao mà bạn nên lưu ý như: Hệ miễn dịch suy giảm: có thể liên quan đến các bệnh lý mắc phải như HIV, ung thư,... hoặc do tình hình thể trạng yếu kém như trẻ nhỏ, sơ sinh, người cao tuổi,... Cơ thể hiện đang mắc bệnh khác: ví dụ như các bệnh về tim mạch, gan, thận,... bệnh đái tháo đường, các bệnh lý mạn tính,...",
+    "source_chunk_id": 2,
+    "eval_score": 0.867
+  },
+  {
+    "question": "Tại sao những người có nghề nghiệp gắn liền với bụi bẩn, ô nhiễm lại có nguy cơ cao mắc viêm đường hô hấp?",
+    "topic": "cause",
+    "answer": "Những người có nghề nghiệp tiếp xúc với bụi bẩn và ô nhiễm như công nhân xây dựng, thợ mộc hoặc nhân viên y tế có nguy cơ cao mắc bệnh viêm đường hô hấp vì môi trường làm việc chứa các yếu tố gây hại cho hô hấp. Nếu không có biện pháp bảo vệ sức khỏe, họ sẽ gặp nguy cơ mắc bệnh cao hơn.",
+    "citation": "Tính chất nghề nghiệp: nếu bạn có công việc gắn bó với những yếu tố có nguy cơ cao nói trên như ngành xây dựng, công nhân, thợ mộc, nhân viên y tế,... mà không có các biện pháp bảo đảm sức khỏe sẽ vô cùng nguy hại cho cho cơ thể của bạn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.852
+  },
+  {
+    "question": "Những dấu hiệu nào cho thấy tình trạng bệnh viêm đường hô hấp đang chuyển biến xấu?",
+    "topic": "complication",
+    "answer": "Các dấu hiệu cho thấy tình trạng bệnh chuyển biến nặng có thể bao gồm khó thở, choáng, ngất xỉu, và suy hô hấp, điều này có thể đe dọa đến tính mạng bệnh nhân. Nếu thấy những triệu chứng này, bệnh nhân cần được cấp cứu ngay lập tức.",
+    "citation": "Tình trạng chuyển biến nặng nề có thể gây ra những triệu chứng nguy hiểm như khó thở, choáng, ngất xỉu, suy hô hấp,... khiến bệnh nhân có nguy cơ tử vong.",
+    "source_chunk_id": 2,
+    "eval_score": 0.864
+  },
+  {
+    "question": "Người bệnh nên làm gì khi gặp các triệu chứng viêm đường hô hấp?",
+    "topic": "treatment",
+    "answer": "Khi gặp các triệu chứng viêm đường hô hấp, người bệnh cần đến gặp bác sĩ để được thăm khám và điều trị kịp thời. Việc không tự ý dùng thuốc hay bỏ qua triệu chứng là rất quan trọng, đặc biệt là khi có dấu hiệu nặng.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 2,
+    "eval_score": 0.827
+  }
+]

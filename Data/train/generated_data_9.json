@@ -1,0 +1,242 @@
+[
+  {
+    "question": "Bệnh hô hấp nào thường gặp ở trẻ nhỏ và người cao tuổi?",
+    "topic": "risk_group",
+    "answer": "Các bệnh về đường hô hấp thường gặp nhất bao gồm cúm, viêm phổi, hen suyễn, viêm phế quản, bệnh tắc nghẽn đường hô hấp mãn tính và ung thư phổi. Trẻ nhỏ, người cao tuổi, người có hệ miễn dịch yếu là các đối tượng nguy cơ cao dễ mắc bệnh và diễn tiến nặng khi mắc.",
+    "citation": "Bệnh hô hấp xảy ra quanh năm, đặc biệt là tại thời điểm giao mùa. Trẻ nhỏ, người cao tuổi, người có hệ miễn dịch yếu là các đối tượng nguy cơ cao dễ mắc bệnh và diễn tiến nặng khi mắc. Bệnh về đường hô hấp bao gồm nhiễm trùng đường hô hấp cấp tính và các bệnh nhiễm trùng mạn tính. Các bệnh về đường hô hấp thường gặp nhất bao gồm cúm, viêm phổi, hen suyễn, viêm phế quản, bệnh tắc nghẽn đường hô hấp mãn tính và ung thư phổi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.949
+  },
+  {
+    "question": "Những cách phòng ngừa bệnh hô hấp hiệu quả là gì?",
+    "topic": "prevention",
+    "answer": "Để phòng các bệnh về đường hô hấp hiệu quả, người dân cần áp dụng các biện pháp tiêm vắc xin phòng bệnh, vì vắc xin là một trong những cách phòng tránh các bệnh về đường hô hấp hiệu quả với chi phí tiết kiệm.",
+    "citation": "Để phòng các bệnh về đường hô hấp hiệu quả, người dân cần áp dụng các biện pháp sau. 1. Tiêm vắc xin để phòng bệnh hô hấp Vắc xin là một trong những cách phòng tránh các bệnh về đường hô hấp hiệu quả với chi phí tiết kiệm.",
+    "source_chunk_id": 0,
+    "eval_score": 0.921
+  },
+  {
+    "question": "Vắc xin nào có hiệu quả trong việc phòng bệnh hô hấp và tác dụng của chúng ra sao?",
+    "topic": "treatment",
+    "answer": "Vắc xin phòng cúm có hiệu quả lên đến 90%, giảm 50% nguy cơ nhập viện, giảm 68% tỷ lệ tử vong ở người cao tuổi. Ngoài ra, vắc xin phòng các bệnh do phế cầu giúp giảm thời gian nằm viện trung bình đến 41,7% và giảm chi phí nhập viện 27,8%.",
+    "citation": "Nhiều nghiên cứu cho thấy vắc xin phòng các bệnh do phế cầu (viêm phổi do phế cầu) giúp giảm thời gian nằm viện trung bình đến 41,7%, giảm chi phí nhập viện 27,8% so với những đối tượng chưa được tiêm chủng. Vắc xin phòng cúm bảo vệ lá phổi, ngừa biến chứng viêm phổi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.866
+  },
+  {
+    "question": "Căn bệnh nào là nguyên nhân chính gây viêm phổi ở trẻ em dưới 5 tuổi?",
+    "topic": "cause",
+    "answer": "Vi khuẩn Hib là nguyên nhân chính gây viêm phổi ở trẻ em dưới 5 tuổi, và khi chưa có vắc xin, 1⁄4 trẻ em trên thế giới viêm phổi nặng do Hib.",
+    "citation": "Vi khuẩn Hib là nguyên nhân chính gây viêm phổi ở trẻ em dưới 5 tuổi. Khi chưa có vắc xin, 1⁄4 trẻ em trên thế giới viêm phổi nặng do Hib.",
+    "source_chunk_id": 0,
+    "eval_score": 0.925
+  },
+  {
+    "question": "Khi nào người bệnh nên tìm kiếm sự chăm sóc y tế đối với bệnh hô hấp?",
+    "topic": "symptom",
+    "answer": "Nếu bệnh nhân có dấu hiệu suy hô hấp, lâm sàng như khó thở, ho kéo dài, sốt cao không giảm, hoặc các triệu chứng nghiêm trọng khác, họ nên tìm kiếm sự chăm sóc y tế ngay lập tức.",
+    "citation": "Bệnh hô hấp là những bệnh ảnh hưởng đến các cơ quan, mô trong phổi và hệ thống đường thở, làm cho việc trao đổi khí trở nên khó khăn hơn.",
+    "source_chunk_id": 0,
+    "eval_score": 0.802
+  },
+  {
+    "question": "Vắc xin phòng cúm có tác dụng gì trong việc ngăn ngừa các biến chứng hô hấp?",
+    "topic": "treatment",
+    "answer": "Vắc xin phòng cúm có tác dụng bảo vệ lá phổi, ngừa biến chứng viêm phổi. Theo đó, vắc xin này có hiệu quả lên đến 90%, giảm 50% nguy cơ nhập viện, 68% tỷ lệ tử vong ở người cao tuổi và giảm đáng kể các nguy cơ liên quan đến bệnh lý tim mạch.",
+    "citation": "Vắc xin phòng cúm bảo vệ lá phổi, ngừa biến chứng viêm phổi. [...] Vắc xin phòng cúm có hiệu quả lên đến 90%, giảm 50% nguy cơ nhập viện, giảm 68% tỷ lệ tử vong ở người cao tuổi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.872
+  },
+  {
+    "question": "Nguyên nhân nào là tác nhân chủ yếu gây viêm phổi ở trẻ em dưới 5 tuổi?",
+    "topic": "cause",
+    "answer": "Vi khuẩn Hib là nguyên nhân chính gây viêm phổi ở trẻ em dưới 5 tuổi. Khi chưa có vắc xin, 1/4 trẻ em trên thế giới mắc viêm phổi nặng do Hib.",
+    "citation": "Vi khuẩn Hib là nguyên nhân chính gây viêm phổi ở trẻ em dưới 5 tuổi. Khi chưa có vắc xin, 1⁄4 trẻ em trên thế giới viêm phổi nặng do Hib.",
+    "source_chunk_id": 1,
+    "eval_score": 0.918
+  },
+  {
+    "question": "Những cách nào có thể giúp tăng cường đề kháng và phòng ngừa bệnh về đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để tăng cường đề kháng và phòng ngừa bệnh về đường hô hấp, cần có chế độ dinh dưỡng khoa học với các loại vitamin, khoáng chất, ngủ đủ giấc, uống đủ nước, và hạn chế rượu bia, thuốc lá. Ngoài ra, tham gia thể dục thể thao cũng rất quan trọng.",
+    "citation": "Chế độ dinh dưỡng khoa học giữ vai trò quan trọng trong việc tăng cường đề kháng, phòng ngừa bệnh truyền nhiễm. [...] Bỏ thói quen hút thuốc lá và uống rượu bia giúp bảo vệ hệ hô hấp và lá phổi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.958
+  },
+  {
+    "question": "Vắc xin phòng não mô cầu khuẩn có thể sử dụng cho nhóm đối tượng nào?",
+    "topic": "risk_group",
+    "answer": "Vắc xin phòng não mô cầu khuẩn nhóm ACYW và nhóm B có thể sử dụng hiệu quả cho trẻ em từ 2 tháng tuổi. Đây là một biện pháp phòng bệnh quan trọng đối với nhóm đối tượng dễ bị tổn thương này.",
+    "citation": "Hiện đã có vắc xin phòng não mô cầu khuẩn nhóm ACYW và nhóm B phòng bệnh hiệu quả cho trẻ em từ 2 tháng tuổi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.947
+  },
+  {
+    "question": "Thời gian nào thì bệnh cúm có thể dẫn đến tử vong?",
+    "topic": "symptom",
+    "answer": "Bệnh cúm có thể dẫn đến tử vong khi virus làm suy yếu cơ chế bảo vệ của phổi, khiến cho các tác nhân gây bệnh khác dễ dàng tấn công, dẫn đến tổn thương, suy hô hấp. Mỗi năm, nước ta có 650.000 người tử vong do cúm.",
+    "citation": "Virus cúm làm suy yếu cơ chế bảo vệ thông thường của phổi, khiến các tác nhân gây bệnh khác tấn công gây tổn thương, suy hô hấp và dẫn đến tử vong. Mỗi năm, nước ta có 650.000 người tử vong do cúm.",
+    "source_chunk_id": 1,
+    "eval_score": 0.853
+  },
+  {
+    "question": "Hút thuốc lá có tác động như thế nào đến hệ hô hấp?",
+    "topic": "cause",
+    "answer": "Hút thuốc lá tê liệt các lông chuyển bề mặt biểu mô tế bào phế quản, cản trở việc đẩy chất nhầy và làm suy giảm chức năng của các tế bào bạch cầu, đại thực bào, do đó làm tăng nguy cơ nhiễm khuẩn đường hô hấp.",
+    "citation": "Khi hút thuốc, các lông chuyển bề mặt biểu mô tế bào phế quản bị tê liệt, chuyển động rối loạn ngăn cản việc đẩy chất nhầy. Các tế bào khác như tế bào bạch cầu, đại thực bào cũng bị ảnh hưởng, không thể hoạt động hiệu quả khiến đường hô hấp dễ bị nhiễm khuẩn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.908
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh hô hấp trong thời tiết nắng nóng?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh hô hấp khi trời nắng, cần hạn chế ra ngoài trong khoảng thời gian từ 10 đến 16 giờ. Nếu phải ra ngoài, nên mặc quần áo thoáng mát, sáng màu và sử dụng kem chống nắng, nón, kính râm để bảo vệ cơ thể.",
+    "citation": "Để phòng nguy cơ mắc bệnh hô hấp, người dân cần hạn chế ra ngoài khi trời nắng, trong khoảng thời gian từ 10 đến 16 giờ, đặc biệt là 12 giờ khi bức xạ mặt trời ở mức cao nhất.",
+    "source_chunk_id": 2,
+    "eval_score": 0.926
+  },
+  {
+    "question": "Căng thẳng và stress có thể ảnh hưởng như thế nào đến sức khỏe hệ hô hấp?",
+    "topic": "complication",
+    "answer": "Căng thẳng và stress ảnh hưởng đến hệ hô hấp bằng cách làm tăng nhịp thở và có thể làm tăng cảm giác khó thở ở những người đã có vấn đề về hô hấp như hen suyễn, khí phế thũng. Điều này có thể dẫn đến tăng nguy cơ gặp các vấn đề sức khỏe nghiêm trọng khác.",
+    "citation": "Khi căng thẳng, nhịp thở của con người sẽ nhanh hơn, gia tăng lưu thông máu. Nếu đang có các vấn đề về hô hấp như hen suyễn, khí phế thũng, căng thẳng có thể làm tăng cảm giác khó thở ở người bệnh hơn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.849
+  },
+  {
+    "question": "Tại sao việc rửa tay thường xuyên lại quan trọng trong việc phòng ngừa bệnh đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Rửa tay thường xuyên với xà phòng và dung dịch sát khuẩn giúp loại bỏ virus, vi khuẩn và các mầm bệnh bám trên tay, từ đó làm giảm nguy cơ mắc bệnh hô hấp và các bệnh truyền nhiễm khác.",
+    "citation": "Rửa tay tưởng chừng như là một việc đơn giản, nhưng lại mang lại nhiều lợi ích tích cực. Rửa tay bằng xà phòng và dung dịch sát khuẩn giúp đánh bay vi khuẩn, virus và các mầm bệnh bám trên tay.",
+    "source_chunk_id": 2,
+    "eval_score": 0.913
+  },
+  {
+    "question": "Có những biện pháp nào để cải thiện sức khỏe hô hấp thông qua thể dục thể thao?",
+    "topic": "treatment",
+    "answer": "Tham gia thể dục thể thao giúp tim và phổi hoạt động hiệu quả, cung cấp đầy đủ oxy cho cơ thể và đào thải CO2. Điều này không chỉ nâng cao sức khỏe mà còn giúp bảo vệ hệ hô hấp tránh khỏi các tác nhân gây bệnh.",
+    "citation": "Thể dục, thể thao giúp tim và phổi hoạt động hiệu quả, cung cấp đầy đủ oxy cho cơ thể đồng thời đào thải CO2. Lá phổi khỏe mạnh giúp bảo vệ hệ hô hấp trước các tác nhân gây bệnh tốt hơn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.863
+  },
+  {
+    "question": "Rửa tay đúng cách có lợi ích gì đối với sức khỏe hô hấp?",
+    "topic": "prevention",
+    "answer": "Rửa tay bằng xà phòng và dung dịch sát khuẩn giúp đánh bay vi khuẩn, virus và các mầm bệnh bám trên tay, từ đó phòng tránh các bệnh về đường hô hấp hiệu quả cao.",
+    "citation": "Rửa tay bằng xà phòng và dung dịch sát khuẩn giúp đánh bay vi khuẩn, virus và các mầm bệnh bám trên tay. Đây chính là một trong các cách phòng tránh các bệnh về đường hô hấp hiệu quả cao bạn nên áp dụng cho bản thân và gia đình của mình.",
+    "source_chunk_id": 3,
+    "eval_score": 0.955
+  },
+  {
+    "question": "Nước muối sinh lý có tác dụng gì trong việc phòng ngừa bệnh đường hô hấp?",
+    "topic": "treatment",
+    "answer": "Nước muối sinh lý có chức năng kháng khuẩn, giúp làm giảm viêm nhiễm, hạn chế tăng tiết dịch nhầy và giảm bớt tình trạng ứ đờm tại cổ họng, hỗ trợ trong việc vệ sinh mũi họng để phòng ngừa viêm đường hô hấp.",
+    "citation": "Nước muối sinh lý có chức năng kháng khuẩn, giảm thiểu viêm nhiễm, hạn chế tăng tiết dịch nhầy và giảm bớt tình trạng ứ đờm tại cổ họng.",
+    "source_chunk_id": 3,
+    "eval_score": 0.831
+  },
+  {
+    "question": "Ai là những đối tượng cần chú ý giữ ấm cơ thể vào mùa đông để tránh mắc bệnh đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Trẻ em và người cao tuổi là những đối tượng cần chú ý giữ ấm cơ thể vào mùa đông để giảm nguy cơ mắc bệnh đường hô hấp do thời tiết thay đổi đột ngột.",
+    "citation": "Thời tiết thay đổi đột ngột làm tăng nguy cơ mắc bệnh đường hô hấp ở trẻ em và người cao tuổi.",
+    "source_chunk_id": 3,
+    "eval_score": 0.928
+  },
+  {
+    "question": "Làm thế nào để vệ sinh răng miệng đúng cách nhằm phòng ngừa bệnh đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để vệ sinh răng miệng đúng cách, bạn nên đánh răng ít nhất 2 phút và 2 lần mỗi ngày, kết hợp với chỉ nha khoa, cần chú ý đến cách chải răng nhằm đảm bảo loại bỏ vi khuẩn và virus có thể trú ngụ trong khoang miệng.",
+    "citation": "Bạn nên đánh răng ít nhất 2 phút và 2 lần mỗi ngày mỗi sáng và tối, kết hợp cùng chỉ nha khoa thường xuyên.",
+    "source_chunk_id": 3,
+    "eval_score": 0.84
+  },
+  {
+    "question": "Cách nào để làm cho nhà cửa thông thoáng và tránh sự trú ngụ của vi khuẩn?",
+    "topic": "prevention",
+    "answer": "Để làm cho nhà cửa thông thoáng và tránh vi khuẩn trú ngụ, bạn cần thường xuyên lau dọn nhà cửa bằng chất khử trùng, tăng cường thông gió tự nhiên và có thể sử dụng máy lọc không khí.",
+    "citation": "Thường xuyên lau dọn nhà cửa, phòng ngủ, nhà bếp bằng chất khử trùng. Đảm bảo thông thoáng nhà cửa bằng cách tăng cường thông gió tự nhiên tại nơi làm việc.",
+    "source_chunk_id": 3,
+    "eval_score": 0.908
+  },
+  {
+    "question": "Các triệu chứng phổ biến của viêm đường hô hấp là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng phổ biến của viêm đường hô hấp bao gồm sổ mũi, nghẹt mũi, hắt hơi, đau họng, khó nuốt, ho, mệt mỏi, đau nhức cơ và sốt. Ngoài ra cũng có các triệu chứng ít gặp hơn như nôn, buồn nôn, khàn tiếng, và đau nhức vùng xoang.",
+    "citation": "Nhìn chung, các triệu chứng phổ biến của viêm đường hô hấp gồm sổ mũi, nghẹt mũi, hắt hơi, đau họng, khó nuốt, ho, mệt mỏi, đau nhức cơ, sốt... Ngoài ra, bệnh còn có các triệu chứng ít gặp như nôn, buồn nôn, khàn tiếng, đau nhức vùng xoang...",
+    "source_chunk_id": 4,
+    "eval_score": 0.907
+  },
+  {
+    "question": "Cách nào để phòng tránh lây nhiễm bệnh viêm đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để hạn chế nguy cơ mắc bệnh đường hô hấp, bạn nên hạn chế đến nơi đông người và tránh tiếp xúc với người bệnh. Khi phải tiếp xúc với người bệnh, cần đeo khẩu trang và rửa tay bằng xà phòng hoặc dung dịch sát khuẩn sau tiếp xúc. Ngoài ra, không đi đến các nơi có dịch bệnh hô hấp và tiêm phòng vắc xin bệnh hô hấp khi đến độ tuổi được chỉ định.",
+    "citation": "Để hạn chế nguy cơ mắc bệnh về đường hô hấp cần hạn chế đến nơi đông người và tránh tiếp xúc với người bệnh. Khi phải ra ngoài hoặc tiếp xúc với người bệnh (trong trường hợp người thân mắc bệnh hoặc nhân viên y tế) cần đeo khẩu trang và rửa tay bằng xà phòng, dung dịch sát khuẩn sau tiếp xúc.",
+    "source_chunk_id": 4,
+    "eval_score": 0.878
+  },
+  {
+    "question": "Khi nào người bệnh nên đến bệnh viện để được chẩn đoán bệnh hô hấp?",
+    "topic": "diagnosis",
+    "answer": "Khi có triệu chứng nghi ngờ mắc bệnh đường hô hấp, bệnh nhân nên đến ngay các cơ sở y tế để được bác sĩ thăm khám và thực hiện các xét nghiệm chẩn đoán như nội soi mũi, họng, phế quản, chụp X-quang ngực, hoặc chụp CT.",
+    "citation": "Để xác định bạn có mắc bệnh về đường hô hấp hay không cần sự thăm khám của các bác sĩ kết hợp cùng các xét nghiệm như nội soi mũi, họng, phế quản, chụp X-quang ngực, chụp CT... Do đó, khi có triệu chứng nghi ngờ bệnh, tuyệt đối không tự ý điều trị tại nhà.",
+    "source_chunk_id": 4,
+    "eval_score": 0.934
+  },
+  {
+    "question": "Cách xử lý nào là sai lầm khi có triệu chứng bệnh đường hô hấp?",
+    "topic": "treatment",
+    "answer": "Người bệnh không nên tự ý mua thuốc điều trị tại nhà khi chưa xác định được căn nguyên gây bệnh, vì điều này có thể dẫn đến tình trạng lờn thuốc, kháng thuốc, và gây khó khăn cho các lần điều trị sau.",
+    "citation": "Xử lý các bệnh về đường hô hấp, người bệnh lưu ý không tự ý mua thuốc điều trị tại nhà khi chưa xác định được căn nguyên gây bệnh, vì có thể gây nên tình trạng lờn thuốc, kháng thuốc, gây khó khăn cho những lần điều trị sau.",
+    "source_chunk_id": 4,
+    "eval_score": 0.941
+  },
+  {
+    "question": "Làm thế nào để xác định liệu tôi có mắc bệnh hô hấp hay không?",
+    "topic": "chẩn đoán",
+    "answer": "Để xác định bạn có mắc bệnh về đường hô hấp hay không, cần có sự thăm khám của bác sĩ cùng các xét nghiệm như nội soi mũi, họng, phế quản, chụp X-quang ngực, chụp CT.",
+    "citation": "Để xác định bạn có mắc bệnh về đường hô hấp hay không cần sự thăm khám của các bác sĩ kết hợp cùng các xét nghiệm như nội soi mũi, họng, phế quản, chụp X-quang ngực, chụp CT.",
+    "source_chunk_id": 5,
+    "eval_score": 0.842
+  },
+  {
+    "question": "Có những phương pháp nào để phòng ngừa bệnh hô hấp?",
+    "topic": "phòng ngừa",
+    "answer": "Một trong những phương pháp phòng bệnh hô hấp chủ động, an toàn và tiết kiệm chi phí là tiêm vắc xin. Bạn nên tiêm các loại vắc xin phòng bệnh hô hấp càng sớm càng tốt khi đến độ tuổi được chỉ định.",
+    "citation": "Trong 19 cách phòng tránh các bệnh về đường hô hấp, tiêm vắc xin được đánh giá là phương pháp phòng bệnh chủ động, an toàn, tiết kiệm nhiều chi phí. Hãy chủ động tiêm các loại vắc xin phòng bệnh hô hấp càng sớm càng tốt.",
+    "source_chunk_id": 5,
+    "eval_score": 0.871
+  },
+  {
+    "question": "Tại sao không nên đến những nơi có dịch bệnh hô hấp?",
+    "topic": "nguyên nhân",
+    "answer": "Các bệnh đường hô hấp dễ lây lan và bùng phát trên diện rộng, do đó việc không đến những nơi có dịch bệnh là phương pháp quan trọng để ngăn ngừa nguy cơ lây nhiễm cho bản thân và người khác.",
+    "citation": "Các dịch bệnh đường hô hấp dễ lây lan và bùng phát trên diện rộng. Do đó, để ngăn ngừa nguy cơ lây nhiễm, bạn không nên đi đến các nơi có dịch bệnh hô hấp đang lưu hành.",
+    "source_chunk_id": 5,
+    "eval_score": 0.877
+  },
+  {
+    "question": "Tại sao không nên tự ý điều trị tại nhà khi nghi ngờ mắc bệnh hô hấp?",
+    "topic": "biến chứng",
+    "answer": "Khi có triệu chứng nghi ngờ bệnh hô hấp, bạn tuyệt đối không nên tự ý điều trị tại nhà mà hãy đến ngay bệnh viện để được chẩn đoán chính xác và điều trị hiệu quả. Điều này giúp phòng ngừa các biến chứng nghiêm trọng.",
+    "citation": "Khi có triệu chứng nghi ngờ bệnh, tuyệt đối không tự ý điều trị tại nhà, mà hãy đến ngay bệnh viện để được chẩn đoán chính xác và điều trị hiệu quả.",
+    "source_chunk_id": 5,
+    "eval_score": 0.918
+  },
+  {
+    "question": "Lao có thể chữa khỏi hay không và cần điều trị như thế nào?",
+    "topic": "treatment",
+    "answer": "Lao có thể được chữa khỏi thành công nếu được phát hiện và điều trị kịp thời.",
+    "citation": "Lao có thể được chữa khỏi thành công nếu được phát...",
+    "source_chunk_id": 6,
+    "eval_score": 0.789
+  },
+  {
+    "question": "Địa chỉ liên hệ để biết thêm thông tin về việc tiêm chủng vắc xin là gì?",
+    "topic": "diagnosis",
+    "answer": "Bạn có thể liên hệ với hệ thống VNVC qua hotline 028 7102 6595 để biết thêm thông tin.",
+    "citation": "Liên hệ Tìm trung tâm VNVC Hotline: 028 7102 6595",
+    "source_chunk_id": 6,
+    "eval_score": 0.971
+  }
+]

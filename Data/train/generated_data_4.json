@@ -1,0 +1,154 @@
+[
+  {
+    "question": "Viêm đường hô hấp dưới là gì và có những loại nào?",
+    "topic": "diagnosis",
+    "answer": "Viêm đường hô hấp dưới là hội chứng bao gồm tất cả các bệnh lý liên quan đến đường hô hấp dưới (khí quản, phế quản, tiểu phế quản và phổi) không phải lao. Các bệnh chính khi nhắc tới viêm đường hô hấp dưới bao gồm viêm phế quản, viêm phổi và viêm tiểu phế quản.",
+    "citation": "Viêm đường hô hấp dưới là hội chứng bao gồm tất cả các bệnh lý liên quan đến đường hô hấp dưới (khí quản, phế quản, tiểu phế quản và phổi) không phải lao. Các bệnh chính khi nhắc tới viêm đường hô hấp dưới: Viêm phế quản, Viêm phổi, Viêm tiểu phế quản.",
+    "source_chunk_id": 0,
+    "eval_score": 0.97
+  },
+  {
+    "question": "Nguyên nhân nào gây ra viêm đường hô hấp dưới?",
+    "topic": "cause",
+    "answer": "Nguyên nhân hàng đầu dẫn tới viêm đường hô hấp dưới là do nhiễm khuẩn, nhất là vào thời điểm giao mùa khi cơ thể dễ bị tổn thương. Nhiễm khuẩn này chủ yếu do vi khuẩn và virus gây ra.",
+    "citation": "Nguyên nhân hàng đầu dẫn tới viêm đường hô hấp dưới là do nhiễm khuẩn. Đặc biệt vào thời điểm giao mùa, khi cơ thể dễ bị tổn thương nhất do những thay đổi để thích nghi với môi trường.",
+    "source_chunk_id": 0,
+    "eval_score": 0.858
+  },
+  {
+    "question": "Triệu chứng nào thường gặp ở bệnh nhân viêm đường hô hấp dưới?",
+    "topic": "symptom",
+    "answer": "Khó thở là triệu chứng thường gặp ở bệnh nhân mắc viêm tiểu phế quản, trong khi viêm phế quản có thể gây triệu chứng ho và tăng tiết dịch nhầy. Viêm phổi có thể dẫn đến tổn thương phổi nghiêm trọng khiến dưỡng khí không thể đi vào máu.",
+    "citation": "Viêm tiểu phế quản: Siêu vi khuẩn gây viêm và khiến chất nhờn tích tụ trong đường hô hấp, khiến người bệnh khó thở. Viêm phế quản: Niêm mạc phế quản bị kích thích phồng lên, tăng tiết dịch nhầy.",
+    "source_chunk_id": 0,
+    "eval_score": 0.79
+  },
+  {
+    "question": "Có biện pháp điều trị nào cho viêm đường hô hấp dưới không?",
+    "topic": "treatment",
+    "answer": "Vì thông tin cụ thể về phương pháp điều trị không có trong đoạn văn, nên vẫn cần tham vấn ý kiến bác sĩ để có phác đồ điều trị phù hợp. Bệnh có thể nguy hiểm đến tính mạng nếu không được chẩn đoán và điều trị đúng cách.",
+    "citation": "Bệnh có thể nguy hiểm đến tính mạng nếu không được chẩn đoán và điều trị đúng cách.",
+    "source_chunk_id": 0,
+    "eval_score": 0.796
+  },
+  {
+    "question": "Những đối tượng nào có nguy cơ cao mắc viêm đường hô hấp dưới?",
+    "topic": "risk_group",
+    "answer": "Đối tượng trẻ em dưới 12 tháng tuổi là nhóm có nguy cơ cao mắc viêm tiểu phế quản do các tiểu phế quản chưa phát triển toàn diện. Ngoài ra, trẻ vị thành niên và thanh niên cũng là nhóm dễ mắc các nhiễm khuẩn do vi khuẩn và virus gây ra.",
+    "citation": "Bệnh thường chỉ xảy ra ở trẻ em dưới 12 tháng tuổi, khi các tiểu phế quản chưa phát triển toàn diện. Các loại vi khuẩn và virus này thường tồn tại dưới dạng mầm bệnh ở trẻ vị thành niên và thanh niên.",
+    "source_chunk_id": 0,
+    "eval_score": 0.856
+  },
+  {
+    "question": "Nguyên nhân chính dẫn đến viêm đường hô hấp dưới là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân hàng đầu dẫn tới viêm đường hô hấp dưới là do nhiễm khuẩn, đặc biệt là vi khuẩn và virus. Các tác nhân như không khí lạnh, chất kích ứng cũng có thể góp phần gây ra tình trạng này.",
+    "citation": "Nguyên nhân hàng đầu dẫn tới viêm đường hô hấp dưới là do nhiễm khuẩn. Đặc biệt vào thời điểm giao mùa, khi cơ thể dễ bị tổn thương nhất do những thay đổi để thích nghi với môi trường.",
+    "source_chunk_id": 1,
+    "eval_score": 0.874
+  },
+  {
+    "question": "Triệu chứng nào thường gặp ở người bị viêm đường hô hấp dưới?",
+    "topic": "symptom",
+    "answer": "Triệu chứng thường gặp bao gồm ho khan, ho kèm theo đờm, khó thở, thở khò khè, khàn giọng và nặng tức ngực. Ngoài ra, có thể có biểu hiện ho ra máu và đau ngực khi hít sâu.",
+    "citation": "Triệu chứng viêm đường hô hấp dưới thường thể hiện qua: Triệu chứng liên quan đến khí quản: khàn giọng, khó nói. Triệu chứng liên quan đến phế quản: ho khan, ho kèm theo đờm, nặng tức ngực.",
+    "source_chunk_id": 1,
+    "eval_score": 0.904
+  },
+  {
+    "question": "Những ai là nhóm có nguy cơ cao mắc viêm đường hô hấp dưới?",
+    "topic": "risk_group",
+    "answer": "Những người có nguy cơ cao mắc viêm đường hô hấp dưới bao gồm trẻ vị thành niên, thanh niên và người lớn tuổi, đặc biệt là những người hút thuốc. Hệ thống niêm mạc của người hút thuốc thường bị tổn thương, tạo điều kiện thuận lợi cho vi khuẩn tấn công.",
+    "citation": "Các loại vi khuẩn và virus này thường tồn tại dưới dạng mầm bệnh ở trẻ vị thành niên và thanh niên, đặc biệt là phế cầu khuẩn. Ở người trưởng thành và lớn tuổi, các vi khuẩn Gram âm và Legionella là nguyên nhân chính dẫn tới nhiễm khuẩn đường hô hấp dưới.",
+    "source_chunk_id": 1,
+    "eval_score": 0.889
+  },
+  {
+    "question": "Việc lây truyền viêm đường hô hấp dưới xảy ra như thế nào?",
+    "topic": "transmission",
+    "answer": "Viêm đường hô hấp dưới do nhiễm khuẩn có thể lây truyền qua đường hô hấp. Vi khuẩn và virus có thể tồn tại trong giọt nước bọt bắn ra khi ho và từ đó lây nhiễm sang người khác.",
+    "citation": "Viêm đường hô hấp dưới gây ra bởi nhiễm khuẩn có thể lây truyền qua đường hô hấp. Vi khuẩn và virus có thể ẩn chứa trong giọt nước bọt bắn ra lúc ho và lây truyền từ người này sang người khác.",
+    "source_chunk_id": 1,
+    "eval_score": 0.968
+  },
+  {
+    "question": "Có các biện pháp nào để ngăn ngừa viêm đường hô hấp dưới?",
+    "topic": "prevention",
+    "answer": "Để ngăn ngừa viêm đường hô hấp dưới, cần duy trì vệ sinh cá nhân, tránh tiếp xúc với người bị bệnh, và hạn chế hút thuốc lá. Cần chú ý đến sức đề kháng cơ thể bằng cách giữ ấm vào mùa lạnh và ăn uống đầy đủ dinh dưỡng.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 1,
+    "eval_score": 0.723
+  },
+  {
+    "question": "Những triệu chứng nào cho thấy có thể bị viêm phổi do tác nhân vi khuẩn?",
+    "topic": "symptom",
+    "answer": "Bệnh nhân bị viêm phổi do tác nhân vi khuẩn điển hình thường có triệu chứng như rét run, sốt cao trên 39oC, ho khạc đờm, đau tức màng phổi, khó thở và nhịp thở nhanh trên 30 lần/phút.",
+    "citation": "Viêm phổi do tác nhân vi khuẩn điển hình: bệnh nhân có triệu chứng: Rét run. Sốt cao trên 39oC, kèm theo ho khạc đờm và đau tức màng phổi. Khó thở. Nhịp thở nhanh trên 30 lần/phút.",
+    "source_chunk_id": 2,
+    "eval_score": 0.915
+  },
+  {
+    "question": "Nhóm nào có nguy cơ cao hơn bị viêm đường hô hấp dưới?",
+    "topic": "risk_group",
+    "answer": "Những nhóm có nguy cơ cao mắc viêm đường hô hấp dưới bao gồm trẻ nhỏ, người cao tuổi, người hút thuốc lá, và người mắc các bệnh phổi mãn tính như hen phế quản.",
+    "citation": "Đối tượng nguy cơ bệnh Viêm đường hô hấp dưới Bất kì ai cũng có nguy cơ bị viêm đường hô hấp dưới, nhưng bệnh thường gặp nhiều hơn ở các đối tượng sau: Trẻ nhỏ và người cao tuổi. Người hút thuốc lá. Người mắc các bệnh phổi mãn tính như hen phế quản.",
+    "source_chunk_id": 2,
+    "eval_score": 0.956
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa viêm đường hô hấp dưới?",
+    "topic": "prevention",
+    "answer": "Phòng ngừa viêm đường hô hấp dưới có thể được thực hiện qua các biện pháp như che miệng khi ho hoặc hắt xì, hạn chế tiếp xúc với người có mầm bệnh, giữ gìn vệ sinh cá nhân, không hút thuốc lá, đeo khẩu trang khi ra đường và tiêm vaccine.",
+    "citation": "Nguyên tắc chung để phòng ngừa viêm đường hô hấp dưới là tránh để bị nhiễm vi khuẩn hoặc virus gây bệnh. Điều này có thể được thực hiện qua các biện pháp sau: Che miệng khi ho hoặc hắt xì. Hạn chế tiếp xúc với người có mầm bệnh. Giữ gìn vệ sinh cá nhân, rửa tay sạch sẽ để tránh mầm bệnh.",
+    "source_chunk_id": 2,
+    "eval_score": 0.941
+  },
+  {
+    "question": "Phương pháp nào được sử dụng để chẩn đoán viêm đường hô hấp dưới?",
+    "topic": "diagnosis",
+    "answer": "Để chẩn đoán viêm đường hô hấp dưới, bác sĩ sẽ dựa vào các triệu chứng lâm sàng của bệnh nhân, lắng nghe hơi thở của bệnh nhân và có thể yêu cầu chụp X-quang phổi hoặc xét nghiệm máu và đờm để xác định loại vi khuẩn gây bệnh.",
+    "citation": "Thông thường, các bác sĩ sẽ dựa vào các triệu chứng lâm sàng của bệnh nhân và kết hợp lắng nghe hơi thở lồng ngực bệnh nhân để đưa ra chẩn đoán. Một số phương pháp cũng có thể được đề nghị để chẩn đoán chính xác hơn: Chụp X-quang phổi để xác định mức độ nhiễm trùng. Xét nghiệm máu và đờm giúp xác định loại vi khuẩn gây bệnh.",
+    "source_chunk_id": 2,
+    "eval_score": 0.927
+  },
+  {
+    "question": "Trong trường hợp viêm phế quản mãn tính, những phương pháp điều trị nào có thể được áp dụng?",
+    "topic": "treatment",
+    "answer": "Đối với viêm phế quản mãn tính, các phương pháp điều trị bao gồm việc sử dụng thuốc giãn phế quản chống co thắt như Théostart, Salbutamol để thông đường thở, và trong trường hợp nặng có thể cần thở oxy hỗ trợ.",
+    "citation": "Đối với viêm phế quản mãn tính Có thể dùng thuốc giãn phế quản chống co thắt như Théostart, Salbutamol,...Các thuốc này có tác dụng làm thông đường thở của bệnh nhân giúp việc trao đổi khí dễ dàng hơn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.946
+  },
+  {
+    "question": "Đâu là triệu chứng của viêm phế quản mãn tính?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của viêm phế quản mãn tính thường bao gồm khó thở do tắc nghẽn đường thở, dẫn đến việc cơ thể không được cung cấp đủ lượng oxy cần thiết. Ngoài ra, triệu chứng cũng có thể bao gồm ho và đờm.",
+    "citation": "Do tổn thương cơ bản trong viêm phế quản mãn tính làm tắc nghẽn đường thở nên cơ thể không được cung cấp đủ lượng oxy cần thiết.",
+    "source_chunk_id": 3,
+    "eval_score": 0.787
+  },
+  {
+    "question": "Tại sao viêm phế quản mãn tính lại gây ra triệu chứng khó thở?",
+    "topic": "cause",
+    "answer": "Viêm phế quản mãn tính gây ra triệu chứng khó thở chủ yếu do tổn thương cơ bản làm tắc nghẽn đường thở, dẫn đến việc không cung cấp đủ oxy cho cơ thể.",
+    "citation": "Do tổn thương cơ bản trong viêm phế quản mãn tính làm tắc nghẽn đường thở nên cơ thể không được cung cấp đủ lượng oxy cần thiết.",
+    "source_chunk_id": 3,
+    "eval_score": 0.857
+  },
+  {
+    "question": "Phương pháp điều trị nào được sử dụng cho viêm phế quản mãn tính?",
+    "topic": "treatment",
+    "answer": "Đối với viêm phế quản mãn tính, các thuốc giãn phế quản chống co thắt như Théostart, Salbutamol có thể được sử dụng để giúp thông đường thở và hỗ trợ việc trao đổi khí. Trong trường hợp nặng, cần phải thở oxy hỗ trợ.",
+    "citation": "Có thể dùng thuốc giãn phế quản chống co thắt như Théostart, Salbutamol,... Các thuốc này có tác dụng làm thông đường thở của bệnh nhân giúp việc trao đổi khí dễ dàng hơn.",
+    "source_chunk_id": 3,
+    "eval_score": 0.852
+  },
+  {
+    "question": "Khi nào thì bệnh nhân viêm phổi cần nhập viện điều trị?",
+    "topic": "risk_group",
+    "answer": "Bệnh nhân viêm phổi cần nhập viện điều trị trong trường hợp bệnh nặng hoặc có nhiều yếu tố nguy cơ. Cần chú ý đến các dấu hiệu như khó thở, xanh tím, và co kéo cơ hô hấp phụ.",
+    "citation": "Đối với trường hợp nặng và có nhiều yếu tố nguy cơ thì cần nhập viện điều trị.",
+    "source_chunk_id": 3,
+    "eval_score": 0.947
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "question": "Các triệu chứng chính của viêm mũi họng là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp của viêm mũi họng gồm có hắt hơi, sổ mũi, ho, đau đầu, và đau nhức mỏi toàn thân.",
+    "citation": "triệu chứng thường gặp gồm có các triệu chứng như hắt hơi, sổ mũi, ho, đau đầu hoặc đau nhức mỏi toàn thân.",
+    "source_chunk_id": 0,
+    "eval_score": 0.92
+  },
+  {
+    "question": "Nguyên nhân gây ra viêm mũi họng chủ yếu là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây ra viêm mũi họng là do nhiễm virus, với nhóm rhinovirus là phổ biến nhất. Một số nguyên nhân khác có thể gồm dị ứng và kích ứng từ hóa chất hoặc không khí ô nhiễm.",
+    "citation": "Đa số các trường hợp viêm mũi họng cấp là do nhiễm trùng cấp tính đường hô hấp trên mà nguyên do chủ yếu là do nhiễm virus, còn lại là do một số các nguyên nhân khác như dị ứng, kích ứng đường hô hấp với hóa chất hoặc không khí ô nhiễm.",
+    "source_chunk_id": 0,
+    "eval_score": 0.957
+  },
+  {
+    "question": "Viêm mũi họng có tự khỏi không và trong bao lâu?",
+    "topic": "treatment",
+    "answer": "Hầu hết các trường hợp viêm mũi họng cấp do nhiễm virus lành tính và có thể tự khỏi mà không cần điều trị, thường sau khoảng 2 tuần.",
+    "citation": "Bệnh có đặc điểm là lành tính và có thể tự khỏi mà không cần điều trị gì (thường là sau 2 tuần).",
+    "source_chunk_id": 0,
+    "eval_score": 0.866
+  },
+  {
+    "question": "Ai là đối tượng dễ bị viêm mũi họng nhất?",
+    "topic": "risk_group",
+    "answer": "Trẻ sơ sinh và trẻ nhỏ là các đối tượng dễ bị viêm mũi họng nhất trong cộng đồng, tuy nhiên bệnh cũng có thể gặp ở mọi lứa tuổi.",
+    "citation": "tuy nhiên trẻ sơ sinh và trẻ nhỏ là đối tượng dễ bị viêm mũi họng nhất.",
+    "source_chunk_id": 0,
+    "eval_score": 0.942
+  },
+  {
+    "question": "Viêm mũi họng có lây lan không? Nếu có thì lây qua đường nào?",
+    "topic": "prevention",
+    "answer": "Viêm mũi họng do nhiễm trùng rất dễ lây lan qua đường hô hấp, đặc biệt là thông qua các giọt nước nhỏ phát tán khi bệnh nhân hắt hơi, sổ mũi, ho hoặc nói chuyện.",
+    "citation": "Viêm mũi họng cấp do nhiễm trùng rất dễ lây lan vì các tác nhân gây bệnh có thể lây lan qua đường hô hấp thông qua các giọt nước bột nhỏ li ti bắn ra không khí khi bệnh nhân hắt hơi, sổ mũi, ho hoặc nói chuyện.",
+    "source_chunk_id": 0,
+    "eval_score": 0.933
+  },
+  {
+    "question": "Những triệu chứng thường gặp nào có thể xảy ra khi bị viêm mũi họng?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp của viêm mũi họng bao gồm: chảy nước mũi hoặc nghẹt mũi, hắt xì, ho, đau hoặc rát họng, mắt ngứa hoặc chảy nước mắt, nhức đầu, mệt mỏi, đau khắp người, sốt nhẹ và chảy dịch mũi sau.",
+    "citation": "Các triệu chứng thường gặp của viêm mũi họng bao gồm: Chảy nước mũi hoặc nghẹt mũi, Hắt xì, Ho, Đau hoặc rát họng, Mắt ngứa hoặc chảy nước mắt, Nhức đầu, Mệt mỏi, Đau khắp người, Sốt nhẹ, Chảy dịch mũi sau.",
+    "source_chunk_id": 1,
+    "eval_score": 0.909
+  },
+  {
+    "question": "Đâu là nguyên nhân chính gây ra viêm mũi họng?",
+    "topic": "cause",
+    "answer": "Viêm mũi họng có thể do nhiều loại virus gây ra, phổ biến nhất là nhóm rhinovirus, cùng với các virus khác như coronavirus, adenovirus và virus cúm. Ngoài ra, viêm mũi họng còn có thể do thay đổi thời tiết, kích ứng từ khói bụi hay dị ứng với phấn hoa và thực phẩm.",
+    "citation": "Có rất nhiều loại virus (trên 100 nhóm) có thể gây viêm mũi họng như nhóm coronavirus, nhóm adenovirus hay là do nhóm virus cúm, nhưng phổ biến hơn cả là nhóm rhinovirus. Viêm mũi họng do các nguyên nhân khác Do thay đổi thời tiết đột ngột... do bị kích ứng khói xe, bụi bẩn, khói thuốc lá, hơi hóa chất (ví dụ: hơi sơn, hơi nhựa mới...) Dị ứng: phấn hoa, thức ăn, mỹ phẩm...",
+    "source_chunk_id": 1,
+    "eval_score": 0.838
+  },
+  {
+    "question": "Cần điều trị như thế nào đối với trường hợp viêm mũi họng bị bội nhiễm vi khuẩn?",
+    "topic": "treatment",
+    "answer": "Trong trường hợp viêm mũi họng bị bội nhiễm vi khuẩn, bệnh nhân cần phải điều trị bằng kháng sinh. Nếu không điều trị kịp thời, bệnh có thể chuyển thành nhiễm trùng nặng hoặc diễn tiến thành viêm mạn.",
+    "citation": "Tuy nhiên nếu bị bội nhiễm thêm vi khuẩn thì tình hình sẽ khác, bệnh nhân bắt buộc phải điều trị thêm kháng sinh nếu không bệnh có thể chuyển thành nhiễm trùng nặng hoặc diễn tiến thành viêm mạn.",
+    "source_chunk_id": 1,
+    "eval_score": 0.94
+  },
+  {
+    "question": "Những biện pháp nào giúp ngăn ngừa viêm mũi họng hiệu quả?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa viêm mũi họng, bạn nên áp dụng một chế độ sống lành mạnh, bao gồm ăn uống đủ chất và cân đối dinh dưỡng, tránh xa khói thuốc lá, sử dụng máy làm ẩm, và vệ sinh tay sạch sẽ. Đối với trẻ nhỏ, cần giữ ấm cơ thể và cho trẻ uống nhiều nước.",
+    "citation": "Để phòng ngừa được viêm mũi họng, bạn cần áp dụng 1 chế độ sống lành mạnh bao gồm cả việc ăn uống (đủ chất, đủ lượng và cân đối giữa các thành phần dinh dưỡng),... Không hút thuốc lá và tránh xa khói thuốc. Đối với bệnh nhi, phụ huynh cần lưu ý, các biện pháp điều trị ở người lớn không được áp dụng đối với trẻ nhỏ nếu chưa có sự tư vấn của bác sỹ.",
+    "source_chunk_id": 1,
+    "eval_score": 0.907
+  },
+  {
+    "question": "Có những nhóm đối tượng nào có nguy cơ cao mắc bệnh viêm mũi họng?",
+    "topic": "risk_group",
+    "answer": "Những người sống và làm việc trong môi trường đông người như văn phòng, lớp học, nhà trẻ và các cơ sở tập thể như lớp thể hình hoặc trên xe buýt có nguy cơ cao mắc viêm mũi họng do khả năng lây lan nhanh chóng của virus và vi khuẩn.",
+    "citation": "Virus hoặc vi khuẩn có thể lây lan nhanh chóng ở bất cứ đâu, nhất là những nơi công cộng như văn phòng, lớp học hoặc nhà trẻ, lớp tập thể hình, trên xe buýt.",
+    "source_chunk_id": 1,
+    "eval_score": 0.832
+  },
+  {
+    "question": "Các triệu chứng nào thường gặp trong bệnh viêm mũi họng?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của bệnh viêm mũi họng có thể bao gồm sổ mũi, đau họng và ho. Triệu chứng sẽ dần dần cải thiện trong vài ngày chỉ với việc nghỉ ngơi và uống nhiều nước.",
+    "citation": "...Các triệu chứng của bệnh sẽ dần dần được cải thiện trong vài ngày chỉ với việc nghỉ ngơi và uống nhiều nước.",
+    "source_chunk_id": 2,
+    "eval_score": 0.842
+  },
+  {
+    "question": "Nguyên nhân chính gây ra viêm mũi họng là gì?",
+    "topic": "cause",
+    "answer": "Viêm mũi họng thường do virus gây ra, và không thể điều trị khỏi bằng kháng sinh.",
+    "citation": "Viêm mũi họng do virus không thể điều trị khỏi bằng kháng sinh.",
+    "source_chunk_id": 2,
+    "eval_score": 0.905
+  },
+  {
+    "question": "Cách phòng ngừa bệnh viêm mũi họng như thế nào?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa viêm mũi họng, cần áp dụng một chế độ sống lành mạnh như ăn uống đủ chất, tránh hút thuốc lá và sử dụng máy làm ẩm. Phụ huynh cũng nên giữ ấm cho trẻ và cho bé uống nhiều nước.",
+    "citation": "...để phòng ngừa được viêm mũi họng, bạn cần áp dụng 1 chế độ sống lành mạnh bao gồm cả việc ăn uống (đủ chất, đủ lượng và cân đối giữa các thành phần dinh dưỡng), sinh hoạt và rèn luyện.",
+    "source_chunk_id": 2,
+    "eval_score": 0.755
+  },
+  {
+    "question": "Cách điều trị hiệu quả cho trẻ em bị viêm mũi họng là gì?",
+    "topic": "treatment",
+    "answer": "Trong trường hợp trẻ em bị viêm mũi họng, phụ huynh nên giữ ấm cho trẻ, cho trẻ uống nhiều nước và không nên dùng thuốc chống sổ mũi nếu chưa có sự tư vấn của bác sỹ.",
+    "citation": "...các biện pháp điều trị ở người lớn không được áp dụng đối với trẻ nhỏ nếu chưa có sự tư vấn của bác sỹ.",
+    "source_chunk_id": 2,
+    "eval_score": 0.799
+  },
+  {
+    "question": "Những ai là đối tượng có nguy cơ cao mắc viêm mũi họng?",
+    "topic": "risk_group",
+    "answer": "Trẻ nhỏ và đặc biệt là những trẻ có tiền sử suyễn có thể có nguy cơ cao hơn khi mắc viêm mũi họng, vì thuốc điều trị có thể làm tình trạng bệnh nặng hơn.",
+    "citation": "...nếu bé quá nhỏ, khả năng khạc còn yếu thì thuốc này sẽ làm nặng hơn tình trạng ho của bé, đặc biệt các bé có tiền căn suyễn có thể lên cơn suyễn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.835
+  },
+  {
+    "question": "Những loại thuốc nào có thể được sử dụng để điều trị bệnh ở người lớn?",
+    "topic": "treatment",
+    "answer": "Có một số loại thuốc bán không kê đơn có thể điều trị bệnh ở người lớn, bao gồm: giảm đau (pseudoephedrine, thuốc kết hợp với thuốc kháng histamin), kháng viêm không steroid (aspirin, ibuprofen), hoạt chất làm loãng chất nhầy (guaifenesin), thuốc trị ho (dextromethorphan, codeine), thuốc bổ sung kẽm, xịt mũi (fluticasone propionate), và thuốc kháng virus nếu bị nhiễm cúm.",
+    "citation": "Những loại thuốc bán không kê đơn sau đây có thể được sử dụng để điều trị bệnh ở người lớn: Thuốc giảm đau, như pseudoephedrine (SudafedÂ®) Thuốc giảm đau kết hợp với thuốc kháng histamin (Benadryl DÂ®, Claritin DÂ®) ... Thuốc kháng virus nếu bạn bị nhiễm cúm.",
+    "source_chunk_id": 3,
+    "eval_score": 0.842
+  },
+  {
+    "question": "Khi nào cần sử dụng kháng sinh cho bệnh nhân bị viêm họng?",
+    "topic": "treatment",
+    "answer": "Kháng sinh cần được sử dụng sớm, đủ liều và đúng liệu trình trong trường hợp bệnh nhân bị bội nhiễm hoặc viêm họng cấp do vi khuẩn. Điều này giúp ngăn chặn biến chứng và giảm thiểu nguy cơ biến chứng nặng hơn trong quá trình điều trị.",
+    "citation": "Nếu xác định bệnh nhân bị bội nhiễm hoặc viêm họng cấp do vi khuẩn thì bệnh cần được cho kháng sinh sớm, đủ liều và đúng liệu trình.",
+    "source_chunk_id": 3,
+    "eval_score": 0.859
+  },
+  {
+    "question": "Cần lưu ý điều gì khi sử dụng thuốc bổ sung kẽm trong điều trị bệnh?",
+    "topic": "treatment",
+    "answer": "Khi sử dụng thuốc bổ sung kẽm, bệnh nhân nên bổ sung khi bệnh vừa xuất hiện triệu chứng đầu tiên. Việc bổ sung kẽm giúp hỗ trợ hệ miễn dịch nhưng cần phải tuân thủ liều lượng thích hợp để tránh những tác dụng phụ không mong muốn.",
+    "citation": "Thuốc bổ bổ sung kẽm, cần được bổ sung khi bệnh mới xuất hiện những triệu chứng đầu tiên.",
+    "source_chunk_id": 3,
+    "eval_score": 0.846
+  },
+  {
+    "question": "Lợi ích của hoạt chất làm loãng chất nhầy trong điều trị bệnh hô hấp là gì?",
+    "topic": "treatment",
+    "answer": "Hoạt chất làm loãng chất nhầy, như guaifenesin, giúp làm giảm độ nhớt của chất nhầy trong đường hô hấp, từ đó hỗ trợ loại bỏ chất nhầy dễ dàng hơn và cải thiện tình trạng tắc nghẽn. Tuy nhiên, cần sử dụng đúng liều lượng và theo chỉ định của bác sĩ.",
+    "citation": "Hoạt chất làm loãng chất nhầy, như guaifenesin (MucinexÂ®).",
+    "source_chunk_id": 3,
+    "eval_score": 0.819
+  }
+]

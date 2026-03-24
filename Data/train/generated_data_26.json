@@ -1,0 +1,114 @@
+[
+  {
+    "question": "Các triệu chứng chính của bệnh phổi tắc nghẽn mạn tính (COPD) là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng chính của COPD bao gồm ho dai dẳng, thở khò khè, khó thở, cảm giác chật chỗ ở ngực và mệt mỏi.",
+    "citation": "COPD có thể gây ra các triệu chứng như: persistent cough, wheezing, shortness of breath, tight chest, fatigue.",
+    "source_chunk_id": 0,
+    "eval_score": 0.774
+  },
+  {
+    "question": "Các nguyên nhân nào có thể dẫn đến bệnh hen suyễn?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây ra bệnh hen suyễn vẫn chưa được biết rõ, nhưng nó thường xảy ra ở những người có người thân trong gia đình mắc bệnh hen suyễn, cùng với các điều kiện dị ứng khác như bệnh sốt cỏ và eczema, hoặc tiếp xúc với các dị nguyên hay tác nhân gây kích thích từ môi trường.",
+    "citation": "Its exact cause is unknown but is more likely to occur in people with: other close family members who have asthma, other allergy-related conditions, like hay fever and eczema, exposure to environmental allergens or irritants.",
+    "source_chunk_id": 0,
+    "eval_score": 0.851
+  },
+  {
+    "question": "Bệnh nhân bị COPD có thể áp dụng những phương pháp điều trị nào để kiểm soát triệu chứng?",
+    "topic": "treatment",
+    "answer": "Để kiểm soát triệu chứng của COPD, bệnh nhân có thể áp dụng các phương pháp điều trị như thuốc để mở thông đường hô hấp, phục hồi chức năng phổi, liệu pháp oxy, và trong một số trường hợp có thể cần phẫu thuật.",
+    "citation": "There's no cure for COPD, but you can manage symptoms with: medications to open the airways, pulmonary rehabilitation, oxygen therapy, surgery.",
+    "source_chunk_id": 0,
+    "eval_score": 0.896
+  },
+  {
+    "question": "Những yếu tố nào có thể làm tăng nguy cơ mắc bệnh ngưng thở khi ngủ tắc nghẽn (OSA)?",
+    "topic": "risk_group",
+    "answer": "Bệnh ngưng thở khi ngủ tắc nghẽn (OSA) thường xảy ra ở những người lớn tuổi, thừa cân, hoặc có tiền sử gia đình mắc OSA.",
+    "citation": "It’s more common with older age, obesity, or a family history of OSA.",
+    "source_chunk_id": 0,
+    "eval_score": 0.927
+  },
+  {
+    "question": "Những triệu chứng chính của bệnh ngưng thở khi ngủ (OSA) là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng chính của bệnh ngưng thở khi ngủ (OSA) bao gồm ngưng thở tạm thời trong khi ngủ, ngáy to, tiếng gào thét hoặc nghẹt thở trong khi ngủ, và mệt mỏi hoặc buồn ngủ quá mức vào ban ngày.",
+    "citation": "bệnh ngưng thở khi ngủ (OSA) là một tình trạng mà hơi thở của bạn ngừng lại theo chu kỳ trong khi bạn đang ngủ. Điều này có thể ngăn cơ thể bạn nhận đủ oxy và có thể dẫn đến các triệu chứng như: hơi thở mà ngừng lại tạm thời trong khi ngủ, ngáy to, tiếng gào thét hoặc nghẹt thở trong khi ngủ, buồn ngủ hoặc mệt mỏi quá mức vào ban ngày.",
+    "source_chunk_id": 1,
+    "eval_score": 0.702
+  },
+  {
+    "question": "Các triệu chứng nào có thể xuất hiện ở bệnh nhân mắc bệnh ung thư phổi?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của bệnh ung thư phổi bao gồm: ho kéo dài có thể có máu, khò khè, khó thở, giọng nói khàn, đau ngực, mệt mỏi, giảm cảm giác thèm ăn và giảm cân không rõ nguyên nhân.",
+    "citation": "Bệnh ung thư phổi có thể gây ra các triệu chứng như: ho kéo dài mà có thể mang theo máu, khò khè, khó thở, giọng nói khàn, đau ngực, mệt mỏi, giảm cảm giác thèm ăn, giảm cân không rõ nguyên nhân.",
+    "source_chunk_id": 1,
+    "eval_score": 0.7
+  },
+  {
+    "question": "Các triệu chứng phổ biến của ung thư phổi là gì?",
+    "topic": "symptom",
+    "answer": "Ung thư phổi có thể gây ra các triệu chứng như: ho kéo dài có thể có máu, thở khò khè, khó thở, giọng nói khàn, đau ngực, mệt mỏi, giảm cảm giác thèm ăn và giảm cân không rõ nguyên nhân.",
+    "citation": "It can cause symptoms like: persistent cough that may bring up blood, wheezing, shortness of breath, hoarse voice, chest pain, fatigue, reduced appetite, unexplained weight loss.",
+    "source_chunk_id": 2,
+    "eval_score": 0.799
+  },
+  {
+    "question": "Nguyên nhân chính gây ra ung thư phổi là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây ra ung thư phổi là hút thuốc, chiếm khoảng 85% các trường hợp ung thư phổi. Ngoài ra, các yếu tố nguy cơ khác bao gồm: tiền sử gia đình mắc ung thư phổi, tiếp xúc với khói thuốc, tiếp xúc nghề nghiệp với các chất độc hại, phơi nhiễm bức xạ, và ô nhiễm không khí lâu dài.",
+    "citation": "Smoking is the main risk factor for lung cancer and is estimated to cause 85% of all lung cancers. Other risk factors include: a family history of lung cancer, secondhand smoke exposure, occupational exposures to harmful substances, radiation exposure, including radon at home or receiving previous radiation therapy, long-term exposure to air pollution.",
+    "source_chunk_id": 2,
+    "eval_score": 0.953
+  },
+  {
+    "question": "Phương pháp điều trị nào được áp dụng cho ung thư phổi?",
+    "topic": "treatment",
+    "answer": "Điều trị ung thư phổi phụ thuộc vào loại và giai đoạn của bệnh. Các phương pháp điều trị có thể bao gồm: phẫu thuật, hóa trị, xạ trị, liệu pháp nhắm mục tiêu và liệu pháp miễn dịch.",
+    "citation": "Lung cancer treatment depends on the type and stage of the cancer. It may include one or a combination of: surgery, chemotherapy, radiation therapy, targeted therapy, immunotherapy.",
+    "source_chunk_id": 2,
+    "eval_score": 0.867
+  },
+  {
+    "question": "Ai là nhóm đối tượng có nguy cơ cao mắc bệnh lý hô hấp nghề nghiệp?",
+    "topic": "risk_group",
+    "answer": "Các nhóm đối tượng có nguy cơ cao mắc bệnh lý hô hấp nghề nghiệp bao gồm những người làm việc trong lĩnh vực khai thác mỏ, nông nghiệp và quân đội.",
+    "citation": "Certain occupations are at a higher risk of occupational lung diseases, such as those in mining, farming, and the military.",
+    "source_chunk_id": 2,
+    "eval_score": 0.887
+  },
+  {
+    "question": "Có cách nào để ngăn ngừa bệnh lý hô hấp hay không?",
+    "topic": "prevention",
+    "answer": "Không có cách nào chắc chắn để ngăn ngừa các bệnh lý hô hấp. Tuy nhiên, để giảm nguy cơ mắc các bệnh này, cần hạn chế tiếp xúc với khói thuốc, ô nhiễm không khí, và các chất độc hại khác.",
+    "citation": "There’s no surefire way to prevent respiratory diseases.",
+    "source_chunk_id": 2,
+    "eval_score": 0.855
+  },
+  {
+    "question": "Các yếu tố nào làm tăng nguy cơ mắc các bệnh hô hấp?",
+    "topic": "risk_group",
+    "answer": "Các yếu tố làm tăng nguy cơ mắc các bệnh hô hấp bao gồm hút thuốc, tiếp xúc với các chất độc hại như khói thuốc lá, ô nhiễm không khí, radon, amiăng, bụi silica, bụi than, bào tử nấm và phân động vật. Các tình trạng sức khỏe khác như béo phì cũng làm tăng nguy cơ mắc các bệnh như chứng ngưng thở khi ngủ (OSA) và các bệnh dị ứng có thể làm tăng nguy cơ mắc hen suyễn.",
+    "citation": "Smoking is a major risk factor for COPD and lung cancer. It’s also a risk factor for OSA and pulmonary hypertension. [...] Some other health conditions increase the risk of respiratory diseases. For example, obesity increases the risk of OSA. Allergic conditions can increase a person’s risk of asthma.",
+    "source_chunk_id": 3,
+    "eval_score": 0.911
+  },
+  {
+    "question": "Làm thế nào để ngăn ngừa các bệnh hô hấp thông thường?",
+    "topic": "prevention",
+    "answer": "Mặc dù không có phương pháp nào đảm bảo có thể phòng ngừa được các bệnh hô hấp, nhưng có một số bước có thể thực hiện để giảm nguy cơ như: tránh hoặc bỏ thuốc lá, tránh tiếp xúc kéo dài với khói thuốc lá, ô nhiễm không khí hoặc khói hóa chất, bảo vệ phổi và đường hô hấp tại nơi làm việc, nếu cần, kiểm tra nhà có radon nếu cần thiết, duy trì lối sống lành mạnh bằng cách ăn uống cân bằng, tập thể dục đều đặn, quản lý các điều kiện sức khỏe khác.",
+    "citation": "However, there are some steps you can take to reduce your risk: avoiding or quitting smoking [...] following healthy lifestyle strategies, like: eating a balanced diet, exercising regularly, [...] getting enough sleep [...] managing other underlying health conditions.",
+    "source_chunk_id": 3,
+    "eval_score": 0.828
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc các bệnh hô hấp?",
+    "topic": "risk_group",
+    "answer": "Các nhóm người có nguy cơ cao mắc các bệnh hô hấp thường bao gồm những người hút thuốc, những người sống gần khu vực ô nhiễm, những người có các tình trạng sức khỏe như béo phì hoặc các bệnh dị ứng mà có thể làm tăng nguy cơ mắc hen suyễn.",
+    "citation": "Specific risk factors can vary depending on the type of respiratory disease. However, many respiratory diseases share some risk factors.",
+    "source_chunk_id": 3,
+    "eval_score": 0.827
+  }
+]

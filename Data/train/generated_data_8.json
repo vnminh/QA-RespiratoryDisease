@@ -1,0 +1,202 @@
+[
+  {
+    "question": "Bệnh hô hấp là gì và triệu chứng phổ biến của nó là gì?",
+    "topic": "symptom",
+    "answer": "Bệnh hô hấp là bệnh lý gây ảnh hưởng đến các cơ quan, mô trong phổi và hệ thống đường thở, làm cho việc trao đổi khí khó khăn hơn. Triệu chứng của bệnh hô hấp có thể bao gồm ho, khó thở, thở khò khè và đau ngực.",
+    "citation": "Bệnh hô hấp là bệnh lý gây ảnh hưởng đến các cơ quan, các mô trong phổi, hệ thống đường thở làm cho quá trình trao đổi khí trở nên khó khăn hơn.",
+    "source_chunk_id": 0,
+    "eval_score": 0.889
+  },
+  {
+    "question": "Những nguyên nhân nào phổ biến dẫn đến bệnh hô hấp?",
+    "topic": "cause",
+    "answer": "Nguyên nhân phổ biến gây ra bệnh hô hấp bao gồm ô nhiễm không khí, bụi mịn, virus cúm, và các tác nhân như phế cầu. Thay đổi thời tiết cũng có thể làm tăng nguy cơ mắc bệnh hô hấp.",
+    "citation": "Thời tiết thay đổi thất thường, không khí ô nhiễm, nhiều bụi mịn khiến cho các bệnh đường hô hấp ngày càng phổ biến. Đặc biệt là sau đợt dịch Covid-19 bùng phát, tác nhân gây bệnh hô hấp như cúm, phế cầu,... càng dễ dàng tấn công.",
+    "source_chunk_id": 0,
+    "eval_score": 0.834
+  },
+  {
+    "question": "Cần điều trị bệnh hô hấp như thế nào để tránh những biến chứng nguy hiểm?",
+    "topic": "treatment",
+    "answer": "Để điều trị bệnh hô hấp hiệu quả, cần xác định đúng nguyên nhân và thực hiện điều trị kịp thời, bao gồm việc sử dụng thuốc theo chỉ định của bác sĩ và thực hiện các biện pháp hỗ trợ như vệ sinh đường hô hấp. Nếu không được điều trị kịp thời, bệnh có thể tiến triển thành viêm phổi và các biến chứng nguy hiểm khác.",
+    "citation": "Hơn 25% các mắc bệnh đường hô hấp nếu không được điều trị kịp thời và đúng cách sẽ tiến triển sang viêm phổi cùng nhiều biến chứng nguy hiểm khác.",
+    "source_chunk_id": 0,
+    "eval_score": 0.841
+  },
+  {
+    "question": "Ai là nhóm đối tượng có nguy cơ cao mắc bệnh hô hấp?",
+    "topic": "risk_group",
+    "answer": "Nhóm đối tượng có nguy cơ cao mắc bệnh hô hấp bao gồm trẻ em, người cao tuổi và những người có bệnh lý nền. Các nhóm này dễ dàng bị tấn công bởi các tác nhân gây bệnh hô hấp và có thể trải qua các biến chứng nghiêm trọng.",
+    "citation": "đặc biệt là sau đợt dịch Covid-19 bùng phát, tác nhân gây bệnh hô hấp như cúm, phế cầu,... càng dễ dàng tấn công và gây biến chứng nhanh chóng cho các đối tượng trẻ em, người cao tuổi, người có bệnh lý nền.",
+    "source_chunk_id": 0,
+    "eval_score": 0.918
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh hô hấp hiệu quả?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh hô hấp, việc cập nhật kiến thức bệnh học là rất quan trọng. Cần thực hiện các biện pháp bảo vệ sức khỏe như tránh xa ô nhiễm, thường xuyên vệ sinh tay, giữ ấm cơ thể trong thời tiết lạnh, và tiêm phòng vắc xin khi có thể.",
+    "citation": "Chính vì vậy, cập nhật kiến thức bệnh học rất quan trọng trong việc phòng ngừa các bệnh đường hô hấp, bảo vệ sức khỏe bản thân, gia đình và cộng đồng.",
+    "source_chunk_id": 0,
+    "eval_score": 0.815
+  },
+  {
+    "question": "Những triệu chứng thường gặp của bệnh đường hô hấp là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp của bệnh đường hô hấp thường rất đa dạng và có thể bao gồm ho, khó thở, tức ngực, hắt hơi, mệt mỏi và sốt. Tuy nhiên, mỗi loại bệnh đều có triệu chứng riêng biệt và có thể cần thuốc điều trị cụ thể.",
+    "citation": "Bệnh đường hô hấp phân thành các thể bệnh khác nhau, mỗi loại bệnh đều có triệu chứng riêng.",
+    "source_chunk_id": 1,
+    "eval_score": 0.84
+  },
+  {
+    "question": "Nguyên nhân phổ biến nhất gây ra bệnh đường hô hấp là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân phổ biến nhất gây ra bệnh đường hô hấp là nhiễm trùng, trong đó virus, vi khuẩn và nấm là những tác nhân chính. Thời điểm giao mùa cũng làm tăng nguy cơ các tác nhân này xâm nhập vào cơ thể.",
+    "citation": "Nhiễm trùng là nguyên nhân phổ biến nhất gây ra các bệnh đường hô hấp. Trong đó, có 3 tác nhân gây nhiễm trùng đường hô hấp: virus, vi khuẩn, nấm.",
+    "source_chunk_id": 1,
+    "eval_score": 0.993
+  },
+  {
+    "question": "Biện pháp phòng ngừa nào có thể giúp giảm thiểu nguy cơ mắc bệnh đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Biện pháp phòng ngừa hiệu quả bao gồm giữ vệ sinh cá nhân, tránh tiếp xúc với những người bị nhiễm bệnh, cải thiện chất lượng không khí trong nhà, cũng như tiêm phòng vaccine khi cần thiết. Chú ý bảo vệ sức khỏe đặc biệt khi thời tiết thay đổi.",
+    "citation": "Môi trường sống ô nhiễm làm tăng nguy cơ mắc các bệnh đường hô hấp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.917
+  },
+  {
+    "question": "Ai là nhóm đối tượng có nguy cơ cao mắc bệnh đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Trẻ em và người có hệ miễn dịch yếu như người già hoặc bệnh nhân mắc bệnh mạn tính thường có nguy cơ cao mắc bệnh đường hô hấp. Đặc biệt, môi trường ô nhiễm và điều kiện thời tiết bất lợi cũng làm tăng nguy cơ cho các đối tượng này.",
+    "citation": "Bệnh đường hô hấp phổ biến thường gặp nhất ở trẻ em, diễn ra theo mùa ở nước ta và nhiều nước trên thế giới.",
+    "source_chunk_id": 1,
+    "eval_score": 0.884
+  },
+  {
+    "question": "Làm thế nào để chẩn đoán một bệnh đường hô hấp?",
+    "topic": "diagnosis",
+    "answer": "Chẩn đoán các bệnh đường hô hấp thường dựa trên lịch sử bệnh sử, các triệu chứng lâm sàng và có thể cần làm thêm xét nghiệm như chụp X-quang, xét nghiệm máu hoặc mẫu dịch hô hấp để xác định tác nhân gây bệnh.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 1,
+    "eval_score": 0.702
+  },
+  {
+    "question": "Những nguyên nhân nào có thể gây ra bệnh hô hấp?",
+    "topic": "cause",
+    "answer": "Bệnh hô hấp có thể do nhiều nguyên nhân khác nhau như dị ứng, hút thuốc, chấn thương, và ung thư. Trong đó, dị ứng thường liên quan đến phản ứng của hệ miễn dịch với các hóa chất như phấn hoa và lông động vật.",
+    "citation": "Các nguyên nhân bệnh hô hấp có thể đến từ nhiều nguyên nhân khác như dị ứng, hút thuốc, chấn thương, ung thư,... Dị ứng: Hệ thống miễn dịch của một số người nhạy cảm với hóa chất cụ thể như phấn hoa, lông động vật, nước hoa,...",
+    "source_chunk_id": 2,
+    "eval_score": 0.802
+  },
+  {
+    "question": "Nguyên nhân gây ra các bệnh đường hô hấp là gì?",
+    "topic": "cause",
+    "answer": "Thông thường, các bệnh lý đường hô hấp chủ yếu do virus gây ra, theo đó có thể có thêm vi khuẩn là nguyên nhân nhưng ít phổ biến hơn.",
+    "citation": "Các bệnh lý đường hô hấp chủ yếu do virus gây ra.",
+    "source_chunk_id": 3,
+    "eval_score": 0.911
+  },
+  {
+    "question": "Các phương pháp phòng ngừa bệnh đường hô hấp là gì?",
+    "topic": "prevention",
+    "answer": "Các phương pháp phòng ngừa bệnh đường hô hấp bao gồm tiêm chủng, có chế độ dinh dưỡng khoa học, vệ sinh cá nhân sạch sẽ, bỏ thói quen xấu như hút thuốc, giữ ấm cơ thể, mang khẩu trang khi ra ngoài, và hạn chế đến những nơi đông người hay nhiều khói bụi.",
+    "citation": "Một số giải pháp phòng ngừa hiệu quả được các chuyên gia y tế khuyến cáo như: tiêm chủng, có chế độ dinh dưỡng khoa học, vệ sinh cá nhân sạch sẽ, bỏ thói quen xấu như hút thuốc,...",
+    "source_chunk_id": 3,
+    "eval_score": 0.922
+  },
+  {
+    "question": "Cách chẩn đoán bệnh đường hô hấp được thực hiện như thế nào?",
+    "topic": "diagnosis",
+    "answer": "Để chẩn đoán bệnh đường hô hấp, bác sĩ sẽ khai thác tiền sử bệnh lý, kiểm tra hơi thở bằng ống nghe, quan sát cổ họng, tai, mũi, và có thể yêu cầu thực hiện chụp X-quang, chụp CT hoặc kiểm tra chức năng phổi.",
+    "citation": "Để chẩn đoán các bệnh đường hô hấp, các bác sĩ sẽ khai thác tiền sử bệnh lý, tiến hành kiểm tra hơi thở bằng cách sử dụng ống nghe để lắng nghe âm thanh bất thường trong phổi khi thở.",
+    "source_chunk_id": 3,
+    "eval_score": 0.928
+  },
+  {
+    "question": "Việc điều trị bệnh đường hô hấp thường bao gồm những phương pháp nào?",
+    "topic": "treatment",
+    "answer": "Việc điều trị bệnh đường hô hấp chủ yếu tập trung vào điều trị các triệu chứng bệnh. Hầu hết trường hợp có thể tự điều trị tại nhà mà không cần thăm khám bác sĩ, và trong trường hợp viêm đường hô hấp do vi khuẩn, có thể sử dụng thuốc kháng sinh.",
+    "citation": "Hầu hết có thể tự điều trị khỏi tại nhà mà không cần đến thăm khám bác sĩ và sử dụng thuốc.",
+    "source_chunk_id": 3,
+    "eval_score": 0.849
+  },
+  {
+    "question": "Các bác sĩ sẽ thực hiện những bước nào để chẩn đoán bệnh đường hô hấp?",
+    "topic": "chẩn đoán",
+    "answer": "Để chẩn đoán bệnh đường hô hấp, bác sĩ sẽ khai thác tiền sử bệnh lý, kiểm tra hơi thở bằng ống nghe, quan sát cổ họng, tai, mũi của bệnh nhân và có thể yêu cầu các xét nghiệm như chụp X-quang, chụp CT hoặc kiểm tra chức năng phổi.",
+    "citation": "Để chẩn đoán các bệnh đường hô hấp, các bác sĩ sẽ khai thác tiền sử bệnh lý, tiến hành kiểm tra hơi thở bằng cách sử dụng ống nghe để lắng nghe âm thanh bất thường trong phổi khi thở. Bên cạnh đó, bác sĩ cũng quan sát cổ họng, tai, mũi của bệnh nhân. Nếu có các dấu hiệu mắc bệnh đường hô hấp, bác sĩ sẽ yêu cầu bệnh nhân chụp X-quang, chụp CT hoặc kiểm tra tình trạng phổi.",
+    "source_chunk_id": 4,
+    "eval_score": 0.934
+  },
+  {
+    "question": "Nguyên nhân chính gây ra các bệnh lý đường hô hấp là gì?",
+    "topic": "nguyên nhân",
+    "answer": "Các bệnh lý đường hô hấp chủ yếu do virus gây ra.",
+    "citation": "Các bệnh lý đường hô hấp chủ yếu do virus gây ra.",
+    "source_chunk_id": 4,
+    "eval_score": 0.92
+  },
+  {
+    "question": "Phương pháp điều trị nào được áp dụng khi bệnh đường hô hấp nặng?",
+    "topic": "điều trị",
+    "answer": "Khi bệnh đường hô hấp nặng có liên quan đến chức năng phổi, điều trị cần được chỉ định từ bác sĩ gồm: dùng thuốc đặc trị, phẫu thuật, cung cấp oxy bổ sung, và phục hồi chức năng phổi.",
+    "citation": "Trong trường hợp bệnh nặng liên quan đến chức năng phổi, việc điều trị cần được chỉ định từ bác sĩ bao gồm: Sử dụng các loại thuốc đặc trị, phẫu thuật, sử dụng nguồn cung cấp oxy bổ sung, hoạt động phục hồi chức năng phổi.",
+    "source_chunk_id": 4,
+    "eval_score": 0.919
+  },
+  {
+    "question": "Các biện pháp nào có thể phòng ngừa bệnh đường hô hấp?",
+    "topic": "phòng ngừa",
+    "answer": "Bệnh hô hấp có thể phòng ngừa qua việc tiêm phòng đầy đủ, đúng lịch cho trẻ và cả gia đình để giảm nguy cơ mắc bệnh và hạn chế nguy cơ tử vong.",
+    "citation": "Hiện nay một số bệnh hô hấp như cúm, viêm phổi do phế cầu, viêm phổi do HIB, ho gà, bạch hầu... đã có thể phòng ngừa được bằng vắc xin, phụ huynh cần chủ động tiêm phòng đầy đủ, đúng lịch cho trẻ và cả gia đình để giảm nguy cơ mắc bệnh, triệu chứng bệnh giảm nhẹ và hạn chế tối đa nguy cơ tử vong.",
+    "source_chunk_id": 4,
+    "eval_score": 0.852
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh đường hô hấp?",
+    "topic": "nhóm nguy cơ",
+    "answer": "Trẻ nhỏ, người cao tuổi và những người có hệ miễn dịch yếu là nhóm người có nguy cơ cao mắc bệnh đường hô hấp.",
+    "citation": "Bệnh hô hấp xảy ra quanh năm, đặc biệt là tại thời điểm giao mùa. Trẻ nhỏ, người cao tuổi, người có hệ miễn dịch yếu là...",
+    "source_chunk_id": 4,
+    "eval_score": 0.871
+  },
+  {
+    "question": "Bệnh hô hấp nào có tần suất mắc nhiều nhất vào thời điểm nào trong năm?",
+    "topic": "risk_group",
+    "answer": "Bệnh hô hấp xảy ra quanh năm, nhưng tần suất mắc nhiều nhất là vào thời điểm giao mùa, khi thời tiết thất thường.",
+    "citation": "Các bệnh về đường hô hấp thường xảy ra quanh năm, nhưng tần suất mắc nhiều nhất là vào thời điểm giao mùa, thời tiết thất thường.",
+    "source_chunk_id": 5,
+    "eval_score": 0.937
+  },
+  {
+    "question": "Nguyên nhân nào gây ra các bệnh về đường hô hấp thường gặp ở trẻ em?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây ra các bệnh về đường hô hấp ở trẻ em chủ yếu liên quan đến thời tiết giao mùa và sự thay đổi khí hậu, điều này làm gia tăng nguy cơ mắc bệnh.",
+    "citation": "Bệnh hô hấp ở trẻ em có thể xảy ra quanh năm, tuy nhiên thời tiết giao mùa, nắng mưa thất thường là lúc trẻ dễ mắc.",
+    "source_chunk_id": 5,
+    "eval_score": 0.809
+  },
+  {
+    "question": "Các triệu chứng cảnh báo viêm phổi ở trẻ em cần lưu ý là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng cảnh báo viêm phổi ở trẻ em có thể bao gồm ho, sốt cao, khó thở, và có thể kèm theo màu sắc bất thường của đờm.",
+    "citation": "Dấu hiệu nhận biết viêm phổi nặng ở trẻ em?",
+    "source_chunk_id": 5,
+    "eval_score": 0.831
+  },
+  {
+    "question": "Cách phòng tránh các bệnh về đường hô hấp mà cha mẹ nên áp dụng là gì?",
+    "topic": "prevention",
+    "answer": "Cha mẹ nên chú ý đến việc giữ ấm cho trẻ, đảm bảo vệ sinh tay và môi trường xung quanh sạch sẽ, cũng như tiêm phòng đầy đủ cho trẻ.",
+    "citation": "19 cách phòng tránh các bệnh về đường hô hấp nên áp dụng ngay.",
+    "source_chunk_id": 5,
+    "eval_score": 0.861
+  },
+  {
+    "question": "Biến chứng nào có thể xảy ra nếu trẻ mắc viêm phổi nặng?",
+    "topic": "complication",
+    "answer": "Nếu trẻ mắc viêm phổi nặng, có nguy cơ cao phải nhập viện điều trị thời gian dài và có thể gặp nhiều biến chứng, thậm chí tử vong.",
+    "citation": "Trẻ viêm phổi nặng phải nhập viện điều trị thời gian dài, nguy cơ cao phải chịu nhiều biến chứng di chứng, thậm chí tử vong.",
+    "source_chunk_id": 5,
+    "eval_score": 0.853
+  }
+]

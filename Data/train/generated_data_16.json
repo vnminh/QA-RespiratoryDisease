@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Các triệu chứng của bệnh đường hô hấp thường gặp là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của bệnh đường hô hấp thường gặp có thể bao gồm ho, khó thở, sốt và cảm giác nặng ngực.",
+    "citation": "Các triệu chứng của bệnh đường hô hấp thường gặp có thể bao gồm ho, khó thở, sốt và cảm giác nặng ngực.",
+    "source_chunk_id": 0,
+    "eval_score": 0.707
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh đường hô hấp, bạn nên giữ gìn vệ sinh cá nhân tốt, sử dụng khẩu trang khi tiếp xúc với môi trường ô nhiễm và tiêm vắc-xin phòng ngừa khi cần thiết.",
+    "citation": "Để phòng ngừa bệnh đường hô hấp, bạn nên giữ gìn vệ sinh cá nhân tốt, sử dụng khẩu trang khi tiếp xúc với môi trường ô nhiễm và tiêm vắc-xin phòng ngừa khi cần thiết.",
+    "source_chunk_id": 0,
+    "eval_score": 0.724
+  }
+]

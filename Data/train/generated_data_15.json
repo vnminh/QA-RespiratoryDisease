@@ -1,0 +1,178 @@
+[
+  {
+    "question": "Các triệu chứng khi mắc bệnh đường hô hấp do virus và vi khuẩn khác nhau như thế nào?",
+    "topic": "symptom",
+    "answer": "Triệu chứng bệnh đường hô hấp do virus thường là chảy nhiều dịch mũi loãng, trong. Trong khi đó, nếu tác nhân gây bệnh là vi khuẩn, triệu chứng sẽ là chảy dịch mũi màu xanh hoặc vàng, đặc, có thể có mùi hôi.",
+    "citation": "Nếu mắc bệnh đường hô hấp do virus, người bệnh sẽ gặp triệu chứng chảy nhiều dịch mũi loãng, trong. Nếu tác nhân gây bệnh là vi khuẩn, người bệnh sẽ gặp triệu chứng chảy dịch mũi màu xanh/vàng, đặc, có thể có mùi hôi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.956
+  },
+  {
+    "question": "Những tác nhân môi trường nào có thể làm tăng nguy cơ mắc bệnh đường hô hấp?",
+    "topic": "cause",
+    "answer": "Các yếu tố như virus, vi khuẩn, thời tiết thay đổi thất thường, độc tố từ môi trường (hóa chất độc hại, khói thuốc lá), không gian bí bách và thiếu ánh nắng mặt trời đều có thể gây hại cho hệ hô hấp và làm tăng nguy cơ mắc bệnh.",
+    "citation": "Dưới đây là các tác nhân gây hại cho hệ hô hấp thường gặp, có thể gây ra hoặc làm tăng nguy cơ mắc các bệnh lý về đường hô hấp: Virus, vi khuẩn; Thời tiết, khí hậu; Các độc tố từ môi trường; Không gian bí bách, kém lưu thông; Thiếu ánh nắng mặt trời.",
+    "source_chunk_id": 0,
+    "eval_score": 0.882
+  },
+  {
+    "question": "Có những biện pháp gì để phòng tránh các bệnh lý về hệ hô hấp?",
+    "topic": "prevention",
+    "answer": "Để phòng tránh bệnh lý về hệ hô hấp, cần chú ý làm sạch không khí trong nhà, thông thoáng không gian sống, hạn chế sử dụng thuốc lá và bảo vệ tránh tiếp xúc với các hóa chất độc hại. Thường xuyên rửa tay và giữ vệ sinh đường hô hấp cũng là biện pháp quan trọng.",
+    "citation": "Nhận biết các tác nhân gây hại cho hệ hô hấp giúp mỗi người chủ động phòng tránh bệnh hiệu quả.",
+    "source_chunk_id": 0,
+    "eval_score": 0.895
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao đối với các bệnh lý hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những người có hệ miễn dịch yếu, trẻ em, người cao tuổi, và những người thường xuyên tiếp xúc với các chất độc hại trong môi trường như khói thuốc lá có nguy cơ cao mắc các bệnh lý về đường hô hấp.",
+    "citation": "Thế nhưng khi vi khuẩn, virus xâm nhập vào cơ thể người có sức đề kháng yếu, chúng có thể làm bùng phát các bệnh lý về đường hô hấp.",
+    "source_chunk_id": 0,
+    "eval_score": 0.907
+  },
+  {
+    "question": "Có thể điều trị bệnh lý do virus và vi khuẩn gây ra như thế nào?",
+    "topic": "treatment",
+    "answer": "Điều trị bệnh do virus thường chủ yếu là điều trị triệu chứng như sử dụng thuốc giảm đau, hạ sốt và uống nhiều nước. Trong trường hợp mắc bệnh do vi khuẩn, có thể cần phải sử dụng kháng sinh theo chỉ định của bác sĩ.",
+    "citation": "Bệnh lý về đường hô hấp do vi khuẩn thường kéo dài hơn.",
+    "source_chunk_id": 0,
+    "eval_score": 0.911
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp ở người mắc bệnh phổi tắc nghẽn mãn tính?",
+    "topic": "symptom",
+    "answer": "Người bệnh phổi tắc nghẽn mãn tính thường cảm thấy khó thở và mệt mỏi, đặc biệt là khi gặp các đợt kịch phát. Những triệu chứng này có thể ảnh hưởng nghiêm trọng đến chất lượng cuộc sống của họ.",
+    "citation": "Người bệnh phổi tắc nghẽn mãn tính luôn cảm thấy khó thở, mệt mỏi, nhất là khi gặp các đợt kịch phát.",
+    "source_chunk_id": 1,
+    "eval_score": 0.914
+  },
+  {
+    "question": "Nguyên nhân nào có thể dẫn đến tình trạng viêm đường hô hấp?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây viêm đường hô hấp có thể bao gồm tiếp xúc với các chất kích thích chứa độc tố, như khói thuốc lá, và môi trường sống bí bách, kém lưu thông không khí. Những tác động này có thể làm cho hệ hô hấp nhạy cảm và dễ bị viêm hơn.",
+    "citation": "Một người phải tiếp xúc thường xuyên với các chất kích thích chứa độc tố sẽ có hệ hô hấp nhạy cảm và dễ bị viêm hơn.",
+    "source_chunk_id": 1,
+    "eval_score": 0.85
+  },
+  {
+    "question": "Cách nào có thể phòng ngừa bệnh đường hô hấp trong các môi trường sống không tốt?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh đường hô hấp, cần cải thiện thông gió trong không gian sống, làm việc và ngủ nghỉ. Đồng thời, việc tạo điều kiện ánh nắng mặt trời trong những cuộc sống hàng ngày cũng rất quan trọng để tiêu diệt các tác nhân gây hại trong môi trường.",
+    "citation": "Môi trường sống, ngủ nghỉ, làm việc bí bách, không khí kém lưu thông, tù đọng là môi trường lý tưởng để các loại vi khuẩn, virus, nấm mốc sinh sôi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.84
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc các bệnh về đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Nhóm người có sức đề kháng yếu có nguy cơ cao mắc các bệnh về đường hô hấp khi tiếp xúc với vi khuẩn hoặc virus. Điều này đặc biệt đúng với những người sống trong môi trường có không khí kém lưu thông và độ ẩm cao.",
+    "citation": "Ở những người có sức đề kháng tốt, vi khuẩn, virus có thể không gây ra bệnh khi xâm nhập vào cơ thể. Thế nhưng khi vi khuẩn, virus xâm nhập vào cơ thể người có sức đề kháng yếu, chúng có thể làm bùng phát các bệnh lý về đường hô hấp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.906
+  },
+  {
+    "question": "Bệnh xơ nang có ảnh hưởng như thế nào đến hệ hô hấp?",
+    "topic": "complication",
+    "answer": "Bệnh xơ nang dẫn đến sự tích tụ chất nhầy dư thừa trong phổi, làm tắc nghẽn đường thở và gây viêm kéo dài trong hệ hô hấp. Điều này không chỉ khiến bệnh nhân gặp khó khăn trong hô hấp mà còn tiềm ẩn nguy cơ nhiễm trùng phổi.",
+    "citation": "Người mắc phải căn bệnh di truyền này có lượng chất nhầy dư thừa trong phổi, làm đường thở bị tắc nghẽn.",
+    "source_chunk_id": 1,
+    "eval_score": 0.945
+  },
+  {
+    "question": "Triệu chứng của bệnh xơ nang là gì?",
+    "topic": "symptom",
+    "answer": "Bệnh xơ nang gây ra triệu chứng viêm đường hô hấp kéo dài mà có thể biểu hiện nhẹ hơn hoặc nặng hơn tùy theo từng đợt. Tình trạng này còn dẫn đến sự tắc nghẽn đường thở do lượng chất nhầy dư thừa trong phổi.",
+    "citation": "...làm đường thở bị tắc nghẽn. Đây cũng là tác nhân gây hại cho hệ hô hấp, khiến hệ hô hấp bị viêm kéo dài, biểu hiện triệu chứng nhẹ hơn hoặc nặng hơn (tùy vào từng đợt).",
+    "source_chunk_id": 2,
+    "eval_score": 0.87
+  },
+  {
+    "question": "Nguyên nhân nào gây ra bệnh thuyên tắc phổi?",
+    "topic": "cause",
+    "answer": "Bệnh thuyên tắc phổi thường do cục máu đông lớn trong phổi, làm giảm lưu lượng máu đến phổi và có thể đe dọa tính mạng người bệnh.",
+    "citation": "Cục máu đông có kích thước lớn có thể đe dọa tính mạng của người bệnh. Ở người bệnh thuyên tắc phổi, lưu lượng máu đi đến phổi ít hơn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.86
+  },
+  {
+    "question": "Cách phòng bệnh đường hô hấp hiệu quả là gì?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh đường hô hấp, mọi người nên tiêm vắc xin hàng năm, vệ sinh răng miệng sạch sẽ, và từ bỏ thói quen hút thuốc. Ngoài ra, sử dụng khẩu trang khi ở nơi đông người và duy trì môi trường sống trong lành cũng rất quan trọng.",
+    "citation": "Dưới đây là một số cách có thể giúp bạn phòng tránh các căn bệnh về đường hô hấp hiệu quả: Tiêm vắc xin, vệ sinh răng miệng sạch sẽ, từ bỏ những thói quen có thể tác động đến hệ hô hấp...",
+    "source_chunk_id": 2,
+    "eval_score": 0.88
+  },
+  {
+    "question": "Bệnh ung thư phổi có thể gây ra những biến chứng gì?",
+    "topic": "complication",
+    "answer": "Bệnh ung thư phổi có thể dẫn đến suy giảm chức năng phổi nghiêm trọng và các biến chứng khác nhau ở đường hô hấp, tạo ra nhiều vấn đề sức khỏe khác cạnh bên.",
+    "citation": "Những biến chứng của bệnh ung thư phổi đều có thể dẫn đến các căn bệnh khác nhau ở đường hô hấp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.86
+  },
+  {
+    "question": "Lợi ích của việc kiểm tra sức khỏe định kỳ là gì?",
+    "topic": "risk_group",
+    "answer": "Kiểm tra sức khỏe định kỳ giúp bác sĩ phát hiện sớm các vấn đề về hệ hô hấp mà người bệnh có thể mắc phải, từ đó có thể đề xuất phương pháp điều trị và phòng ngừa biến chứng kịp thời.",
+    "citation": "Thông qua việc kiểm tra sức khỏe định kỳ, bác sĩ có thể phát hiện sớm những vấn đề hô hấp mà người bệnh đang mắc phải, từ đó kịp thời đề ra phương hướng chữa trị, phòng tránh biến chứng.",
+    "source_chunk_id": 2,
+    "eval_score": 0.91
+  },
+  {
+    "question": "Tại sao việc tập thể dục đều đặn lại quan trọng cho sức khỏe hệ hô hấp?",
+    "topic": "prevention",
+    "answer": "Tập thể dục đều đặn giúp tăng cường sức khỏe cho hệ hô hấp, cải thiện sự linh hoạt của phổi.",
+    "citation": "Luyện tập thể dục giúp chúng ta tăng cường sức khỏe cho hệ hô hấp, cải thiện sự linh hoạt của phổi.",
+    "source_chunk_id": 3,
+    "eval_score": 0.839
+  },
+  {
+    "question": "Những biện pháp nào nên được áp dụng để ngăn ngừa tình trạng nhiễm trùng đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Khi đến nơi đông người, môi trường khói thuốc, có không khí ô nhiễm, bạn nên đeo khẩu trang để bảo vệ đường hô hấp. Trồng cây xanh ở nơi làm việc và nhà ở cũng là một biện pháp hiệu quả.",
+    "citation": "Khi đến nơi đông người, môi trường khói thuốc, có không khí ô nhiễm... bạn nên đeo khẩu trang để góp phần bảo vệ đường hô hấp. Mỗi người cũng nên trồng thêm cây xanh ở nơi làm việc, xung quanh nhà.",
+    "source_chunk_id": 3,
+    "eval_score": 0.829
+  },
+  {
+    "question": "Chế độ dinh dưỡng nào là tốt nhất để duy trì sức khỏe hệ hô hấp?",
+    "topic": "treatment",
+    "answer": "Cha mẹ nên áp dụng khẩu phần ăn uống có nhiều trái cây, rau xanh, và uống đủ nước (nước ấm) để giúp duy trì sức khỏe cho hệ hô hấp.",
+    "citation": "Áp dụng khẩu phần ăn uống có nhiều trái cây, rau xanh, uống đủ nước (nước ấm) để giúp duy trì sức khỏe cho hệ hô hấp.",
+    "source_chunk_id": 3,
+    "eval_score": 0.849
+  },
+  {
+    "question": "Tại sao việc kiểm tra sức khỏe định kỳ lại quan trọng đối với hệ hô hấp?",
+    "topic": "diagnosis",
+    "answer": "Thông qua việc kiểm tra sức khỏe định kỳ, bác sĩ có thể phát hiện sớm những vấn đề hô hấp mà người bệnh đang mắc phải, từ đó kịp thời đề ra phương hướng chữa trị, phòng tránh biến chứng.",
+    "citation": "Thông qua việc kiểm tra sức khỏe định kỳ, bác sĩ có thể phát hiện sớm những vấn đề hô hấp mà người bệnh đang mắc phải, từ đó kịp thời đề ra phương hướng chữa trị, phòng tránh biến chứng.",
+    "source_chunk_id": 3,
+    "eval_score": 0.904
+  },
+  {
+    "question": "Những người nào cần đặc biệt chú ý đến sức khỏe hệ hô hấp?",
+    "topic": "risk_group",
+    "answer": "Mỗi người cần chủ động phòng tránh các tác nhân gây hại cho hệ hô hấp để góp phần ngăn chặn nguy cơ mắc phải những bệnh lý về đường hô hấp, đặc biệt là những người có tiền sử bệnh lý hô hấp.",
+    "citation": "Mỗi người cần chủ động phòng tránh các tác nhân gây hại cho hệ hô hấp để góp phần ngăn chặn nguy cơ mắc phải những bệnh lý về đường hô hấp.",
+    "source_chunk_id": 3,
+    "eval_score": 0.815
+  },
+  {
+    "question": "Dấu hiệu nào cho thấy người bệnh cần thăm khám ngay nếu nghi ngờ mắc bệnh đường hô hấp?",
+    "topic": "symptom",
+    "answer": "Người bệnh cần nhanh chóng đến cơ sở y tế uy tín thăm khám ngay khi có dấu hiệu mắc bệnh đường hô hấp.",
+    "citation": "Ngay khi có dấu hiệu mắc bệnh đường hô hấp, người bệnh cần nhanh chóng đến cơ sở y tế uy tín thăm khám.",
+    "source_chunk_id": 4,
+    "eval_score": 0.81
+  },
+  {
+    "question": "Cần làm gì khi có triệu chứng bệnh đường hô hấp?",
+    "topic": "treatment",
+    "answer": "Người bệnh nên đến ngay cơ sở y tế uy tín để được thăm khám và điều trị kịp thời.",
+    "citation": "Ngay khi có dấu hiệu mắc bệnh đường hô hấp, người bệnh cần nhanh chóng đến cơ sở y tế uy tín thăm khám.",
+    "source_chunk_id": 4,
+    "eval_score": 0.81
+  }
+]

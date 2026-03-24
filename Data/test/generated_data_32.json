@@ -1,0 +1,170 @@
+[
+  {
+    "question": "Triệu chứng của bệnh viêm phổi là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng chính của bệnh viêm phổi bao gồm ho, sốt, khó thở và đau ngực. Những dấu hiệu này có thể trở nên nghiêm trọng và nên được chú ý. Nếu triệu chứng kéo dài hoặc trở nặng, cần phải tìm kiếm sự trợ giúp y tế ngay lập tức.",
+    "citation": "Bệnh viêm phổi, nguyên nhân, triệu chứng, chẩn đoán, điều trị.",
+    "source_chunk_id": 0,
+    "eval_score": 0.813
+  },
+  {
+    "question": "Nguyên nhân nào thường gây ra viêm phổi?",
+    "topic": "cause",
+    "answer": "Viêm phổi thường xảy ra do nhiễm trùng virus hoặc vi khuẩn. Ngoài ra, một số yếu tố nguy cơ như tiếp xúc với khói thuốc lá hoặc ô nhiễm không khí có thể làm tăng khả năng mắc bệnh.",
+    "citation": "Những bệnh lý gặp phải ở hệ hô hấp 3.5 Viêm phổi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.892
+  },
+  {
+    "question": "Có phương pháp điều trị nào cho bệnh hen suyễn không?",
+    "topic": "treatment",
+    "answer": "Hen suyễn thường được điều trị bằng thuốc chống viêm và thuốc giãn phế quản. Việc theo dõi và quản lý tình trạng bệnh là rất cần thiết. Bệnh nhân cần được hướng dẫn sử dụng thuốc đúng cách và hình thành thói quen kiểm soát triệu chứng hàng ngày.",
+    "citation": "3.1 Hen suyễn.",
+    "source_chunk_id": 0,
+    "eval_score": 0.711
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh cúm theo mùa?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh cúm theo mùa, việc tiêm vaccine hàng năm là một trong những biện pháp hiệu quả nhất. Ngoài ra, nên duy trì vệ sinh cá nhân tốt, rửa tay thường xuyên và tránh tiếp xúc gần với người bệnh.",
+    "citation": "Bệnh cúm theo mùa và các phương pháp phòng chống hiệu quả.",
+    "source_chunk_id": 0,
+    "eval_score": 0.83
+  },
+  {
+    "question": "Nhóm người nào có nguy cơ cao mắc các bệnh về hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những người có nguy cơ cao mắc bệnh hô hấp bao gồm người già, trẻ em, và những người có bệnh lý nền như tiểu đường hoặc bệnh tim mạch. Những nhóm này cần chú ý đến sức khỏe hô hấp và thực hiện các biện pháp phòng ngừa.",
+    "citation": "Hệ hô hấp và các bệnh thường gặp.",
+    "source_chunk_id": 0,
+    "eval_score": 0.93
+  },
+  {
+    "question": "Hen suyễn là gì và có triệu chứng như thế nào?",
+    "topic": "symptom",
+    "answer": "Hen suyễn là một bệnh lý gây tắt nghẽn, co hẹp đường thở. Triệu chứng của hen suyễn bao gồm khó thở, nhất là khi tiếp xúc với các chất gây kích thích như khói thuốc lá, bụi bậm hoặc lông động vật.",
+    "citation": "Suyễn lâu ngày dẫn đến tình trạng nhiễm trùng phổi mạn tính gây ra tắt nghẽn, co hẹp đường thở.",
+    "source_chunk_id": 1,
+    "eval_score": 0.859
+  },
+  {
+    "question": "Những yếu tố nào có thể gây ra viêm phế quản?",
+    "topic": "cause",
+    "answer": "Viêm phế quản thường gặp ở những người hút thuốc hoặc làm việc trong môi trường nhiều bụi bậm hoặc hóa chất độc hại.",
+    "citation": "Viêm phế quản thường thấy ở những người hút thuốc hoặc làm việc trong môi trường nhiều bụi bậm hoặc các hóa chất gây độc.",
+    "source_chunk_id": 1,
+    "eval_score": 0.957
+  },
+  {
+    "question": "Cảm cúm gây ra do đâu và có những triệu chứng gì?",
+    "topic": "symptom",
+    "answer": "Cảm cúm là do 200 loại virus khác nhau gây ra, và triệu chứng bao gồm sốt nhẹ, ho, đau đầu, chảy nước mũi, hắt hơi và đau họng.",
+    "citation": "Cảm cúm gây ra bởi 200 loại virus khác nhau & gây viêm nhiễm ở đường hô hấp trên (mũi, họng & thanh quản).",
+    "source_chunk_id": 1,
+    "eval_score": 0.947
+  },
+  {
+    "question": "Biện pháp nào có thể giúp phòng ngừa tình trạng viêm phổi?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa viêm phổi, nên tránh tiếp xúc với các tác nhân gây bệnh như virus và vi khuẩn, duy trì vệ sinh cá nhân tốt, và tiêm phòng vaccine theo hướng dẫn của bác sĩ.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 1,
+    "eval_score": 0.723
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh viêm phổi?",
+    "topic": "risk_group",
+    "answer": "Những người có nguy cơ cao mắc bệnh viêm phổi bao gồm những người già, trẻ nhỏ, người có hệ miễn dịch suy yếu, và những người mắc các bệnh lý mạn tính như hen suyễn hoặc viêm phế quản mãn tính.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 1,
+    "eval_score": 0.758
+  },
+  {
+    "question": "Cảm cúm có những triệu chứng nào điển hình?",
+    "topic": "symptom",
+    "answer": "Cảm cúm thường biểu hiện với các triệu chứng như sốt nhẹ, ho, đau đầu, chảy nước mũi, hắt hơi và đau họng. Những triệu chứng này có thể kéo dài và gây khó chịu cho người bệnh.",
+    "citation": "Cảm cúm gây ra các triệu chứng bao gồm sốt nhẹ, ho, đau đầu, chảy nước mũi, hắt hơi & đau họng.",
+    "source_chunk_id": 2,
+    "eval_score": 0.841
+  },
+  {
+    "question": "Nguyên nhân gây ra cảm cúm là gì?",
+    "topic": "cause",
+    "answer": "Cảm cúm được gây ra bởi 200 loại virus khác nhau, ảnh hưởng đến đường hô hấp trên của cơ thể. Đây là một trong những nguyên nhân chính dẫn đến nhiễm trùng hô hấp ở người.",
+    "citation": "Cảm cúm gây ra bởi 200 loại virus khác nhau & gây viêm nhiễm ở đường hô hấp trên.",
+    "source_chunk_id": 2,
+    "eval_score": 0.956
+  },
+  {
+    "question": "Có những phương pháp nào để phòng tránh cảm cúm?",
+    "topic": "prevention",
+    "answer": "Bạn hoàn toàn có thể phòng tránh cảm cúm và các bệnh hô hấp khác thông qua việc duy trì thói quen sống lành mạnh, bao gồm tránh xa thuốc lá, uống đủ nước và bổ sung dinh dưỡng hợp lý. Điều này sẽ giúp tăng cường hệ miễn dịch và giảm thiểu nguy cơ mắc bệnh.",
+    "citation": "Cho dù các bệnh lý hô hấp mạn tính như hen suyễn hoặc bệnh tăng tiết đàm nhớt không thể phòng tránh được, nhưng Bạn hoàn toàn có thể phòng tránh được các nguy cơ gây ra chúng.",
+    "source_chunk_id": 2,
+    "eval_score": 0.806
+  },
+  {
+    "question": "Viêm phổi có thể do những nguyên nhân nào?",
+    "topic": "cause",
+    "answer": "Viêm phổi có thể do nhiều nguyên nhân khác nhau, trong đó phổ biến nhất là do virus như virus influenza hoặc vi khuẩn, thường thấy là Streptococcus Pneumoniae. Nguyên nhân này dẫn đến tình trạng nhiễm khuẩn sâu trong phổi.",
+    "citation": "Viêm phổi có thể do virus (influenza), có thể do vi khuẩn (thường thấy do vi khuẩn Streptococcus Pneumoniae).",
+    "source_chunk_id": 2,
+    "eval_score": 0.881
+  },
+  {
+    "question": "Khi nào bệnh nhân cần gặp bác sĩ nếu có biểu hiện ho?",
+    "topic": "risk_group",
+    "answer": "Nếu ho kéo dài không hết, khó thở, hoặc kèm theo các triệu chứng nghiêm trọng như sốt cao, ra mồ hôi đêm, hoặc đờm có màu lạ, bạn nên ngay lập tức tìm kiến tư vấn y tế. Đây có thể là dấu hiệu của các bệnh lý nghiêm trọng hơn mà cần được chẩn đoán và điều trị kịp thời.",
+    "citation": "Triệu chứng ho có thể của một bệnh lý rất nhẹ hoặc thậm chí của một bệnh lý trầm trọng như ung thư phổi chẳng hạn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.886
+  },
+  {
+    "question": "Các triệu chứng chính của bệnh viêm phổi là gì?",
+    "topic": "symptom",
+    "answer": "Khổ sở hô hấp, ho có đờm, sốt cao, mệt mỏi là những triệu chứng điển hình của bệnh viêm phổi. Nếu bệnh nhân có các triệu chứng này, cần đến bệnh viện để được khám và chẩn đoán kịp thời.",
+    "citation": "Bệnh viêm phổi, nguyên nhân, triệu chứng, chẩn đoán, điều trị",
+    "source_chunk_id": 3,
+    "eval_score": 0.845
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến bệnh viêm phổi?",
+    "topic": "cause",
+    "answer": "Bệnh viêm phổi có thể do virus, vi khuẩn hoặc nấm xâm nhập vào phổi, làm ảnh hưởng đến chức năng hô hấp. Việc nhận diện đúng nguyên nhân là rất quan trọng để điều trị hiệu quả.",
+    "citation": "Bệnh viêm phổi, nguyên nhân, triệu chứng, chẩn đoán, điều trị",
+    "source_chunk_id": 3,
+    "eval_score": 0.915
+  },
+  {
+    "question": "Có những phương pháp điều trị nào cho viêm phổi?",
+    "topic": "treatment",
+    "answer": "Điều trị viêm phổi thường bao gồm sử dụng kháng sinh nếu nguyên nhân do vi khuẩn và các biện pháp hỗ trợ như nghỉ ngơi, uống nhiều nước, giảm triệu chứng sốt và ho. Việc điều trị cần được bác sĩ theo dõi chặt chẽ.",
+    "citation": "Bệnh viêm phổi, nguyên nhân, triệu chứng, chẩn đoán, điều trị",
+    "source_chunk_id": 3,
+    "eval_score": 0.915
+  },
+  {
+    "question": "Có những biện pháp phòng ngừa nào để tránh bệnh viêm phổi?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa viêm phổi, cần tăng cường sức khỏe bằng cách tiêm phòng vaccine, giữ gìn vệ sinh cá nhân, tránh khói thuốc lá và nơi đông người trong mùa dịch bệnh. Thời gian nghỉ ngơi hợp lý cũng rất quan trọng.",
+    "citation": "Bệnh viêm phổi, nguyên nhân, triệu chứng, chẩn đoán, điều trị",
+    "source_chunk_id": 3,
+    "eval_score": 0.845
+  },
+  {
+    "question": "Ai là nhóm đối tượng có nguy cơ cao mắc bệnh viêm phổi?",
+    "topic": "risk_group",
+    "answer": "Trẻ em, người cao tuổi, người có sẵn bệnh nền như bệnh tim mạch, tiểu đường, và những người có hệ miễn dịch yếu là nhóm có nguy cơ cao mắc bệnh viêm phổi. Những đối tượng này cần được theo dõi sức khỏe thường xuyên.",
+    "citation": "Bệnh viêm phổi, nguyên nhân, triệu chứng, chẩn đoán, điều trị",
+    "source_chunk_id": 3,
+    "eval_score": 0.915
+  },
+  {
+    "question": "Có thể tra cứu thông tin nào về thuốc trong đoạn văn này không?",
+    "topic": "diagnosis",
+    "answer": "Có thể tra cứu tên thuốc, thuốc theo bệnh hoặc tên hoạt chất mà không có thông tin chi tiết cụ thể về từng loại thuốc trong đoạn văn này.",
+    "citation": "Tra cứu thuốc Tên thuốc Thuốc theo bệnh Tên hoạt chất",
+    "source_chunk_id": 4,
+    "eval_score": 0.854
+  }
+]

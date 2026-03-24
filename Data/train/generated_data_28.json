@@ -1,0 +1,202 @@
+[
+  {
+    "question": "Những triệu chứng nào thường gặp ở trẻ bị cúm?",
+    "topic": "symptom",
+    "answer": "Trẻ bị cúm thường có triệu chứng sốt cao kéo dài từ 5 – 7 ngày, kèm theo đó là đau cơ, mệt mỏi, ho và sổ mũi.",
+    "citation": "Cúm là bệnh lý do virus gây ra, trẻ thường có triệu chứng sốt cao kéo dài từ 5 – 7 ngày, kèm theo đó là đau cơ, mệt mỏi, ho và sổ mũi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.932
+  },
+  {
+    "question": "Nguyên nhân chính gây ra nhiễm khuẩn đường hô hấp trên ở trẻ là gì?",
+    "topic": "cause",
+    "answer": "Nhiễm khuẩn đường hô hấp trên chủ yếu do virus gây ra, và đây là một bệnh phổ biến ở trẻ nhỏ.",
+    "citation": "Nhiễm khuẩn đường hô hấp trên còn được gọi là bệnh cảm lạnh thông thường, là bệnh đường hô hấp do virus gây ra.",
+    "source_chunk_id": 0,
+    "eval_score": 0.906
+  },
+  {
+    "question": "Bố mẹ nên làm gì để phòng ngừa bệnh cúm cho trẻ?",
+    "topic": "prevention",
+    "answer": "Bố mẹ nên cho trẻ tiêm vắc xin phòng cúm khi trẻ trên 6 tháng tuổi, tiêm nhắc hàng năm để bảo vệ trẻ khỏi các chủng cúm mới trong mùa cúm kế tiếp.",
+    "citation": "Tuy nhiên, đã có vắc xin giúp phòng ngừa một số chủng cúm phổ biến, cũng như giảm thiểu các triệu chứng nếu trẻ mắc bệnh.",
+    "source_chunk_id": 0,
+    "eval_score": 0.928
+  },
+  {
+    "question": "Hen suyễn có thể dẫn đến những biến chứng nào nếu không được điều trị kịp thời?",
+    "topic": "complication",
+    "answer": "Nếu không được điều trị từ sớm, hen suyễn có thể dẫn đến viêm phế quản và viêm phổi, thậm chí làm tăng nguy cơ nhập viện cho trẻ dưới 15 tuổi.",
+    "citation": "Trẻ em bị hen suyễn có nhiều nguy cơ mắc bệnh viêm phế quản và viêm phổi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.924
+  },
+  {
+    "question": "Triệu chứng nào cho thấy trẻ có thể bị hen suyễn và cần được đưa đến cơ sở y tế?",
+    "topic": "diagnosis",
+    "answer": "Trẻ có các triệu chứng như ho nhiều, hụt hơi, thở rít, thở khò khè hoặc bị viêm phế quản cần được đưa ngay đến cơ sở y tế để được chẩn đoán và điều trị đúng cách.",
+    "citation": "Do đó, bố mẹ cần đưa trẻ đến ngay cơ sở y tế để được chẩn đoán chính xác, điều trị đúng cách ngay khi có những dấu hiệu như ho nhiều, hụt hơi, thở rít, thở khò khè hoặc bị viêm phế quản.",
+    "source_chunk_id": 0,
+    "eval_score": 0.923
+  },
+  {
+    "question": "Triệu chứng của bệnh hen suyễn ở trẻ em là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của bệnh hen suyễn ở trẻ em có thể gồm ho, tức ngực, nặng ngực, thở gấp, thở khò khè, thở rít hoặc khó thở.",
+    "citation": "Trẻ bị hen suyễn sẽ gặp các triệu chứng gồm ho, tức ngực, nặng ngực, thở gấp, thở khò khè, thở rít hoặc khó thở...",
+    "source_chunk_id": 1,
+    "eval_score": 0.954
+  },
+  {
+    "question": "Nguyên nhân gây ra bệnh viêm phế quản ở trẻ là gì?",
+    "topic": "cause",
+    "answer": "Bệnh viêm phế quản thường do virus gây ra và phát triển sau khi trẻ bị cúm hoặc nhiễm trùng đường hô hấp trên.",
+    "citation": "Viêm phế quản là hiện tượng viêm các ống thở lớn trong phổi, thường do virus gây ra, phát triển sau khi trẻ bị cúm hoặc nhiễm trùng đường hô hấp trên.",
+    "source_chunk_id": 1,
+    "eval_score": 0.956
+  },
+  {
+    "question": "Hướng điều trị nào là cần thiết khi trẻ bị hen suyễn?",
+    "topic": "treatment",
+    "answer": "Có thể đưa trẻ đến cơ sở y tế để được chẩn đoán chính xác và điều trị đúng cách ngay khi có các triệu chứng như ho nhiều, hụt hơi, thở rít, thở khò khè.",
+    "citation": "Do đó, bố mẹ cần đưa trẻ đến ngay cơ sở y tế để được chẩn đoán chính xác, điều trị đúng cách ngay khi có những dấu hiệu như ho nhiều, hụt hơi, thở rít, thở khò khè.",
+    "source_chunk_id": 1,
+    "eval_score": 0.944
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh viêm xoang ở trẻ?",
+    "topic": "prevention",
+    "answer": "Bố mẹ có thể sử dụng bình rửa mũi để rửa xoang cho trẻ, kết hợp mua thuốc không kê đơn nhằm giảm viêm và các triệu chứng cho trẻ.",
+    "citation": "Bố mẹ có thể dùng bình rửa mũi để rửa xoang, kết hợp mua thuốc không kê đơn nhằm giảm viêm và các triệu chứng cho trẻ.",
+    "source_chunk_id": 1,
+    "eval_score": 0.879
+  },
+  {
+    "question": "Ai là nhóm có nguy cơ cao mắc bệnh viêm họng do liên cầu khuẩn?",
+    "topic": "risk_group",
+    "answer": "Trẻ em có nguy cơ cao mắc bệnh viêm họng do liên cầu khuẩn, với thống kê cho thấy cứ 10 trẻ bị đau họng thì có 3 trẻ bị viêm họng do liên cầu khuẩn.",
+    "citation": "Thống kê cho thấy, cứ 10 trẻ bị đau họng sẽ có 3 trẻ bị viêm họng do liên cầu khuẩn, trong khi tỷ lệ này ở người lớn chỉ chiếm khoảng 1/10.",
+    "source_chunk_id": 1,
+    "eval_score": 0.94
+  },
+  {
+    "question": "Triệu chứng nào cho thấy trẻ mắc viêm thanh khí phế quản?",
+    "topic": "symptom",
+    "answer": "Trẻ mắc bệnh viêm thanh khí phế quản sẽ có giọng khàn hơn bình thường.",
+    "citation": "Giọng của trẻ mắc bệnh này sẽ khàn hơn bình thường.",
+    "source_chunk_id": 2,
+    "eval_score": 0.777
+  },
+  {
+    "question": "Nguyên nhân dẫn đến viêm phổi ở trẻ em là gì?",
+    "topic": "cause",
+    "answer": "Viêm phổi ở trẻ em xảy ra do virus hoặc vi khuẩn như phế cầu khuẩn gây ra tình trạng nhiễm trùng bên trong phổi.",
+    "citation": "Viêm phổi là tình trạng nhiễm trùng bên trong phổi, xảy ra do virus hoặc vi khuẩn như phế cầu khuẩn mắc kẹt trong cơ quan này, sinh sôi nảy nở tạo thành ổ nhiễm trùng.",
+    "source_chunk_id": 2,
+    "eval_score": 0.852
+  },
+  {
+    "question": "Bố mẹ nên chăm sóc trẻ như thế nào khi trẻ mắc viêm thanh khí phế quản?",
+    "topic": "treatment",
+    "answer": "Bố mẹ có thể cho trẻ nghỉ ngơi, truyền dịch, dùng thuốc chống viêm và thuốc giảm đau như acetaminophen hay ibuprofen. Cần giữ không khí trong nhà sạch sẽ để trẻ dễ thở.",
+    "citation": "bố mẹ có thể điều trị bằng cách: để bé nghỉ ngơi, truyền dịch, dùng các loại thuốc chống viêm không kê đơn, thuốc giảm đau như acetaminophen, ibuprofen. Bên cạnh đó, bố mẹ cần chú ý giữ sạch không khí trong nhà giúp trẻ dễ thở hơn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.919
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa các bệnh lý hô hấp cho trẻ?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa các bệnh lý hô hấp, bố mẹ cần rửa tay cho trẻ thường xuyên, hướng dẫn trẻ che miệng khi ho hoặc hắt hơi và không để trẻ chạm vào mắt, mũi, miệng.",
+    "citation": "để phòng ngừa các bệnh lý hô hấp và biến chứng nguy hiểm của bệnh ở trẻ, cũng như tránh lây bệnh cho những trẻ khác trong trường hợp trẻ đã mắc bệnh, bố mẹ cần lưu ý thực hiện các biện phòng ngừa sau: Rửa tay cho trẻ thường xuyên.",
+    "source_chunk_id": 2,
+    "eval_score": 0.881
+  },
+  {
+    "question": "Trẻ nào có nguy cơ cao mắc suy hô hấp cấp?",
+    "topic": "risk_group",
+    "answer": "Trẻ sinh non là đối tượng có nguy cơ cao mắc suy hô hấp cấp.",
+    "citation": "Nguyên nhân có thể xuất phát từ các bệnh lý đường thở, có tổn thương ở phổi hoặc bệnh lý ở não, thần kinh và cơ, đặc biệt bệnh dễ gặp ở trẻ sinh non.",
+    "source_chunk_id": 2,
+    "eval_score": 0.883
+  },
+  {
+    "question": "Những triệu chứng nào có thể gợi ý rằng trẻ cần được đưa đến bác sĩ điều trị bệnh lý hô hấp?",
+    "topic": "symptom",
+    "answer": "Trẻ cần được đưa đến bác sĩ khi có những dấu hiệu bất thường như ho, hắt hơi, hoặc các triệu chứng khác không bình thường. Việc này là cần thiết để đảm bảo rằng trẻ được thăm khám và điều trị kịp thời.",
+    "citation": "\"bố mẹ cần đưa trẻ đến ngay cơ sở y tế khi có những dấu hiệu bất thường\".",
+    "source_chunk_id": 3,
+    "eval_score": 0.797
+  },
+  {
+    "question": "Nguyên nhân nào làm bệnh lý hô hấp lây lan nhanh chóng ở trẻ em?",
+    "topic": "cause",
+    "answer": "Bệnh lý hô hấp lây truyền từ trẻ này sang trẻ khác qua đường nước bọt và dịch tiết từ mũi, đặc biệt là qua tiếp xúc như nắm tay, hoặc chạm vào các bề mặt chung.",
+    "citation": "\"Các bệnh lý hô hấp được lây truyền từ trẻ này sang trẻ khác qua đường nước bọt, hoặc dịch tiết từ mũi khi trẻ có những tiếp xúc như nắm tay, chạm vào các bề mặt chung như tay nắm cửa, đồ chơi, mặt bàn ghế...\"",
+    "source_chunk_id": 3,
+    "eval_score": 0.85
+  },
+  {
+    "question": "Có những biện pháp phòng ngừa nào giúp giảm thiểu nguy cơ bệnh lý hô hấp cho trẻ?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh lý hô hấp, bố mẹ nên rửa tay cho trẻ thường xuyên, hướng dẫn trẻ che miệng khi ho và hắt hơi, không cho trẻ chạm vào mắt, mũi, miệng, và tránh tiếp xúc với người bệnh.",
+    "citation": "\"Để phòng ngừa các bệnh lý hô hấp và biến chứng nguy hiểm của bệnh ở trẻ, cũng như tránh lây bệnh cho những trẻ khác trong trường hợp trẻ đã mắc bệnh, bố mẹ cần lưu ý thực hiện các biện phòng ngừa sau: Rửa tay cho trẻ thường xuyên... Hướng dẫn trẻ che miệng khi ho hoặc hắt hơi... không tiếp xúc với người bệnh.\"",
+    "source_chunk_id": 3,
+    "eval_score": 0.944
+  },
+  {
+    "question": "Bố mẹ cần lưu ý gì khi sử dụng thuốc kháng sinh cho trẻ bị bệnh lý hô hấp?",
+    "topic": "treatment",
+    "answer": "Bố mẹ cần tuân theo sự chỉ dẫn của bác sĩ về liều lượng và loại thuốc kháng sinh, vì một số loại có thể gây tác dụng phụ nghiêm trọng và không nên dùng cho trẻ dưới 18 tuổi.",
+    "citation": "\"Tùy theo thể trạng, cơ địa mỗi trẻ, các triệu chứng bệnh cũng như tiền sử các bệnh lý khác ở gan, thận... mà bác sĩ sẽ có chỉ định loại thuốc với liều lượng phù hợp. ... khuyến cáo không nên sử dụng cho trẻ dưới 18 tuổi.\"",
+    "source_chunk_id": 3,
+    "eval_score": 0.905
+  },
+  {
+    "question": "Ai là người cần chú ý hơn tới sức khỏe hô hấp ở trẻ em?",
+    "topic": "risk_group",
+    "answer": "Bố mẹ và người chăm sóc trẻ em cần chú ý chăm sóc sức khỏe hô hấp vì trẻ em có hệ miễn dịch yếu hơn người lớn, dễ mắc các bệnh lý hô hấp và có thể lây lan cho nhau.",
+    "citation": "\"Bố mẹ hãy hướng dẫn trẻ rửa tay thường xuyên và đúng cách để tiêu diệt vi khuẩn bám trên da.\"",
+    "source_chunk_id": 3,
+    "eval_score": 0.767
+  },
+  {
+    "question": "Bố mẹ nên chú ý đến những triệu chứng nào để nhận biết bệnh hô hấp ở trẻ em?",
+    "topic": "symptom",
+    "answer": "Bố mẹ nên chú ý đến những dấu hiệu bất thường hô hấp như trẻ ho nhiều, khó thở, thở khò khè hoặc có dấu hiệu viêm đường hô hấp khác. Nếu phát hiện ra những triệu chứng này, hãy đưa trẻ đến gặp bác sĩ chuyên khoa Nhi – Sơ sinh để được khám và điều trị kịp thời.",
+    "citation": "bố mẹ hãy yên tâm vì tại Bệnh viện Đa khoa Tâm Anh, con yêu sẽ nhận được dịch vụ khám, điều trị bệnh hiệu quả và môi trường an toàn nhất.",
+    "source_chunk_id": 4,
+    "eval_score": 0.796
+  },
+  {
+    "question": "Nguyên nhân nào có thể khiến trẻ em dễ mắc bệnh hô hấp vào thời điểm giao mùa?",
+    "topic": "cause",
+    "answer": "Bệnh hô hấp ở trẻ em thường bùng phát ở thời điểm giao mùa do sự thay đổi đột ngột của thời tiết, tạo điều kiện thuận lợi cho các virus và vi khuẩn phát triển, khiến hệ hô hấp của trẻ dễ bị tổn thương hơn.",
+    "citation": "Bệnh hô hấp ở trẻ em thường sẽ bùng phát ở thời điểm giao mùa.",
+    "source_chunk_id": 4,
+    "eval_score": 0.84
+  },
+  {
+    "question": "Bệnh viện Đa khoa Tâm Anh có những biện pháp gì để đảm bảo an toàn cho trẻ trong quá trình khám và điều trị?",
+    "topic": "treatment",
+    "answer": "Bệnh viện Đa khoa Tâm Anh trang bị hệ thống thiết bị kiểm soát nhiễm khuẩn và áp dụng quy trình diệt khuẩn, chống nhiễm khuẩn đa phương thức theo tiêu chuẩn quốc tế, nhằm giảm thiểu nguy cơ lây nhiễm cho trẻ và nhân viên y tế.",
+    "citation": "Bệnh viện Đa khoa Tâm Anh còn trang bị hệ thống thiết bị kiểm soát nhiễm khuẩn, áp dụng quy trình diệt khuẩn, chống nhiễm khuẩn đa phương thức theo tiêu chuẩn quốc tế.",
+    "source_chunk_id": 4,
+    "eval_score": 0.839
+  },
+  {
+    "question": "Khi nào bố mẹ cần đưa trẻ đến bác sĩ nếu phát hiện triệu chứng hô hấp?",
+    "topic": "risk_group",
+    "answer": "Nếu trẻ có dấu hiệu bất thường về hô hấp như ho kéo dài, khó thở, hoặc bất kỳ dấu hiệu nào cho thấy trẻ không thể tự nhiên phục hồi, bố mẹ cần đưa trẻ đến bác sĩ chuyên khoa Nhi – Sơ sinh để kiểm tra và điều trị kịp thời.",
+    "citation": "bố mẹ hãy yên tâm vì tại Bệnh viện Đa khoa Tâm Anh, con yêu sẽ nhận được dịch vụ khám, điều trị bệnh hiệu quả và môi trường an toàn nhất.",
+    "source_chunk_id": 4,
+    "eval_score": 0.831
+  },
+  {
+    "question": "Những triệu chứng nào giúp phân biệt kiết lỵ và tiêu chảy ở trẻ em?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của kiết lỵ thường bao gồm tiêu chảy ra máu, đau bụng quặn. Trong khi đó, triệu chứng của tiêu chảy có thể chỉ đơn giản là đi ngoài nhiều lần với phân lỏng mà không có máu. Việc nhận diện chính xác triệu chứng là rất cần thiết để có thể điều trị đúng cách.",
+    "citation": "Mách mẹ 5 yếu tố phân biệt kiết lỵ và tiêu chảy ở trẻ em.",
+    "source_chunk_id": 5,
+    "eval_score": 0.726
+  }
+]

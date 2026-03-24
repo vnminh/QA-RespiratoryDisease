@@ -1,0 +1,194 @@
+[
+  {
+    "question": "Bệnh đường hô hấp ảnh hưởng đến những đối tượng nào chủ yếu?",
+    "topic": "risk_group",
+    "answer": "Bệnh đường hô hấp ảnh hưởng đến mọi lứa tuổi, đặc biệt là trẻ em và người cao tuổi.",
+    "citation": "Bệnh đường hô hấp là một trong những vấn đề sức khỏe phổ biến, ảnh hưởng đến mọi lứa tuổi, đặc biệt là trẻ em và người cao tuổi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.816
+  },
+  {
+    "question": "Tại sao việc phòng tránh bệnh đường hô hấp lại quan trọng?",
+    "topic": "prevention",
+    "answer": "Việc phòng tránh bệnh đường hô hấp vô cùng quan trọng để bảo vệ sức khỏe bản thân và cộng đồng.",
+    "citation": "Do đó, việc phòng tránh bệnh đường hô hấp là vô cùng quan trọng để bảo vệ sức khỏe bản thân và cộng đồng.",
+    "source_chunk_id": 0,
+    "eval_score": 0.842
+  },
+  {
+    "question": "Hệ hô hấp có vai trò gì trong cơ thể con người?",
+    "topic": "symptom",
+    "answer": "Hệ hô hấp đóng vai trò thiết yếu trong việc duy trì sự sống của con người, đảm nhiệm chức năng trao đổi khí, cung cấp oxy cho cơ thể và thải carbon dioxide ra ngoài.",
+    "citation": "Hệ hô hấp đóng vai trò thiết yếu trong việc duy trì sự sống của con người. Nó đảm nhiệm chức năng trao đổi khí, cung cấp oxy cho cơ thể và thải carbon dioxide ra ngoài.",
+    "source_chunk_id": 0,
+    "eval_score": 0.861
+  },
+  {
+    "question": "Cần làm gì để bảo vệ sức khỏe đường hô hấp trong cộng đồng?",
+    "topic": "prevention",
+    "answer": "Các biện pháp phòng tránh bệnh đường hô hấp nên được áp dụng ngay để bảo vệ sức khỏe của mỗi cá nhân và cộng đồng.",
+    "citation": "Các biện pháp phòng tránh bệnh đường hô hấp nên áp dụng ngay.",
+    "source_chunk_id": 0,
+    "eval_score": 0.745
+  },
+  {
+    "question": "Bệnh đường hô hấp gồm những loại bệnh nào phổ biến?",
+    "topic": "diagnosis",
+    "answer": "Bệnh đường hô hấp bao gồm nhiều loại bệnh lý, từ nhẹ như cảm lạnh thông thường đến nghiêm trọng như viêm phổi do vi khuẩn, tắc mạch phổi, hen suyễn cấp tính và ung thư phổi. Các nhóm bệnh phổ biến là nhiễm trùng đường hô hấp, bệnh hô hấp mãn tính, bệnh dị ứng đường hô hấp và bệnh phổi do tác nhân nghề nghiệp.",
+    "citation": "Bệnh đường hô hấp là một thuật ngữ chung bao gồm các bệnh lý ảnh hưởng đến hệ thống hô hấp... Dưới đây là một số nhóm bệnh đường hô hấp phổ biến: Bệnh nhiễm trùng đường hô hấp... Bệnh hô hấp mãn tính... Bệnh dị ứng đường hô hấp... Bệnh phổi do tác nhân nghề nghiệp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.966
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến bệnh đường hô hấp?",
+    "topic": "cause",
+    "answer": "Bệnh đường hô hấp thường xuất phát từ nhiều nguyên nhân như vi khuẩn, virus, bụi bẩn và khói thuốc. Đặc biệt, thời điểm giao mùa là giai đoạn dễ gây bùng phát nhiều loại bệnh, do sự phát triển mạnh mẽ của các tác nhân bệnh lý.",
+    "citation": "Tuy nhiên, hệ thống này cũng là nơi dễ bị tấn công bởi nhiều tác nhân gây bệnh như vi khuẩn, virus, bụi bẩn, khói thuốc,... bệnh đường hô hấp đặc biệt trong giai đoạn giao mùa... nguyên nhân chính dẫn đến các bệnh lý đường hô hấp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.885
+  },
+  {
+    "question": "Làm thế nào để phòng tránh bệnh đường hô hấp hiệu quả?",
+    "topic": "prevention",
+    "answer": "Một biện pháp phòng tránh bệnh đường hô hấp hiệu quả là đeo khẩu trang khi đến nơi đông người hoặc khi tiếp xúc với người bệnh. Khẩu trang giúp ngăn chặn sự lây lan của các giọt bắn chứa virus, vi khuẩn.",
+    "citation": "Đeo khẩu trang là một biện pháp phòng tránh bệnh đường hô hấp vô cùng hiệu quả và đơn giản. Khẩu trang giúp ngăn chặn sự lây lan của các giọt bắn đường hô hấp, chứa virus, vi khuẩn gây bệnh khi ho, hắt hơi, nói chuyện.",
+    "source_chunk_id": 1,
+    "eval_score": 0.937
+  },
+  {
+    "question": "Nhóm đối tượng nào có nguy cơ cao mắc bệnh đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những đối tượng có nguy cơ cao mắc bệnh đường hô hấp bao gồm người lớn tuổi, người có bệnh mãn tính, trẻ em và phụ nữ mang thai. Trong thời gian này, sức đề kháng của họ có thể suy yếu, dễ dàng bị tấn công bởi các tác nhân gây bệnh.",
+    "citation": "Các đối tượng như người lớn tuổi, người có bệnh mãn tính, trẻ em, phụ nữ mang thai,... rất dễ mắc các bệnh về đường hô hấp thường gặp như viêm phế quản, cảm cúm, viêm phổi, cảm lạnh.",
+    "source_chunk_id": 1,
+    "eval_score": 0.947
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp ở bệnh nhân bị bệnh đường hô hấp?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của bệnh đường hô hấp có thể bao gồm ho, khó thở, đờm, sốt, và cảm giác chán ăn. Các triệu chứng này sẽ khác nhau tùy thuộc vào loại bệnh và mức độ nghiêm trọng của bệnh lý.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 1,
+    "eval_score": 0.754
+  },
+  {
+    "question": "Những ai nằm trong nhóm nguy cơ cao mắc các bệnh đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những người có nguy cơ cao mắc các bệnh đường hô hấp bao gồm người già, trẻ em, người làm việc trong môi trường ô nhiễm và người mắc bệnh mãn tính.",
+    "citation": "...đặc biệt là ở những người có nguy cơ cao như người già, trẻ em, người làm việc trong môi trường ô nhiễm, người mắc bệnh mãn tính...",
+    "source_chunk_id": 2,
+    "eval_score": 0.931
+  },
+  {
+    "question": "Làm thế nào để phòng tránh các bệnh đường hô hấp hiệu quả?",
+    "topic": "prevention",
+    "answer": "Có nhiều biện pháp phòng tránh như đeo khẩu trang khi đến nơi đông người, vệ sinh nhà cửa sạch sẽ, uống đủ nước, rửa tay thường xuyên và kiểm soát căng thẳng.",
+    "citation": "...Dưới đây là những thông tin về các biện pháp phòng tránh bệnh đường hô hấp bạn nên biết.",
+    "source_chunk_id": 2,
+    "eval_score": 0.893
+  },
+  {
+    "question": "Biện pháp nào có thể giúp cải thiện hệ miễn dịch và phòng tránh bệnh hô hấp?",
+    "topic": "treatment",
+    "answer": "Bổ sung vitamin và khoáng chất qua thực phẩm hoặc thực phẩm chức năng là cách hiệu quả để cải thiện hệ miễn dịch và phòng tránh bệnh hô hấp.",
+    "citation": "...cần bổ sung vitamin và khoáng chất cần thiết cho cơ thể. Đây là những vi chất cần thiết cho hệ miễn dịch của bạn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.893
+  },
+  {
+    "question": "Căng thẳng có ảnh hưởng gì đến sức khỏe đường hô hấp không?",
+    "topic": "symptom",
+    "answer": "Căng thẳng kéo dài có thể làm suy yếu hệ miễn dịch, từ đó tăng nguy cơ mắc các bệnh, bao gồm cả bệnh đường hô hấp.",
+    "citation": "...Căng thẳng kéo dài có thể ảnh hưởng tiêu cực đến sức khỏe, làm suy yếu hệ miễn dịch và tăng nguy cơ mắc các bệnh, bao gồm cả bệnh hô hấp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.944
+  },
+  {
+    "question": "Tại sao việc vệ sinh nhà cửa lại quan trọng trong việc phòng tránh bệnh đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Vệ sinh nhà cửa sạch sẽ và khử trùng giúp giảm sự lây lan của vi khuẩn, virus, đặc biệt khi có thành viên trong gia đình mắc bệnh đường hô hấp.",
+    "citation": "...việc vệ sinh nhà cửa và sử dụng chất khử trùng là cách phòng tránh bệnh đường hô hấp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.926
+  },
+  {
+    "question": "Giấc ngủ có tác động như thế nào đến sức khỏe hô hấp của con người?",
+    "topic": "symptom",
+    "answer": "Giấc ngủ đủ giấc đóng vai trò quan trọng trong việc tăng cường hệ miễn dịch và phòng ngừa bệnh hô hấp. Nếu không ngủ đủ giấc, cơ thể sẽ không được nghỉ ngơi và phục hồi một cách đầy đủ, dẫn đến suy giảm sức khỏe hô hấp.",
+    "citation": "Giấc ngủ đóng vai trò vô cùng quan trọng đối với sức khỏe con người, đặc biệt là trong việc tăng cường hệ miễn dịch và phòng ngừa bệnh hô hấp.",
+    "source_chunk_id": 3,
+    "eval_score": 0.88
+  },
+  {
+    "question": "Những chất dinh dưỡng nào cần bổ sung để tăng cường hệ miễn dịch phòng ngừa bệnh đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Cần bổ sung vitamin và khoáng chất cần thiết cho cơ thể, vì đây là những vi chất cần thiết cho hệ miễn dịch. Những chất dinh dưỡng này có thể được bổ sung thông qua thực phẩm hoặc thức ăn hằng ngày.",
+    "citation": "Cách phòng tránh bệnh đường hô hấp hiệu quả đó là cần bổ sung vitamin và khoáng chất cần thiết cho cơ thể.",
+    "source_chunk_id": 3,
+    "eval_score": 0.916
+  },
+  {
+    "question": "Keo ong có những lợi ích gì đối với sức khỏe hô hấp?",
+    "topic": "treatment",
+    "answer": "Keo ong được biết đến như một 'kháng sinh tự nhiên', có khả năng phòng ngừa hiệu quả các bệnh nhiễm khuẩn đường hô hấp và hỗ trợ giảm thiểu triệu chứng cũng như đẩy nhanh quá trình hồi phục khi mắc bệnh.",
+    "citation": "Keo ong có khả năng phòng ngừa hiệu quả các bệnh nhiễm khuẩn đường hô hấp, đồng thời hỗ trợ giảm thiểu triệu chứng và đẩy nhanh quá trình hồi phục khi mắc bệnh.",
+    "source_chunk_id": 3,
+    "eval_score": 0.858
+  },
+  {
+    "question": "Tại sao việc kiểm tra sức khỏe hô hấp thường xuyên lại quan trọng?",
+    "topic": "risk_group",
+    "answer": "Việc kiểm tra sức khỏe hô hấp thường xuyên là vô cùng quan trọng nhằm phát hiện sớm các bệnh hô hấp, tránh ảnh hưởng tiêu cực đến chất lượng cuộc sống và nguy cơ đe dọa tính mạng nếu không được điều trị kịp thời.",
+    "citation": "Những căn bệnh này không chỉ ảnh hưởng tiêu cực đến chất lượng cuộc sống mà còn tiềm ẩn nguy cơ đe dọa tính mạng nếu không được điều trị kịp thời.",
+    "source_chunk_id": 3,
+    "eval_score": 0.902
+  },
+  {
+    "question": "Khi nào người bệnh nên tìm kiếm sự tư vấn từ bác sĩ chuyên khoa về bệnh đường hô hấp?",
+    "topic": "diagnosis",
+    "answer": "Người bệnh nên liên hệ ngay với bác sĩ chuyên khoa nếu có bất kỳ thắc mắc hoặc dấu hiệu bất thường trong hô hấp, để được hỗ trợ và giải đáp kịp thời.",
+    "citation": "Nếu bạn có bất kỳ thắc mắc hay cần tư vấn về các bệnh đường hô hấp, đừng ngần ngại liên hệ với các bác sĩ chuyên khoa để được hỗ trợ và giải đáp kịp thời.",
+    "source_chunk_id": 3,
+    "eval_score": 0.87
+  },
+  {
+    "question": "Triệu chứng điển hình nào của giãn phế quản cần lưu ý?",
+    "topic": "symptom",
+    "answer": "Khám hô hấp giúp phát hiện những triệu chứng điển hình của giãn phế quản. Nếu có dấu hiệu như ho kéo dài, khó thở hoặc đờm có màu sắc bất thường, bệnh nhân cần thăm khám ngay để được đánh giá chính xác.",
+    "citation": "Những triệu chứng giãn phế quản điển hình cần lưu ý.",
+    "source_chunk_id": 4,
+    "eval_score": 0.731
+  },
+  {
+    "question": "Nguyên nhân chính gây ra bệnh hen phế quản cấp tính là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính của hen phế quản cấp tính thường liên quan đến dị ứng, ô nhiễm môi trường, hoặc cảm lạnh. Những yếu tố này có thể gây ra tình trạng viêm phế quản và phải được kiểm soát để tránh suy hô hấp.",
+    "citation": "Những dấu hiệu nhận biết sớm hen phế quản cấp tính để tránh suy hô hấp.",
+    "source_chunk_id": 4,
+    "eval_score": 0.778
+  },
+  {
+    "question": "Phương pháp điều trị nào có thể áp dụng cho viêm phế quản co thắt?",
+    "topic": "treatment",
+    "answer": "Viêm phế quản co thắt có thể được điều trị bằng thuốc giãn phế quản, corticosteroid và các phương pháp hỗ trợ hô hấp. Bệnh nhân nên tham khảo ý kiến bác sĩ để có phác đồ điều trị phù hợp.",
+    "citation": "Điều trị viêm phế quản co thắt như thế nào?",
+    "source_chunk_id": 4,
+    "eval_score": 0.877
+  },
+  {
+    "question": "Biện pháp nào có thể giúp phòng chống bệnh hô hấp do ô nhiễm môi trường?",
+    "topic": "prevention",
+    "answer": "Người dân nên chủ động giảm thiểu tiếp xúc với ô nhiễm bằng cách tránh các khu vực ô nhiễm nặng, sử dụng khẩu trang khi ra ngoài, và duy trì lối sống lành mạnh. Điều này có thể giúp giảm nguy cơ mắc bệnh hô hấp.",
+    "citation": "Các bệnh hô hấp do ô nhiễm môi trường và cách phòng tránh hiệu quả.",
+    "source_chunk_id": 4,
+    "eval_score": 0.833
+  },
+  {
+    "question": "Đối tượng nào nên thực hiện đo chức năng hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những người có triệu chứng bệnh hô hấp kéo dài, như ho mãn tính hoặc khó thở, đặc biệt là người lớn tuổi hoặc những người có tiền sử bệnh phổi, nên thực hiện đo chức năng hô hấp để đánh giá chính xác tình trạng hô hấp của mình.",
+    "citation": "Đối tượng nào nên đo chức năng hô hấp?",
+    "source_chunk_id": 4,
+    "eval_score": 0.76
+  }
+]

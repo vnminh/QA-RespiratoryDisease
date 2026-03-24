@@ -1,0 +1,186 @@
+[
+  {
+    "question": "Các triệu chứng của nhiễm virus đường hô hấp là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của nhiễm virus đường hô hấp có thể bao gồm cảm lạnh nhẹ, nhưng có thể nghiêm trọng hơn như viêm tiểu phế quản và viêm phổi.",
+    "citation": "Các virus đường hô hấp có thể gây ra các bệnh nhẹ như cảm lạnh, nhưng cũng có thể dẫn đến các tình trạng nặng hơn như viêm tiểu phế quản, viêm phổi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.863
+  },
+  {
+    "question": "Những nguyên nhân nào gây ra nhiễm trùng đường hô hấp cấp tính?",
+    "topic": "cause",
+    "answer": "Nhiễm trùng đường hô hấp cấp tính chủ yếu do virus, như cúm, parainfluenza, virus hợp bào hô hấp, coronavirus, rhinovirus, adenovirus và human metapneumovirus.",
+    "citation": "Các virus đường hô hấp như cúm, parainfluenza, virus hợp bào hô hấp, coronavirus, rhinovirus, adenovirus, human metapneumovirus,..là nguyên nhân hàng đầu gây ra các bệnh nhiễm trùng đường hô hấp cấp tính.",
+    "source_chunk_id": 0,
+    "eval_score": 0.938
+  },
+  {
+    "question": "Các biện pháp phòng ngừa nào có thể được thực hiện để giảm nguy cơ nhiễm virus đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa nhiễm virus đường hô hấp, cần duy trì vệ sinh tốt như rửa tay thường xuyên, tránh tiếp xúc gần với người bệnh và đeo khẩu trang tại nơi đông người.",
+    "citation": "Hiểu biết về các loại virus này, bao gồm HMPV và tác động của chúng đối với sức khỏe cộng đồng là điều cần thiết để phòng ngừa và kiểm soát hiệu quả.",
+    "source_chunk_id": 0,
+    "eval_score": 0.838
+  },
+  {
+    "question": "Ai là nhóm người dễ bị tổn thương nhất trước virus đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Các nhóm dễ bị tổn thương bao gồm trẻ nhỏ, người cao tuổi và những người có hệ miễn dịch suy yếu.",
+    "citation": "Nhiễm virus đường hô hấp bệnh đặc biệt nguy hiểm đối với các nhóm dễ bị tổn thương như trẻ nhỏ, người cao tuổi và những người có hệ miễn dịch suy yếu.",
+    "source_chunk_id": 0,
+    "eval_score": 0.92
+  },
+  {
+    "question": "Virus gây viêm phổi trên người HMPV có vai trò gì trong sức khỏe cộng đồng?",
+    "topic": "diagnosis",
+    "answer": "Virus HMPV đã nhận được sự quan tâm ngày càng tăng từ giới truyền thông do tác động của nó trong việc gây nhiễm trùng đường hô hấp nặng, là cần thiết để kiểm soát và phòng ngừa trong cộng đồng.",
+    "citation": "Gần đây, virus gây viêm phổi trên người (Human metapneumovirus – HMPV) đã nhận được sự quan tâm ngày càng tăng từ giới truyền thông, dẫn đến nhiều câu hỏi và lo ngại trong cộng đồng.",
+    "source_chunk_id": 0,
+    "eval_score": 0.759
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp khi nhiễm virus gây viêm phổi ở người (HMPV)?",
+    "topic": "symptom",
+    "answer": "HMPV thường gây ra các triệu chứng nhẹ giống như cảm lạnh, bao gồm ho, sổ mũi, đau họng, sốt, khò khè. Trong hầu hết các trường hợp, những triệu chứng này sẽ tự khỏi trong vòng một đến hai tuần.",
+    "citation": "HMPV thường gây ra các triệu chứng nhẹ giống như cảm lạnh như ho, sổ mũi, đau họng, sốt, khò khè. Trong hầu hết các trường hợp, những triệu chứng này sẽ tự khỏi trong vòng một đến hai tuần.",
+    "source_chunk_id": 1,
+    "eval_score": 0.917
+  },
+  {
+    "question": "Virus gây viêm phổi ở người (HMPV) có thể dẫn đến những biến chứng nào nghiêm trọng hơn?",
+    "topic": "complication",
+    "answer": "Những biến chứng nghiêm trọng có thể xảy ra do HMPV bao gồm viêm tiểu phế quản, viêm phổi, và suy hô hấp, đặc biệt ở những người có nguy cơ cao.",
+    "citation": "Nhóm có nguy cơ cao nhất có thể bị các biến chứng nặng như viêm tiểu phế quản, viêm phổi, suy hô hấp,..là trẻ nhỏ dưới 5 tuổi, người cao tuổi và người có hệ miễn dịch suy yếu.",
+    "source_chunk_id": 1,
+    "eval_score": 0.98
+  },
+  {
+    "question": "Những nhóm người nào có nguy cơ cao khi nhiễm virus đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Các nhóm người dễ bị tổn thương bao gồm trẻ nhỏ, người cao tuổi và những người có hệ miễn dịch suy yếu. Họ có nguy cơ gặp biến chứng nặng khi nhiễm virus đường hô hấp.",
+    "citation": "Nhiễm virus đường hô hấp bệnh đặc biệt nguy hiểm đối với các nhóm dễ bị tổn thương như trẻ nhỏ, người cao tuổi và những người có hệ miễn dịch suy yếu.",
+    "source_chunk_id": 1,
+    "eval_score": 0.982
+  },
+  {
+    "question": "Có biện pháp phòng ngừa nào cho bệnh do virus cúm gây ra không?",
+    "topic": "prevention",
+    "answer": "Tiêm phòng cúm mùa hàng năm là biện pháp phòng ngừa rất quan trọng nhằm giảm nguy cơ mắc bệnh và các biến chứng nghiêm trọng liên quan đến virus cúm.",
+    "citation": "do đó tiêm phòng cúm mùa hàng năm là rất quan trọng.",
+    "source_chunk_id": 1,
+    "eval_score": 0.909
+  },
+  {
+    "question": "Virus HMPV có phải là virus mới không?",
+    "topic": "cause",
+    "answer": "Virus gây viêm phổi ở người (HMPV) không phải là một loại virus mới. HMPV đã được phát hiện từ năm 2001 và đã tồn tại trong cộng đồng trong nhiều thập kỷ.",
+    "citation": "Virus gây viêm phổi ở người (HMPV) thực ra không phải là một loại virus mới. HMPV được các nhà khoa học Hà Lan phát hiện vào năm 2001, là virus RNA phổ biến thuộc họ Pneumoviridae.",
+    "source_chunk_id": 1,
+    "eval_score": 0.939
+  },
+  {
+    "question": "Virus gây viêm phổi ở người (HMPV) thường gây ra những triệu chứng gì?",
+    "topic": "symptom",
+    "answer": "HMPV thường gây ra các triệu chứng nhẹ giống như cảm lạnh, bao gồm ho, sổ mũi, đau họng, sốt và khò khè. Trong hầu hết các trường hợp, những triệu chứng này sẽ tự khỏi trong vòng một đến hai tuần.",
+    "citation": "HMPV thường gây ra các triệu chứng nhẹ giống như cảm lạnh như ho, sổ mũi, đau họng, sốt, khò khè. Trong hầu hết các trường hợp, những triệu chứng này sẽ tự khỏi trong vòng một đến hai tuần.",
+    "source_chunk_id": 2,
+    "eval_score": 0.914
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc biến chứng nặng khi nhiễm HMPV?",
+    "topic": "risk_group",
+    "answer": "Nhóm có nguy cơ cao nhất bao gồm trẻ nhỏ dưới 5 tuổi, người cao tuổi và những người có hệ miễn dịch suy yếu. Khoảng 5-16% trẻ nhiễm bệnh có thể tiến triển thành viêm đường hô hấp dưới như viêm phổi.",
+    "citation": "Nhóm có nguy cơ cao nhất có thể bị các biến chứng nặng như viêm tiểu phế quản, viêm phổi, suy hô hấp,..là trẻ nhỏ dưới 5 tuổi, người cao tuổi và người có hệ miễn dịch suy yếu. Trong đó, khoảng 5-16% trẻ nhiễm bệnh có thể tiến triển thành viêm đường hô hấp dưới như viêm phổi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.943
+  },
+  {
+    "question": "Cách chẩn đoán HMPV được thực hiện như thế nào?",
+    "topic": "diagnosis",
+    "answer": "Chẩn đoán HMPV thường dựa vào yếu tố dịch tễ, triệu chứng lâm sàng và sử dụng xét nghiệm như PCR để phát hiện virus trong mẫu bệnh phẩm lấy từ mũi họng.",
+    "citation": "Việc chẩn đoán HMPV có thể khó khăn vì các triệu chứng của nó giống với các loại virus đường hô hấp khác như cúm, RSV hoặc COVID-19. Các bác sĩ chẩn đoán HMPV thường dựa vào yếu tố dịch tễ, triệu chứng lâm sàng và sử dụng xét nghiệm như PCR để phát hiện virus trong mẫu bệnh phẩm lấy từ mũi họng.",
+    "source_chunk_id": 2,
+    "eval_score": 0.937
+  },
+  {
+    "question": "Hiện tại có phương pháp điều trị đặc hiệu nào cho bệnh nhân mắc HMPV không?",
+    "topic": "treatment",
+    "answer": "Hiện nay chưa có thuốc điều trị đặc hiệu cho HMPV và chưa có vắc xin phòng ngừa. Người bệnh cần nghỉ ngơi, uống nhiều nước, có thể sử dụng các thuốc để làm giảm triệu chứng.",
+    "citation": "Hiện nay chưa có thuốc điều trị đặc hiệu cho HMPV và chưa có vắc xin phòng ngừa. Người bệnh mắc bệnh cần nghỉ ngơi, uống nhiều nước, có thể sử dụng các thuốc để làm giảm triệu chứng.",
+    "source_chunk_id": 2,
+    "eval_score": 0.946
+  },
+  {
+    "question": "Những biện pháp phòng ngừa nào có thể giảm thiểu nguy cơ nhiễm HMPV?",
+    "topic": "prevention",
+    "answer": "Các biện pháp phòng ngừa bao gồm thực hiện vệ sinh cá nhân tốt, như rửa tay thường xuyên, che miệng khi ho hay hắt hơi, tránh tiếp xúc gần với người bệnh, tiêm phòng đầy đủ và tăng cường sức đề kháng.",
+    "citation": "Mặc dù mỗi loại vi rút có những đặc điểm riêng, các biện pháp phòng ngừa chung cho bệnh lây truyền qua đường hô hấp đóng vai trò quan trọng trong việc bảo vệ sức khỏe cộng đồng: Thực hiện vệ sinh cá nhân tốt: Rửa tay thường xuyên, che miệng khi ho hoặc hắt hơi, tránh chạm tay vào mắt, mũi, miệng. Tránh tiếp xúc gần với người bệnh. Tiêm phòng đầy đủ: Vắc-xin cúm, vắc-xin RSV, vắc- xin COVID-19, vắc-xin phế cầu và các loại vắc-xin phòng bệnh đường hô hấp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.92
+  },
+  {
+    "question": "Virus gây viêm phổi trên người (HPMV) có phải là mối đe dọa mới không?",
+    "topic": "cause",
+    "answer": "Virus gây viêm phổi trên người (HPMV) không phải là mối đe dọa mới, nhưng nó nhấn mạnh tầm quan trọng của việc giám sát và dự phòng các bệnh truyền nhiễm.",
+    "citation": "Virus gây viêm phổi trên người (HPMV) không phải là mối đe dọa mới, nhưng nó nhắc nhở chúng ta về tầm quan trọng của bảo việc giám sát và dự phòng các bệnh truyền nhiễm.",
+    "source_chunk_id": 3,
+    "eval_score": 0.83
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa các bệnh do virus hô hấp, bao gồm HMPV?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa các bệnh do virus hô hấp như HMPV, người dân nên theo dõi các khuyến cáo từ Bộ Y tế và các cơ quan y tế uy tín và tìm hiểu thông tin từ các nguồn chính thống.",
+    "citation": "Theo dõi các khuyến cáo từ Bộ Y tế và các cơ quan y tế uy tín để nắm bắt thông tin mới nhất về các bệnh truyền nhiễm.",
+    "source_chunk_id": 3,
+    "eval_score": 0.816
+  },
+  {
+    "question": "Ai là người cần lưu ý nhiều hơn về các bệnh đường hô hấp do HMPV gây ra?",
+    "topic": "risk_group",
+    "answer": "Những người có hệ miễn dịch yếu, trẻ nhỏ và người già có thể là nhóm có nguy cơ cao đối với các bệnh đường hô hấp do HMPV.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 3,
+    "eval_score": 0.829
+  },
+  {
+    "question": "Nếu có triệu chứng nghi ngờ liên quan đến bệnh hô hấp, người dân nên làm gì?",
+    "topic": "symptom",
+    "answer": "Nếu có bất kỳ triệu chứng nghi ngờ nào liên quan đến bệnh hô hấp, người dân nên liên hệ với cơ sở y tế gần nhất để được tư vấn và hỗ trợ kịp thời.",
+    "citation": "chúng tôi khuyến khích bạn đọc tìm hiểu thêm thông tin từ các nguồn chính thống và liên hệ với cơ sở y tế gần nhất nếu có bất kỳ thắc mắc hoặc triệu chứng nghi ngờ.",
+    "source_chunk_id": 3,
+    "eval_score": 0.828
+  },
+  {
+    "question": "Người nhiễm HIV/AIDS có được hỗ trợ chi phí bảo hiểm y tế không?",
+    "topic": "treatment",
+    "answer": "Có, dự thảo nghị quyết đề xuất hỗ trợ chi phí mua thẻ bảo hiểm y tế cho người nhiễm HIV/AIDS và hỗ trợ chi phí thuốc kháng vi rút cho những người này có thẻ bảo hiểm y tế trên địa bàn Thành phố Hồ Chí Minh.",
+    "citation": "Dự thảo Tờ trình Nghị quyết về hỗ trợ chi phí mua thẻ bảo hiểm y tế cho người nhiễm HIV/AIDS và hỗ trợ chi phí cùng chi trả thuốc kháng vi rút HIV cho người nhiễm HIV/AIDS có thẻ bảo hiểm y tế trên địa bàn Thành phố Hồ Chí Minh - Sở Y tế TP. Hồ Chí Minh.",
+    "source_chunk_id": 4,
+    "eval_score": 0.93
+  },
+  {
+    "question": "Ai là đối tượng cần được hỗ trợ chi phí thuốc kháng vi rút HIV?",
+    "topic": "risk_group",
+    "answer": "Đối tượng cần được hỗ trợ chi phí thuốc kháng vi rút HIV là những người nhiễm HIV/AIDS có thẻ bảo hiểm y tế trên địa bàn Thành phố Hồ Chí Minh.",
+    "citation": "hỗ trợ chi phí cùng chi trả thuốc kháng vi rút HIV cho người nhiễm HIV/AIDS có thẻ bảo hiểm y tế trên địa bàn Thành phố Hồ Chí Minh.",
+    "source_chunk_id": 4,
+    "eval_score": 1.0
+  },
+  {
+    "question": "TP. Hồ Chí Minh có kế hoạch gì để chăm sóc sức khỏe cộng đồng vào ngày 7/4?",
+    "topic": "prevention",
+    "answer": "TP. Hồ Chí Minh sẽ ra quân các đội chăm sóc sức khỏe liên tục gắn với địa bàn dân cư nhằm chào mừng Ngày sức khỏe toàn dân 7/4.",
+    "citation": "Chào mừng Ngày sức khoẻ toàn dân 7/4: TP.HCM ra quân các đội chăm sóc sức khỏe liên tục gắn với địa bàn dân cư.",
+    "source_chunk_id": 4,
+    "eval_score": 0.805
+  },
+  {
+    "question": "Đã có thông báo gì về việc tuyển dụng nhân viên y tế tại TP. Hồ Chí Minh không?",
+    "topic": "risk_group",
+    "answer": "Có, Sở Y tế TP. Hồ Chí Minh đã thông báo tuyển dụng nhân viên y tế làm việc tại Trung tâm Y tế khu vực Dĩ An.",
+    "citation": "Thông báo tuyển dụng nhân viên y tế làm việc tại Trung tâm Y tế khu vực Dĩ An - Sở Y tế TP. Hồ Chí Minh.",
+    "source_chunk_id": 4,
+    "eval_score": 0.911
+  }
+]

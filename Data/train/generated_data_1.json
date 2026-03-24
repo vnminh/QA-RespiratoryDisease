@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Viêm xoang có những triệu chứng gì và chúng khởi phát ra sao?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của viêm xoang thường bắt đầu bằng việc người bệnh hắt hơi, sổ mũi giống như nhiễm cúm thông thường. Sau đó, triệu chứng có thể bao gồm nghẹt mũi, chảy nước mũi (dịch tiết có thể trong hoặc màu vàng xanh). Ở giai đoạn nặng, người bệnh có thể sốt, ho, đau nhức đầu vùng trán, thái dương hoặc gò má, và giảm khả năng cảm nhận mùi, thậm chí không ngửi thấy mùi.",
+    "citation": "Triệu chứng của bệnh viêm xoang thường bắt đầu bằng việc người bệnh có thể hắt hơi, sổ mũi như một nhiễm cúm thông thường. Sau đó thường xuất hiện hai triệu chứng là nghẹt mũi và chảy nước mũi, dịch tiết ở nước mũi có thể trong hoặc màu vàng xanh.",
+    "source_chunk_id": 0,
+    "eval_score": 0.939
+  },
+  {
+    "question": "Nguyên nhân nào gây ra bệnh viêm xoang?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây viêm xoang thường gặp nhất là do nhiễm virus hoặc vi khuẩn làm tổn thương tế bào lông chuyển ở niêm mạc xoang, dẫn đến viêm mũi xoang cấp tính. Một số yếu tố khác như thời tiết lạnh, phấn hoa, khói bụi cũng góp phần gây viêm xoang tái phát. Thỉnh thoảng, bất thường giải phẫu như lệch vách ngăn mũi hoặc polyp mũi có thể gây viêm xoang.",
+    "citation": "Có rất nhiều nguyên nhân gây viêm xoang. Thường gặp nhất là các nguyên nhân do nhiễm virus, vi khuẩn làm tổn thương tế bào lông chuyển ở lớp niêm mạc xoang.",
+    "source_chunk_id": 0,
+    "eval_score": 0.941
+  },
+  {
+    "question": "Có những biện pháp điều trị nào cho bệnh viêm xoang?",
+    "topic": "treatment",
+    "answer": "Các biện pháp điều trị viêm xoang thường bao gồm sử dụng thuốc giảm đau, kháng sinh nếu có nhiễm khuẩn, và thuốc xịt mũi để giảm nghẹt mũi. Tuy nhiên, nếu bệnh dai dẳng kéo dài trên 3 tháng, có thể cần tham khảo ý kiến bác sĩ chuyên khoa về các phương pháp điều trị khác, bao gồm cả phẫu thuật nếu cần thiết.",
+    "citation": "Nếu bệnh không được điều trị đúng cách, dẫn đến dai dẳng kéo dài trên 3 tháng gọi là viêm xoang mạn tính.",
+    "source_chunk_id": 0,
+    "eval_score": 0.852
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa viêm xoang?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa viêm xoang, việc tránh các tác nhân gây bệnh là rất quan trọng. Cần giữ gìn vệ sinh mũi họng, duy trì môi trường sống sạch sẽ, giảm khói và bụi ô nhiễm, đồng thời hạn chế tiếp xúc với các yếu tố gây dị ứng. Ngoài ra, người bệnh viêm xoang mạn tính nên giữ ấm vùng mũi họng khi thời tiết lạnh để tránh đợt viêm cấp.",
+    "citation": "Tránh các tác nhân gây bệnh là biện pháp phòng ngừa phổ biến. Giữ gìn vệ sinh mũi họng để tránh bị viêm mũi, viêm họng dẫn đến viêm xoang.",
+    "source_chunk_id": 0,
+    "eval_score": 0.968
+  },
+  {
+    "question": "Ai là những người có nguy cơ cao mắc bệnh viêm xoang?",
+    "topic": "risk_group",
+    "answer": "Bệnh viêm xoang có thể gặp ở mọi lứa tuổi, nhưng những người có cơ địa mẫn cảm hoặc thường xuyên tiếp xúc với dị nguyên như phấn hoa, khói bụi, hoặc có bất thường giải phẫu mũi xoang sẽ có nguy cơ cao hơn mắc bệnh này. Việc duy trì một môi trường sống lành mạnh và chăm sóc sức khỏe cá nhân là rất cần thiết.",
+    "citation": "Bệnh viêm xoang hay còn gọi chung là viêm mũi xoang là bệnh lý khá phổ biến gặp ở mọi lứa tuổi ở Việt Nam.",
+    "source_chunk_id": 0,
+    "eval_score": 0.877
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp của bệnh viêm xoang?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của bệnh viêm xoang thường bắt đầu bằng hắt hơi, sổ mũi giống như nhiễm cúm. Sau đó, người bệnh có thể gặp khó khăn trong việc thở qua mũi do nghẹt mũi và có thể chảy nước mũi, dịch tiết có thể trong hoặc màu vàng xanh. Nếu bệnh nặng hơn, người bệnh có thể sốt, ho, bị đau nhức ở mặt và giảm khả năng cảm nhận mùi.",
+    "citation": "Triệu chứng của bệnh viêm xoang thường bắt đầu bằng việc người bệnh có thể hắt hơi, sổ mũi như một nhiễm cúm thông thường. Sau đó thường xuất hiện hai triệu chứng là nghẹt mũi và chảy nước mũi, dịch tiết ở nước mũi có thể trong hoặc màu vàng xanh.",
+    "source_chunk_id": 1,
+    "eval_score": 0.947
+  },
+  {
+    "question": "Bệnh viêm xoang có thể lây truyền qua những con đường nào?",
+    "topic": "cause",
+    "answer": "Bệnh viêm xoang có thể lây qua đường hô hấp khi tiếp xúc với các nguyên nhân gây bệnh. Người bệnh nên cẩn trọng trong việc tiếp xúc với những người có triệu chứng viêm đường hô hấp để giảm nguy cơ mắc bệnh.",
+    "citation": "Có thể tiếp xúc qua đường hô hấp nhiễm phải các nguyên nhân gây bệnh như đã kể ở trên.",
+    "source_chunk_id": 1,
+    "eval_score": 0.874
+  },
+  {
+    "question": "Phương pháp nào được sử dụng để chẩn đoán bệnh viêm xoang?",
+    "topic": "diagnosis",
+    "answer": "Nội soi tai mũi họng là phương pháp chính được sử dụng để chẩn đoán viêm xoang. Qua phương pháp này, bác sĩ có thể phát hiện dịch vàng xanh chảy ra từ các khe mũi và các dấu hiệu viêm đỏ của niêm mạc. Trong những trường hợp khó, bệnh nhân có thể được chỉ định chụp cắt lớp vi tính để xác định nguyên nhân gây bệnh.",
+    "citation": "Nội soi tai mũi họng là phương pháp sử dụng thường xuyên để chẩn đoán viêm xoang. Khi soi sẽ thấy dịch vàng xanh chảy ra từ các khe mũi xoang, niêm mạc xung quanh các khe đó phù nề, viêm đỏ, xuất tiết.",
+    "source_chunk_id": 1,
+    "eval_score": 0.939
+  },
+  {
+    "question": "Để phòng ngừa bệnh viêm xoang, chúng ta cần thực hiện những biện pháp nào?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh viêm xoang, việc quan trọng là tránh tiếp xúc với các tác nhân gây bệnh, giữ gìn vệ sinh mũi họng và bảo vệ môi trường sống sạch sẽ. Cần hạn chế khói bụi ô nhiễm và các yếu tố gây dị ứng để giảm nguy cơ mắc phải bệnh.",
+    "citation": "Tránh các tác nhân gây bệnh là biện pháp phòng ngừa phổ biến. Giữ gìn vệ sinh mũi họng để tránh bị viêm mũi, viêm họng dẫn đến viêm xoang.",
+    "source_chunk_id": 1,
+    "eval_score": 0.972
+  },
+  {
+    "question": "Khi nào thì bệnh nhân cần phẫu thuật để điều trị viêm xoang?",
+    "topic": "treatment",
+    "answer": "Phẫu thuật được chỉ định trong các trường hợp viêm xoang cấp tính không đáp ứng điều trị nội khoa, viêm xoang kéo dài, có biến chứng như viêm ổ mắt hoặc có nghẹt vách ngăn mũi. Bệnh nhân nên thảo luận với bác sĩ để đưa ra quyết định đúng đắn.",
+    "citation": "Phẫu thuật chữa viêm xoang được chỉ định trong các trường hợp sau: Điều trị nội khoa không hiệu quả, kéo dài viêm xoang dai dẳng nhiều năm. Viêm xoang đã có các biến chứng như viêm ổ mắt, chèn vào dây thần kinh thị giác.",
+    "source_chunk_id": 1,
+    "eval_score": 0.94
+  },
+  {
+    "question": "Viêm xoang có dấu hiệu triệu chứng gì để nhận biết?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của viêm xoang có thể bao gồm ngạt mũi, sổ mũi, đau nhức vùng mặt, và có thể có sốt.",
+    "citation": "Viêm xoang là bệnh lý thường gặp ở nước có khí hậu nhiệt đới gió mùa như nước ta.",
+    "source_chunk_id": 2,
+    "eval_score": 0.795
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến viêm xoang cấp tính?",
+    "topic": "cause",
+    "answer": "Nguyên nhân dẫn đến viêm xoang cấp tính thường liên quan đến vi khuẩn, đặc biệt trong các điều kiện thời tiết ẩm ướt và nhiệt đới.",
+    "citation": "Viêm xoang là bệnh lý thường gặp ở nước có khí hậu nhiệt đới gió mùa như nước ta.",
+    "source_chunk_id": 2,
+    "eval_score": 0.795
+  },
+  {
+    "question": "Cách điều trị viêm xoang cấp tính là gì?",
+    "topic": "treatment",
+    "answer": "Cần được các bác sỹ Tai Mũi Họng khám và tư vấn điều trị hợp lý để tránh tiến triển thành viêm xoang mạn tính.",
+    "citation": "Khi bị viêm xoang cấp tính cần phải được các bác sỹ Tai Mũi Họng khám và tư vấn điều trị hợp lý tránh để tiến triển thành bệnh viêm xoang mạn tính.",
+    "source_chunk_id": 2,
+    "eval_score": 0.883
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa viêm xoang cấp tính?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa viêm xoang, cần giữ vệ sinh vùng mũi sạch sẽ, tránh tiếp xúc với tác nhân gây dị ứng, và điều chỉnh lối sống lành mạnh để nâng cao sức đề kháng.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 2,
+    "eval_score": 0.742
+  },
+  {
+    "question": "Ai là nhóm nguy cơ cao dễ mắc viêm xoang?",
+    "topic": "risk_group",
+    "answer": "Người sống trong môi trường có khí hậu ẩm ướt, hoặc có cơ địa dị ứng, cũng như trẻ em và người lớn tuổi thường có nguy cơ cao mắc viêm xoang.",
+    "citation": "Viêm xoang là bệnh lý thường gặp ở nước có khí hậu nhiệt đới gió mùa như nước ta.",
+    "source_chunk_id": 2,
+    "eval_score": 0.795
+  }
+]

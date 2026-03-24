@@ -1,0 +1,170 @@
+[
+  {
+    "question": "Các triệu chứng nào thường gặp khi mắc bệnh hô hấp?",
+    "topic": "symptom",
+    "answer": "Bệnh hô hấp thường gặp những triệu chứng như ho, khó thở, tức ngực và có thể kèm theo sốt hoặc cảm giác mệt mỏi. Những triệu chứng này có thể thay đổi tùy theo loại bệnh hô hấp mắc phải.",
+    "citation": "Các bệnh hô hấp thường gặp mà bạn nên biết.",
+    "source_chunk_id": 0,
+    "eval_score": 0.75
+  },
+  {
+    "question": "Ai là đối tượng có nguy cơ cao mắc bệnh hô hấp?",
+    "topic": "risk_group",
+    "answer": "Người cao tuổi, trẻ em và những người có hệ miễn dịch yếu thường là những đối tượng có nguy cơ cao mắc các bệnh hô hấp. Họ cần được theo dõi sức khỏe đặc biệt trong thời gian chuyển mùa.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 0,
+    "eval_score": 0.726
+  },
+  {
+    "question": "Các triệu chứng phổ biến của nhiễm trùng đường hô hấp là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của nhiễm trùng đường hô hấp bao gồm đau đầu, đau cơ, sổ mũi, tức ngực, khó thở, ho có đờm, thở khò khè, thở gấp, nghẹt mũi và chảy nước mũi.",
+    "citation": "Các triệu chứng khi bị nhiễm trùng đường hô hấp là người bệnh bị đau đầu, đau cơ, sổ mũi, tức ngực, khó thở, kèm theo đó là tình trạng ho có đờm, thở khò khè, thở gấp, nghẹt mũi và chảy nước mũi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.935
+  },
+  {
+    "question": "Nguyên nhân gây ra các bệnh đường hô hấp là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây ra các bệnh đường hô hấp là do sự tác động của vi khuẩn và virus, gây ra tình trạng viêm nhiễm và xâm nhập vào màng nhầy của đường hô hấp trên.",
+    "citation": "Nguyên nhân chính gây ra các bệnh về hô hấp là do sự tác động của vi khuẩn và virus. Chúng gây ra tình trạng viêm nhiễm, vi khuẩn và virus xâm nhập vào màng nhầy của đường hô hấp trên.",
+    "source_chunk_id": 1,
+    "eval_score": 0.893
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh đường hô hấp, người dân cần thường xuyên rửa tay sạch sẽ và hạn chế tiếp xúc gần với người bệnh. Ngoài ra, việc tăng cường sức đề kháng và giữ gìn vệ sinh môi trường sống cũng rất cần thiết.",
+    "citation": "Bên cạnh đó khi chạm tay vào các bề mặt có dính vi khuẩn hay virus sau đó chạm tới mắt, mũi và miệng cũng có thể bị nhiễm bệnh.",
+    "source_chunk_id": 1,
+    "eval_score": 0.85
+  },
+  {
+    "question": "Nhóm người nào có nguy cơ cao mắc bệnh đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Nhóm người có nguy cơ cao mắc bệnh đường hô hấp bao gồm người thường xuyên hút thuốc lá, bệnh nhân mắc các bệnh lý tự miễn, và những người có suy giảm hệ miễn dịch.",
+    "citation": "Ngoài ra một số yếu tố liên quan khác có thể gia tăng nguy cơ mắc bệnh và tăng khả năng lây truyền hoặc ảnh hưởng tới hệ miễn dịch bao gồm: Trường hợp bị tổn thương đường dẫn khí hoặc khoang mũi. Người không thường xuyên rửa và vệ sinh tay. Bệnh nhân mắc các bệnh lý tự miễn. Người đã từng cắt bỏ amidan hoặc nạo VA. Người thường xuyên hút thuốc lá.",
+    "source_chunk_id": 1,
+    "eval_score": 0.851
+  },
+  {
+    "question": "Có những loại bệnh đường hô hấp nào phổ biến?",
+    "topic": "diagnosis",
+    "answer": "Các bệnh đường hô hấp phổ biến bao gồm nhiễm trùng đường hô hấp, hen suyễn và nhiều bệnh lý khác liên quan đến vi khuẩn và virus.",
+    "citation": "Dưới đây là tổng hợp các bệnh hô hấp thường gặp để bạn đọc tham khảo và có thêm hiểu biết cần thiết. Nhiễm trùng đường hô hấp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.81
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp khi bị nhiễm trùng đường hô hấp?",
+    "topic": "symptom",
+    "answer": "Khi bị nhiễm trùng đường hô hấp, người bệnh thường có triệu chứng đau đầu, đau cơ, sổ mũi, tức ngực, khó thở, cùng với các triệu chứng ho có đờm, thở khò khè, thở gấp, nghẹt mũi và chảy nước mũi.",
+    "citation": "Các triệu chứng khi bị nhiễm trùng đường hô hấp là người bệnh bị đau đầu, đau cơ, sổ mũi, tức ngực, khó thở, kèm theo đó là tình trạng ho có đờm, thở khò khè, thở gấp, nghẹt mũi và chảy nước mũi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.957
+  },
+  {
+    "question": "Nguyên nhân gây ra bệnh hen suyễn là gì?",
+    "topic": "cause",
+    "answer": "Bệnh hen suyễn xảy ra do tình trạng viêm nhiễm mạn tính ở đường hô hấp.",
+    "citation": "Bệnh hen suyễn là bệnh về hô hấp khá phổ biến, xảy ra do tình trạng viêm nhiễm mạn tính ở đường hô hấp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.917
+  },
+  {
+    "question": "Người mắc viêm phổi thường có những triệu chứng gì?",
+    "topic": "symptom",
+    "answer": "Người mắc viêm phổi thường có biểu hiện khó thở, sốt, ớn lạnh, ho nặng, đau ngực tăng mỗi khi ho hoặc thở sâu, chán ăn, mệt mỏi kèm theo đau đầu, xuất hiện ói mửa và buồn nôn.",
+    "citation": "Các triệu chứng gặp phải khi không may mắc viêm phổi là: Người mắc viêm phổi thường có biểu hiện khó thở, sốt. Khó thở. Ớn lạnh. Ho nặng. Đau ngực tăng mỗi khi ho hoặc thở sâu. Chán ăn, mệt mỏi kèm theo đau đầu. Xuất hiện ói mửa và buồn nôn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.944
+  },
+  {
+    "question": "Bệnh viêm phế quản có thể xuất hiện do biến chứng gì?",
+    "topic": "complication",
+    "answer": "Bệnh viêm phế quản có thể xuất hiện do biến chứng ho khan và kéo dài tới 3 tuần sau đó, gây ra sự mệt mỏi cho người mắc.",
+    "citation": "Điều đáng lo ngại là căn bệnh có thể xuất hiện do biến chứng ho khan và kéo dài tới 3 tuần sau đó gây ra sự mệt mỏi cho người mắc.",
+    "source_chunk_id": 2,
+    "eval_score": 0.895
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc viêm phổi?",
+    "topic": "risk_group",
+    "answer": "Viêm phổi thường xuất hiện nhiều nhất ở người già và trẻ nhỏ.",
+    "citation": "Bệnh lý có thể gặp ở nhiều độ tuổi khác nhau, tuy nhiên chúng thường xuất hiện nhất ở người già và trẻ nhỏ.",
+    "source_chunk_id": 2,
+    "eval_score": 0.879
+  },
+  {
+    "question": "Các dấu hiệu nhận biết bệnh lao phổi là gì?",
+    "topic": "symptom",
+    "answer": "Các dấu hiệu chính để nhận biết bệnh lao phổi bao gồm: ho khan hay khạc đờm kéo dài hơn 2 tuần, trong đờm có thể lẫn máu, mệt mỏi toàn thân, sụt cân, chán ăn, sốt nhẹ vào chiều và ra mồ hôi trộm vào ban đêm, cùng với cảm giác tức ngực và khó thở.",
+    "citation": "Các dấu hiệu chính để nhận biết căn bệnh đường hô hấp này như sau: Bệnh nhân ho khan hay khạc đờm kéo dài hơn 2 tuần, trong đờm có thể lẫn máu. Bệnh nhân có cảm giác mệt mỏi toàn thân, sụt cân, chán ăn trong những tháng đầu tiên mắc bệnh. Người bệnh thường sốt nhẹ về chiều và ra mồ hôi trộm về đêm. Bệnh nhân có thể cảm thấy tức ngực, khó thở thậm chí ho ra máu.",
+    "source_chunk_id": 3,
+    "eval_score": 0.924
+  },
+  {
+    "question": "Cách phòng ngừa các bệnh đường hô hấp khi thay đổi thời tiết là gì?",
+    "topic": "prevention",
+    "answer": "Để phòng tránh bệnh đường hô hấp khi thời tiết thay đổi, cần giữ ấm cơ thể, hạn chế tiếp xúc với người nhiễm virus, thường xuyên rửa tay, đeo khẩu trang khi ra đường, giữ vệ sinh môi trường sống và cho trẻ tiêm phòng cúm và phế cầu đúng thời hạn.",
+    "citation": "Để phòng tránh các bệnh về đường hô hấp thường gặp cần lưu ý thực hiện các biện pháp sau đây: Giữ ấm cơ thể khi mưa lạnh hoặc thay đổi thời tiết để phòng bệnh đường hô hấp... Khi thay đổi thời tiết, mưa lạnh cần giữ ấm cho cơ thể, nên uống thêm nước ấm mỗi ngày. Đưa bé đi tiêm phòng cúm và phế cầu theo đúng thời điểm quy định.",
+    "source_chunk_id": 3,
+    "eval_score": 0.937
+  },
+  {
+    "question": "Khi nào bệnh nhân nên đi khám bệnh trong các dấu hiệu hô hấp?",
+    "topic": "risk_group",
+    "answer": "Bệnh nhân nên đi khám ngay khi có các triệu chứng như ho kéo dài hơn 2 tuần, sốt nhẹ vào chiều và ra mồ hôi trộm, hoặc cảm thấy tức ngực và khó thở. Việc khám bệnh sớm giúp xác định chính xác tình trạng bệnh và có phương hướng xử trí kịp thời.",
+    "citation": "Khi theo dõi và thấy xuất hiện các biểu hiện nói trên, người bệnh nên tới các cơ sở y tế để được thăm khám và xét nghiệm đờm.",
+    "source_chunk_id": 3,
+    "eval_score": 0.96
+  },
+  {
+    "question": "Lưu ý nào cho bệnh nhân ung thư phổi ở giai đoạn đầu?",
+    "topic": "diagnosis",
+    "answer": "Bệnh nhân cần lưu ý rằng ung thư phổi thường không có triệu chứng rõ ràng ở giai đoạn đầu và thường được chẩn đoán khi đã tiến triển. Do đó, việc thăm khám thường xuyên là điều cần thiết để phát hiện bệnh kịp thời.",
+    "citation": "Dù hầu hết bệnh nhân được chẩn đoán ung thư phổi không có triệu chứng rõ ràng ở giai đoạn trước khi di căn. Tuy nhiên một số trường hợp vẫn có một vài dấu hiệu sớm. Người bệnh cần tới cơ sở y tế để thăm khám và xác định chính xác nguyên nhân, tình trạng cụ thể càng sớm càng tốt.",
+    "source_chunk_id": 3,
+    "eval_score": 0.838
+  },
+  {
+    "question": "Trẻ em nên tiêm phòng cúm và phế cầu vào thời điểm nào?",
+    "topic": "prevention",
+    "answer": "Trẻ em nên tiêm phòng cúm và phế cầu theo đúng thời điểm quy định.",
+    "citation": "Đưa bé đi tiêm phòng cúm và phế cầu theo đúng thời điểm quy định.",
+    "source_chunk_id": 4,
+    "eval_score": 0.758
+  },
+  {
+    "question": "Khi nào cha mẹ nên đưa trẻ đến khám bác sĩ nếu có dấu hiệu bệnh đường hô hấp?",
+    "topic": "symptom",
+    "answer": "Cha mẹ nên đưa trẻ đến khám tại các cơ sở y tế uy tín ngay khi phát hiện các dấu hiệu bị bệnh đường hô hấp để có hướng xử trí sớm, kịp thời.",
+    "citation": "Khi phát hiện các dấu hiệu bị bệnh đường hô hấp nên đến khám tại các cơ sở y tế uy tín để phát hiện và có hướng xử trí sớm, kịp thời.",
+    "source_chunk_id": 4,
+    "eval_score": 0.944
+  },
+  {
+    "question": "Bệnh viện nào có thể được liên hệ để tư vấn và đặt lịch khám liên quan đến bệnh hô hấp?",
+    "topic": "risk_group",
+    "answer": "Bệnh viện Đa khoa Phương Đông là nơi có thể được liên hệ để tư vấn và đặt lịch khám liên quan đến bệnh hô hấp.",
+    "citation": "Khi cần tư vấn hoặc đặt lịch khám hãy liên hệ tới số 19001806 để được hỗ trợ.",
+    "source_chunk_id": 4,
+    "eval_score": 0.9
+  },
+  {
+    "question": "Có thể tìm thông tin gì từ bài viết về bệnh hô hấp không?",
+    "topic": "information",
+    "answer": "Bài viết cung cấp thông tin cơ bản về các bệnh hô hấp thường gặp, tuy nhiên chỉ mang tính chất tham khảo.",
+    "citation": "Thông tin trong bài viết chỉ mang tính chất tham khảo, vui lòng liên hệ với Bác sĩ, Dược sĩ hoặc chuyên viên y tế để được tư vấn cụ thể.",
+    "source_chunk_id": 4,
+    "eval_score": 0.777
+  },
+  {
+    "question": "Bệnh nhân mắc bệnh hô hấp nên liên hệ với cơ sở y tế như thế nào để được hỗ trợ?",
+    "topic": "treatment",
+    "answer": "Bệnh nhân mắc bệnh hô hấp nên liên hệ qua tổng đài tư vấn 19001806 để được hỗ trợ và tư vấn điều trị phù hợp.",
+    "citation": "Khi cần tư vấn hoặc đặt lịch khám hãy liên hệ tới số 19001806 để được hỗ trợ.",
+    "source_chunk_id": 4,
+    "eval_score": 0.9
+  }
+]

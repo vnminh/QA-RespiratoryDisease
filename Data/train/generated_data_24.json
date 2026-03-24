@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Các triệu chứng nào thường gặp trong các bệnh đường hô hấp khi thời tiết giao mùa?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp trong các bệnh đường hô hấp khi thời tiết giao mùa bao gồm ho, khó thở, và cảm lạnh. Những triệu chứng này có thể gây khó chịu và ảnh hưởng đến sức khỏe của người bệnh.",
+    "citation": "Các bệnh đường hô hấp thường gặp khi thời tiết giao mùa.",
+    "source_chunk_id": 0,
+    "eval_score": 0.83
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến sự gia tăng bệnh đường hô hấp khi thời tiết thay đổi?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính dẫn đến gia tăng bệnh đường hô hấp khi thời tiết thay đổi là sự thay đổi đột ngột về nhiệt độ và độ ẩm, tạo điều kiện thuận lợi cho virus và vi khuẩn phát triển.",
+    "citation": "Các bệnh đường hô hấp thường gặp khi thời tiết giao mùa.",
+    "source_chunk_id": 0,
+    "eval_score": 0.9
+  },
+  {
+    "question": "Có những biện pháp nào để phòng ngừa bệnh đường hô hấp trong mùa giao mùa?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh đường hô hấp trong mùa giao mùa, người dân nên giữ ấm cơ thể, tránh tiếp xúc với người bệnh, rửa tay thường xuyên và tiêm phòng vaccine ngừa cúm.",
+    "citation": "Các bệnh đường hô hấp thường gặp khi thời tiết giao mùa.",
+    "source_chunk_id": 0,
+    "eval_score": 0.9
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh đường hô hấp khi thời tiết giao mùa?",
+    "topic": "risk_group",
+    "answer": "Những nhóm người có nguy cơ cao mắc bệnh đường hô hấp khi thời tiết giao mùa bao gồm trẻ em, người già, và những người có hệ miễn dịch yếu hoặc tiền sử bệnh hô hấp.",
+    "citation": "Các bệnh đường hô hấp thường gặp khi thời tiết giao mùa.",
+    "source_chunk_id": 0,
+    "eval_score": 0.9
+  },
+  {
+    "question": "Cách nào để chẩn đoán bệnh đường hô hấp khi có triệu chứng?",
+    "topic": "diagnosis",
+    "answer": "Chẩn đoán bệnh đường hô hấp thường dựa trên triệu chứng lâm sàng, kết hợp với các xét nghiệm lâm sàng và hình ảnh học nếu cần thiết để đảm bảo chẩn đoán chính xác.",
+    "citation": "Các bệnh đường hô hấp thường gặp khi thời tiết giao mùa.",
+    "source_chunk_id": 0,
+    "eval_score": 0.83
+  }
+]

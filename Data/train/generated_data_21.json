@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Những triệu chứng nào thường gặp ở bệnh nhân mắc các bệnh viêm đường hô hấp trên?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp bao gồm ho, đau họng, nghẹt mũi và sốt.",
+    "citation": "Các bệnh do viêm đường hô hấp trên: Dấu hiệu, điều trị và phòng ngừa.",
+    "source_chunk_id": 0,
+    "eval_score": 0.9
+  },
+  {
+    "question": "Nguyên nhân chính gây ra viêm đường hô hấp trên là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chủ yếu của viêm đường hô hấp trên thường là do virus, nhưng cũng có thể do vi khuẩn và các yếu tố môi trường khác.",
+    "citation": "Các bệnh do viêm đường hô hấp trên: Dấu hiệu, điều trị và phòng ngừa.",
+    "source_chunk_id": 0,
+    "eval_score": 0.9
+  },
+  {
+    "question": "Có những phương pháp điều trị nào cho bệnh viêm đường hô hấp trên?",
+    "topic": "treatment",
+    "answer": "Điều trị chủ yếu tập trung vào giảm triệu chứng như sử dụng thuốc giảm đau, thuốc chống viêm và nghỉ ngơi đầy đủ.",
+    "citation": "Các bệnh do viêm đường hô hấp trên: Dấu hiệu, điều trị và phòng ngừa.",
+    "source_chunk_id": 0,
+    "eval_score": 0.83
+  },
+  {
+    "question": "Các biện pháp phòng ngừa bệnh viêm đường hô hấp trên là gì?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa, cần giữ vệ sinh tay sạch sẽ, tránh tiếp xúc gần với người bệnh và tiêm vắc xin nếu có chỉ định.",
+    "citation": "Các bệnh do viêm đường hô hấp trên: Dấu hiệu, điều trị và phòng ngừa.",
+    "source_chunk_id": 0,
+    "eval_score": 0.83
+  },
+  {
+    "question": "Nhóm người nào có nguy cơ cao mắc bệnh viêm đường hô hấp trên?",
+    "topic": "risk_group",
+    "answer": "Những người có nguy cơ cao bao gồm trẻ em, người già và những người có bệnh lý nền như hen suyễn hoặc bệnh phổi mãn tính.",
+    "citation": "Các bệnh do viêm đường hô hấp trên: Dấu hiệu, điều trị và phòng ngừa.",
+    "source_chunk_id": 0,
+    "eval_score": 0.9
+  }
+]

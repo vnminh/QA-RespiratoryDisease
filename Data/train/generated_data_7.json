@@ -1,0 +1,562 @@
+[
+  {
+    "question": "Những triệu chứng nào thường gặp ở bệnh hô hấp cấp tính?",
+    "topic": "symptom",
+    "answer": "Bệnh hô hấp cấp tính thường gây ra các triệu chứng như ho, khó thở, sốt, và đau họng. Ngoài ra, viêm mũi, viêm xoang cũng là những biểu hiện phổ biến trong nhóm bệnh này.",
+    "citation": "Bệnh hô hấp cấp tính là bệnh nhiễm khuẩn đường thở gây ảnh hưởng nghiêm trọng đến chức năng hô hấp của con người. Một số bệnh hô hấp cấp tính thường gặp ở trẻ em và người lớn là viêm mũi, họng, viêm tai giữa, viêm xoang, viêm amidan, viêm thanh quản, viêm phế quản, viêm tiểu phế quản, viêm phổi...",
+    "source_chunk_id": 0,
+    "eval_score": 0.92
+  },
+  {
+    "question": "Các yếu tố nguy cơ nào làm tăng khả năng mắc bệnh hô hấp mạn tính?",
+    "topic": "risk_group",
+    "answer": "Các yếu tố nguy cơ cao gây bệnh hô hấp mạn tính bao gồm: hút thuốc lá (trực tiếp và thụ động), ô nhiễm không khí, chất gây dị ứng và rủi ro đến từ đặc thù nghề nghiệp.",
+    "citation": "Tổ chức Y tế thế giới (WHO) cho biết các yếu tố có nguy cơ cao gây mắc bệnh hô hấp mạn tính bao gồm hút thuốc lá (trực tiếp và thụ động), ô nhiễm không khí, chất gây dị ứng và rủi ro đến từ đặc thù nghề nghiệp.",
+    "source_chunk_id": 0,
+    "eval_score": 0.904
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa các bệnh về đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa các bệnh về đường hô hấp, mọi người nên duy trì thói quen vệ sinh cá nhân tốt, như rửa tay thường xuyên, tránh tiếp xúc với người bị bệnh, và tiêm phòng vacxin cho trẻ em và người lớn. Cần chú ý đến điều kiện sống và làm việc để giảm thiểu ô nhiễm không khí.",
+    "citation": "Hiểu rõ về các bệnh hô hấp thường gặp sẽ giúp mỗi người chủ động hơn trong việc phòng ngừa, theo dõi và điều trị bệnh sớm để bảo vệ sức khỏe chính mình và những người xung quanh.",
+    "source_chunk_id": 0,
+    "eval_score": 0.875
+  },
+  {
+    "question": "Bệnh hô hấp nào đang gây tử vong cao nhất theo thống kê?",
+    "topic": "complication",
+    "answer": "Theo thống kê, bệnh ung thư phổi, viêm phổi và bệnh phổi tắc nghẽn mãn tính (COPD) là những căn bệnh gây tử vong nhiều nhất trong các bệnh về đường hô hấp.",
+    "citation": "Trong đó, ung thư phổi, viêm phổi và bệnh phổi tắc nghẽn mãn tính (COPD) là những căn bệnh gây tử vong nhiều nhất.",
+    "source_chunk_id": 0,
+    "eval_score": 0.878
+  },
+  {
+    "question": "Bệnh hô hấp cấp tính và mạn tính khác nhau như thế nào về ảnh hưởng?",
+    "topic": "diagnosis",
+    "answer": "Bệnh hô hấp cấp tính thường gây ảnh hưởng nghiêm trọng đến chức năng hô hấp trong thời gian ngắn, chủ yếu là do nhiễm khuẩn, trong khi bệnh hô hấp mạn tính là các bệnh kéo dài ảnh hưởng nặng nề đến sức khỏe tổng thể và là gánh nặng cho xã hội.",
+    "citation": "Bệnh hô hấp cấp tính là bệnh nhiễm khuẩn đường thở gây ảnh hưởng nghiêm trọng đến chức năng hô hấp của con người. Bệnh hô hấp mạn tính là bệnh ảnh hưởng đến đường hô hấp và các cấu trúc khác của phổi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.927
+  },
+  {
+    "question": "Các triệu chứng thường gặp của bệnh hô hấp mạn tính là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của bệnh hô hấp mạn tính thường bao gồm khó thở, ho kéo dài, khò khè và cảm giác tức ngực. Những triệu chứng này có thể làm giảm chất lượng cuộc sống của người bệnh và ảnh hưởng nghiêm trọng đến sức khỏe.",
+    "citation": "Các bệnh hô hấp mạn tính không chỉ ảnh hưởng nghiêm trọng đến sức khỏe của người bệnh mà còn là gánh nặng cho gia đình và toàn xã hội.",
+    "source_chunk_id": 1,
+    "eval_score": 0.851
+  },
+  {
+    "question": "Nguyên nhân nào làm tăng nguy cơ mắc bệnh hô hấp mạn tính?",
+    "topic": "cause",
+    "answer": "Các yếu tố có nguy cơ cao gây mắc bệnh hô hấp mạn tính bao gồm hút thuốc lá (trực tiếp và thụ động), ô nhiễm không khí, chất gây dị ứng và rủi ro đến từ đặc thù nghề nghiệp.",
+    "citation": "Tổ chức Y tế thế giới (WHO) cho biết các yếu tố có nguy cơ cao gây mắc bệnh hô hấp mạn tính bao gồm hút thuốc lá (trực tiếp và thụ động), ô nhiễm không khí, chất gây dị ứng và rủi ro đến từ đặc thù nghề nghiệp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.924
+  },
+  {
+    "question": "Các phương pháp điều trị thường dùng cho các bệnh hô hấp do vi khuẩn là gì?",
+    "topic": "treatment",
+    "answer": "Điều trị các bệnh hô hấp do vi khuẩn thường yêu cầu sử dụng kháng sinh để loại bỏ vi khuẩn gây bệnh, đặc biệt là phế cầu và Haemophilus influenzae. Tuy nhiên, một số chủng vi khuẩn có thể kháng kháng sinh, làm cho việc điều trị trở nên khó khăn hơn.",
+    "citation": "Các chuyên gia nhất mạnh nhiễm khuẩn hô hấp do vi khuẩn rất nguy hiểm và thường phải sử dụng kháng sinh để điều trị. Đặc biệt phế cầu khuẩn (Streptococcus Pneumoniae) còn có khả năng kháng kháng sinh nên gây khó khăn cho quá trình điều trị.",
+    "source_chunk_id": 1,
+    "eval_score": 0.864
+  },
+  {
+    "question": "Những biện pháp nào có thể giúp phòng ngừa bệnh hô hấp mạn tính?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh hô hấp mạn tính, người dân cần tránh xa thuốc lá, hạn chế tiếp xúc với ô nhiễm không khí và các chất gây dị ứng. Ngoài ra, việc duy trì môi trường sống trong lành và chăm sóc sức khỏe cũng rất quan trọng.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 1,
+    "eval_score": 0.717
+  },
+  {
+    "question": "Ai là nhóm đối tượng có nguy cơ cao mắc bệnh hô hấp?",
+    "topic": "risk_group",
+    "answer": "Nhóm đối tượng có nguy cơ cao mắc bệnh hô hấp bao gồm người lớn tuổi, trẻ em, những người có bệnh nền mạn tính như bệnh tiểu đường, bệnh tim hoặc có hệ miễn dịch suy giảm. Họ cần thường xuyên theo dõi sức khỏe hô hấp của mình.",
+    "citation": "Virus gây các bệnh hô hấp thường tác động đến cả đường hô hấp trên và cả hệ đường hô hấp dưới.",
+    "source_chunk_id": 1,
+    "eval_score": 0.72
+  },
+  {
+    "question": "Các triệu chứng nào thường gặp ở bệnh cúm?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp của bệnh cúm bao gồm sốt, đau đầu, mệt mỏi, khó thở, nghẹt mũi, chảy nước mũi, buồn nôn, nôn, cảm thấy ớn lạnh, đổ mồ hôi và tiêu chảy. Các triệu chứng này có thể biểu hiện rõ ràng hơn ở trẻ em và người lớn tuổi.",
+    "citation": "Người bệnh sau khi nhiễm virus, chúng sẽ tấn công vào đường hô hấp trên và dưới gây ra các triệu chứng như sốt, đau đầu, mệt mỏi, khó thở, nghẹt mũi, chảy nước mũi, buồn nôn và nôn, cảm thấy ớn lạnh, đổ mồ hôi, tiêu chảy (thường gặp ở trẻ em hơn người lớn).",
+    "source_chunk_id": 2,
+    "eval_score": 0.926
+  },
+  {
+    "question": "Nguyên nhân chính nào dẫn đến bệnh cảm lạnh?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính dẫn đến bệnh cảm lạnh là do hơn 200 loại virus khác nhau, trong đó Rhinovirus là tác nhân phổ biến nhất. Những virus này xâm nhập vào đường hô hấp thông qua các giọt bắn khi người bệnh ho, hắt hơi hoặc giao tiếp.",
+    "citation": "Nghiên cứu cho thấy có hơn 200 loại virus khác nhau gây bệnh cảm lạnh, nhưng Rhinovirus là tác nhân phổ biến nhất (gây ra hơn 40% trường hợp cảm lạnh ở trẻ em) và Enterovirus.",
+    "source_chunk_id": 2,
+    "eval_score": 0.941
+  },
+  {
+    "question": "Bệnh cúm có thể dẫn đến những biến chứng nào nếu không được điều trị đúng cách?",
+    "topic": "complication",
+    "answer": "Nếu không được phát hiện và điều trị đúng phương pháp, bệnh cúm có thể dẫn đến nhiều biến chứng nguy hiểm như viêm phổi, viêm não, viêm màng não, viêm cơ, nhiễm trùng tai, nhiễm trùng xoang, suy hô hấp và làm trầm trọng thêm các bệnh mạn tính, thậm chí là tử vong.",
+    "citation": "Nếu không được phát hiện và điều trị đúng phương pháp, người bệnh có nguy cơ cao đối mặt với các biến chứng viêm phổi, viêm não, viêm màng não, viêm cơ, nhiễm trùng tai, nhiễm trùng xoang, suy hô hấp và làm trầm trọng thêm các bệnh mạn tính, thậm chí là tử vong.",
+    "source_chunk_id": 2,
+    "eval_score": 0.943
+  },
+  {
+    "question": "Làm thế nào để phòng tránh bệnh cảm lạnh hiệu quả?",
+    "topic": "prevention",
+    "answer": "Để phòng tránh bệnh cảm lạnh, mỗi người cần xây dựng lối sống khoa học và lành mạnh, bao gồm bổ sung đầy đủ chất dinh dưỡng, uống đủ nước và kết hợp thể dục thể thao đều đặn nhằm nâng cao sức đề kháng.",
+    "citation": "Chính vì vậy, để chủ động phòng tránh căn bệnh này, mỗi người cần xây dựng lối sống khoa học, lành mạnh, bổ sung đầy đủ chất dinh dưỡng, uống đủ nước và kết hợp thể dục thể thao đều đặn để nâng cao sức đề kháng.",
+    "source_chunk_id": 2,
+    "eval_score": 0.896
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ mắc bệnh cúm cao nhất?",
+    "topic": "risk_group",
+    "answer": "Nhóm người có nguy cơ mắc bệnh cúm cao nhất bao gồm trẻ em dưới 5 tuổi, người lớn trên 65 tuổi, những người mắc bệnh nền mạn tính, người có hệ miễn dịch suy giảm và phụ nữ mang thai.",
+    "citation": "Tuy nhiên, bệnh sẽ trở nặng và trầm trọng hơn ở trẻ em dưới 5 tuổi, người lớn trên 65 tuổi, người mắc bệnh nền mạn tính, người có hệ miễn dịch bị suy giảm và phụ nữ mang thai.",
+    "source_chunk_id": 2,
+    "eval_score": 0.933
+  },
+  {
+    "question": "Cảm lạnh có những triệu chứng nào và thời gian phục hồi ra sao?",
+    "topic": "symptom",
+    "answer": "Cảm lạnh có triệu chứng điển hình như sốt nhẹ, sổ mũi, ho, hắt hơi, đau đầu và đau nhức cơ thể. Hầu hết các trường hợp mắc cảm lạnh đều ở mức độ nhẹ và sẽ khỏi hẳn sau 7 đến 10 ngày khi được chăm sóc đúng cách.",
+    "citation": "Các triệu chứng điển hình như sốt nhẹ, sổ mũi, ho, hắt hơi, đau đầu, đau nhức cơ thể. Tương tự như cúm, hầu hết các trường hợp mắc cảm lạnh đều ở mức độ nhẹ, sẽ khỏi hẳn sau 7 đến 10 ngày.",
+    "source_chunk_id": 3,
+    "eval_score": 0.835
+  },
+  {
+    "question": "Những nguyên nhân chính nào gây ra cảm lạnh cũng như các biến chứng có thể xảy ra nếu không điều trị kịp thời?",
+    "topic": "cause",
+    "answer": "Cảm lạnh chủ yếu do virus gây ra, lây truyền qua các giọt bắn từ người bệnh. Nếu không được phát hiện và điều trị kịp thời, người bệnh có thể gặp biến chứng như nhiễm trùng tai giữa cấp tính, hen suyễn, viêm xoang cấp tính, và nhiều vấn đề viêm khác.",
+    "citation": "Tuy nhiên, nếu không được phát hiện sớm và điều trị thời, người bệnh có thể gặp biến chứng nhiễm trùng tai giữa cấp tính, hen suyễn, viêm xoang cấp tính.",
+    "source_chunk_id": 3,
+    "eval_score": 0.872
+  },
+  {
+    "question": "Điều trị cảm lạnh có đặc điểm gì và bệnh có thể kéo dài đến bao lâu?",
+    "topic": "treatment",
+    "answer": "Cảm lạnh chưa có thuốc điều trị đặc hiệu, nhưng người bệnh có thể được chỉ định uống thuốc theo chỉ định của bác sĩ và thay đổi lối sống khoa học. Thời gian phục hồi có thể kéo dài đến 2 tuần tùy thuộc vào thể trạng sức khỏe mỗi người.",
+    "citation": "Cảm lạnh là một trong các bệnh hô hấp chưa có thuốc điều trị đặc hiệu và vắc xin phòng ngừa. Tùy thuộc vào thể trạng sức khỏe cũng như sức đề kháng của mỗi người.",
+    "source_chunk_id": 3,
+    "eval_score": 0.864
+  },
+  {
+    "question": "Cần có những biện pháp phòng ngừa nào để giảm nguy cơ mắc cảm lạnh?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa cảm lạnh, mọi người cần xây dựng lối sống khoa học, bổ sung đầy đủ chất dinh dưỡng, uống đủ nước, thể dục thể thao đều đặn, vệ sinh môi trường sống thường xuyên và đeo khẩu trang khi ra ngoài.",
+    "citation": "Để chủ động phòng tránh căn bệnh này, mỗi người cần xây dựng lối sống khoa học, lành mạnh, bổ sung đầy đủ chất dinh dưỡng, uống đủ nước và kết hợp thể dục thể thao đều đặn.",
+    "source_chunk_id": 3,
+    "eval_score": 0.886
+  },
+  {
+    "question": "Viêm mũi dị ứng có thể gây ra những ảnh hưởng nào cho người bệnh nếu không được điều trị tốt?",
+    "topic": "complication",
+    "answer": "Nếu không được điều trị đúng phương pháp, viêm mũi dị ứng có thể tái phát thường xuyên và tiến triển nặng, từ đó gây ảnh hưởng đến sinh hoạt hàng ngày và chất lượng cuộc sống, thậm chí có thể gặp các biến chứng như viêm xoang cấp hay mãn tính.",
+    "citation": "Điều này không chỉ cản trở sinh hoạt, làm suy giảm chất lượng cuộc sống mà còn khiến người bệnh có nguy cơ gặp các biến chứng như viêm xoang cấp, mạn tính.",
+    "source_chunk_id": 3,
+    "eval_score": 0.862
+  },
+  {
+    "question": "Viêm xoang có những triệu chứng nào điển hình?",
+    "topic": "symptom",
+    "answer": "Viêm xoang có các triệu chứng điển hình như đau đầu, đau mặt, sổ mũi, nghẹt mũi, suy giảm khứu giác, khó thở, ho, và hắt hơi.",
+    "citation": "Viêm xoang được giải thích là tình trạng viêm nhiễm vùng xoang mũi (tức các không gian rỗng trong xương mặt) làm cho mủ và dịch viêm ứ đọng không đào thải ra ngoài được, từ đó gây ra tình trạng tích tụ các chất dịch, chất nhầy bên trong khiến người bệnh đau đầu, đau mặt, sổ mũi, nghẹt mũi, suy giảm khứu giác, khó thở, ho, hắt hơi.",
+    "source_chunk_id": 4,
+    "eval_score": 0.918
+  },
+  {
+    "question": "Nguyên nhân chủ yếu gây ra viêm xoang là gì?",
+    "topic": "cause",
+    "answer": "Viêm xoang có thể do nhiều tác nhân khác nhau gây ra như virus, vi khuẩn, nấm, dị ứng hoặc các nguyên nhân khác.",
+    "citation": "Viêm xoang là một trong số các bệnh về đường hô hấp rất phổ biến do nhiều tác nhân gây ra như virus, vi khuẩn, nấm, dị ứng hoặc do các nguyên nhân khác.",
+    "source_chunk_id": 4,
+    "eval_score": 0.959
+  },
+  {
+    "question": "Có những phương pháp nào để điều trị viêm xoang?",
+    "topic": "treatment",
+    "answer": "Các phương pháp điều trị viêm xoang bao gồm việc chẩn đoán sớm và điều trị đúng phương pháp, ví dụ như phẫu thuật cắt bỏ polyp. Tuy nhiên, cần lưu ý rằng sau phẫu thuật, bệnh có thể tái phát nếu không được chăm sóc cẩn thận.",
+    "citation": "Các chuyên gia cho biết, viêm xoang nếu được chẩn đoán sớm và điều trị đúng phương pháp thì có thể khỏi hoàn toàn hoặc có nguy cơ tái phát. Chẳng hạn một số phương pháp như phẫu thuật cắt bỏ polyp, sau phẫu thuật polyp nhiều trường hợp vẫn có thể phát triển bệnh trở lại nếu không được chăm sóc cẩn thận.",
+    "source_chunk_id": 4,
+    "eval_score": 0.846
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa viêm họng hiệu quả?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh viêm họng, mọi người nên hạn chế tiếp xúc với người mắc bệnh, vệ sinh răng miệng và cổ họng hàng ngày, giữ môi trường sống sạch sẽ, bổ sung đủ chất dinh dưỡng, uống đủ nước và tập thể dục thường xuyên để nâng cao sức đề kháng.",
+    "citation": "Cách tốt nhất để phòng ngừa bệnh viêm họng hạn chế tiếp xúc với những người mắc bệnh hoặc có dấu hiệu nghi ngờ mắc bệnh, tập thói quen vệ sinh răng miệng và cổ họng mỗi ngày, vệ sinh sạch sẽ môi trường sống, bổ sung đầy đủ chất dinh dưỡng, uống đủ nước và tập luyện thể thao mỗi ngày để nâng cao sức đề kháng, ngăn chặn các tác nhân gây bệnh tấn công cơ thể.",
+    "source_chunk_id": 4,
+    "eval_score": 0.932
+  },
+  {
+    "question": "Những biến chứng nào có thể xảy ra nếu viêm xoang không được điều trị kịp thời?",
+    "topic": "complication",
+    "answer": "Nếu viêm xoang không được điều trị kịp thời, có thể gây ra các biến chứng nghiêm trọng như viêm xoang ở mắt, viêm xoang ở tai, viêm xoang ở mạch máu, viêm xoang thần kinh, và biến chứng nội sọ, điều này có thể dẫn đến các di chứng nặng nề suốt đời hoặc thậm chí tử vong.",
+    "citation": "Viêm xoang kéo dài nếu không được điều trị đúng phương pháp có thể gây ra các biến chứng ở vùng đầu mặt như viêm xoang ở mắt, viêm xoang ở tai, viêm xoang ở mạch máu, viêm xoang thần kinh, viêm xoang ở mũi, biến chứng nội sọ có thể dẫn đến các di chứng nặng nề suốt đời, thậm chí là tử vong.",
+    "source_chunk_id": 4,
+    "eval_score": 0.957
+  },
+  {
+    "question": "Những triệu chứng nào thường xuất hiện trong viêm thanh quản?",
+    "topic": "symptom",
+    "answer": "Người mắc bệnh viêm thanh quản thường có các biểu hiện như cổ họng bị đau, ngứa, rát, khô cổ, ho từng cơn, vướng cổ, giọng khàn và yếu. Họ thường xuyên phải hắng giọng để cảm thấy dễ chịu hơn.",
+    "citation": "Người mắc bệnh viêm thanh quản thường có các biểu hiện như cổ họng bị đau, ngứa, rát, khô cổ, ho từng cơn, vướng cổ, giọng khàn và yếu, thường xuyên phải hắng giọng để cảm thấy dễ chịu hơn.",
+    "source_chunk_id": 5,
+    "eval_score": 0.851
+  },
+  {
+    "question": "Viêm phổi có thể do những tác nhân nào gây ra?",
+    "topic": "cause",
+    "answer": "Viêm phổi thường do virus, vi khuẩn hoặc một tác nhân truyền nhiễm khác gây nên tình trạng viêm nhiễm tại phổi khiến phế nang chứa nhiều mủ và chất nhầy.",
+    "citation": "Viêm phổi là tình trạng virus, vi khuẩn hoặc một tác nhân truyền nhiễm khác gây nên tình trạng viêm nhiễm tại phổi (thường được hiểu là tại phế nang) khiến phế nang chứa nhiều mủ và chất nhầy.",
+    "source_chunk_id": 5,
+    "eval_score": 0.883
+  },
+  {
+    "question": "Những biện pháp nào cần thực hiện để phòng ngừa viêm thanh quản?",
+    "topic": "prevention",
+    "answer": "Để phòng bệnh viêm thanh quản, mỗi người cần xây dựng lối sống khoa học, lành mạnh, không nên nói to và nói nhiều, tập thói quen vệ sinh răng miệng và cổ họng mỗi ngày, dọn dẹp sạch sẽ môi trường sống, bổ sung đầy đủ chất dinh dưỡng, uống đủ nước, hạn chế rượu bia và các chất kích thích như thuốc lá, cũng như tập luyện thể thao mỗi ngày để nâng cao sức đề kháng.",
+    "citation": "Để phòng bệnh viêm thanh quản, mỗi người cần xây dựng lối sống khoa học, lành mạnh, không nên nói to và nói nhiều, tập thói quen vệ sinh răng miệng và cổ họng mỗi ngày, dọn dẹp sạch sẽ môi trường sống, bổ sung đầy đủ chất dinh dưỡng, uống đủ nước, hạn chế rượu bia, đồ uống có cồn, các chất kích thích như thuốc lá và tập luyện thể thao mỗi ngày để nâng cao sức đề kháng.",
+    "source_chunk_id": 5,
+    "eval_score": 0.905
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh viêm phổi?",
+    "topic": "risk_group",
+    "answer": "Những đối tượng có nguy cơ cao dễ nhiễm bệnh viêm phổi là trẻ em, người lớn tuổi, người suy giảm hệ miễn dịch hoặc có bệnh lý nền mạn tính.",
+    "citation": "Những đối tượng có nguy cơ cao dễ nhiễm bệnh là trẻ em, người lớn tuổi, người suy giảm hệ miễn dịch hoặc có bệnh lý nền mạn tính.",
+    "source_chunk_id": 5,
+    "eval_score": 0.954
+  },
+  {
+    "question": "Khi nào người bệnh nên tìm kiếm sự hỗ trợ y tế liên quan đến viêm thanh quản?",
+    "topic": "diagnosis",
+    "answer": "Nếu người bệnh xuất hiện các biểu hiện nuốt đau và khó, sốt, khó thở, thở kèm tiếng khò khè hoặc tiếng rít, giọng nói cảm như bóp nghẹt, họ cần nhanh chóng đến ngay các cơ sở y tế để được thăm khám và điều trị kịp thời.",
+    "citation": "Nếu người bệnh xuất hiện các biểu hiện nuốt đau và khó, sốt, khó thở, thở kèm tiếng khò khè hoặc tiếng rít, giọng nói cảm như bóp nghẹt,... thì cần nhanh chóng đến ngay các cơ sở y tế để được thăm khám và điều trị kịp thời.",
+    "source_chunk_id": 5,
+    "eval_score": 0.924
+  },
+  {
+    "question": "Các triệu chứng nào cho thấy một người có thể mắc viêm phế quản?",
+    "topic": "symptom",
+    "answer": "Một người mắc viêm phế quản thường xuất hiện các triệu chứng như sốt, khó thở, thở gấp, đau đầu, chóng mặt, đau tức ngực, ớn lạnh, rùng mình, đổ mồ hôi, mệt mỏi, ho nhiều và kéo dài, ho ra máu và dịch nhầy, mất phương hướng hoặc lú lẫn ở người lớn tuổi. Những triệu chứng này yêu cầu người bệnh nhanh chóng nhập viện để được chẩn đoán và điều trị kịp thời.",
+    "citation": "Một người xuất hiện các triệu chứng như sốt, khó thở, thở gấp, đau đầu, chóng mặt, đau tức ngực (đau nhiều hơn khi hít thở sâu), ớn lạnh, rùng mình, đổ mồ hôi, mệt mỏi, ho nhiều và kéo dài, ho ra máu và dịch nhầy, mất phương hướng hoặc lú lẫn ở người lớn tuổi... thì cần nhanh chóng nhập viện để được chẩn đoán sớm và điều trị kịp thời.",
+    "source_chunk_id": 6,
+    "eval_score": 0.901
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến viêm phế quản?",
+    "topic": "cause",
+    "answer": "Viêm phế quản chủ yếu hình thành do sự xâm nhập của các loại virus, nấm, hóa chất và vi khuẩn như Proteus, Klebsiella pneumoniae, Escherichia coli, Pseudomonas, Haemophilus, Staphylococcus aureus. Tình trạng viêm và sưng ở các thành phế quản gây ra sự tiết chất nhầy nhiều hơn, từ đó làm hẹp đường thở và gây khó thở.",
+    "citation": "Viêm phế quản là một dạng viêm phổi mà tình trạng các thành phế quản bị sưng và viêm khiến chất nhầy tiết ra nhiều hơn, từ đó làm hẹp đường thở và khó thở hơn, có thể ảnh hưởng tiêu cực đến thùy phổi, suy yếu chức năng phổi, hình thành chủ yếu do sự xâm nhập của các loại virus, nấm và hóa chất, các loại vi khuẩn như Proteus, Klebsiella pneumoniae, Escherichia coli, Pseudomonas, Haemophilus, Staphylococcus aureus...",
+    "source_chunk_id": 6,
+    "eval_score": 0.931
+  },
+  {
+    "question": "Các biện pháp phòng ngừa nào có thể thực hiện để giảm nguy cơ mắc viêm phế quản?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa viêm phế quản cấp tính và mạn tính, cần điều trị triệt để các ổ viêm nhiễm mạn tính ở vùng mũi họng, điều trị sớm các viêm nhiễm cấp tính đường hô hấp, bỏ thuốc lá, vệ sinh không gian sống sạch sẽ, bổ sung đầy đủ dinh dưỡng, uống đủ nước, tập luyện thể thao, và quan trọng nhất là tiêm đầy đủ vắc xin phòng cúm mùa và vắc xin phòng viêm phổi do phế cầu khuẩn.",
+    "citation": "Theo các chuyên gia để chủ động phòng ngừa viêm phế quản cấp tính và viêm phế quản mạn tính thì cần điều trị triệt để các ổ viêm nhiễm mạn tính đang xuất hiện tại vùng mũi họng, điều trị sớm và triệt để các viêm nhiễm cấp tính đường hô hấp, bỏ thuốc lá, thường xuyên vệ sinh không gian sống để đảm bảo không khí trong nhà luôn sạch sẽ, bổ sung đầy đủ chất dinh dưỡng, uống đủ nước, tập luyện thể thao và quan trọng nhất là tiêm đầy đủ và đúng lịch vắc xin phòng cúm mùa và vắc xin phòng viêm phổi do phế cầu khuẩn.",
+    "source_chunk_id": 6,
+    "eval_score": 0.936
+  },
+  {
+    "question": "Ai là nhóm có nguy cơ cao mắc bệnh viêm tiểu phế quản?",
+    "topic": "risk_group",
+    "answer": "Nhóm có nguy cơ cao mắc viêm tiểu phế quản chủ yếu là trẻ dưới 2 tuổi, đặc biệt là những trẻ từ 3 đến 6 tháng tuổi, trẻ sinh non, trẻ có bệnh tim phổi bẩm sinh hoặc hệ miễn dịch kém. Đây là những đối tượng dễ mắc bệnh nhất do cơ địa của họ.",
+    "citation": "Đặc biệt, những trẻ có cơ địa đặc biệt như trẻ sinh non, thiếu tháng, trẻ có bệnh tim phổi bẩm sinh hoặc hệ miễn dịch kém... là đối tượng rất dễ mắc bệnh.",
+    "source_chunk_id": 6,
+    "eval_score": 0.868
+  },
+  {
+    "question": "Việc điều trị viêm tiểu phế quản cho trẻ nhỏ thường được thực hiện như thế nào?",
+    "topic": "treatment",
+    "answer": "Trẻ mắc viêm tiểu phế quản có thể phục hồi sau khoảng 5-7 ngày nếu được chăm sóc và điều trị đúng cách. Trong trường hợp nặng, bác sĩ có thể can thiệp bằng cách đặt nội khí quản để cải thiện tình trạng thở khò khè và khó thở cho đến khi trẻ có thể thở bình thường trở lại.",
+    "citation": "Trẻ mắc viêm tiểu phế quản có thể phục hồi sau khoảng 5-7 ngày nếu bố mẹ chăm sóc và điều trị đúng cách. Ngược lại, trong trường hợp nặng, bác sĩ sẽ can thiệp bằng cách đặt nội khí quản nhằm cải thiện tình trạng thở khò khè, khó thở của trẻ cho đến khi các tiểu phế quản được phục hồi và trẻ có thể thở bình thường trở lại.",
+    "source_chunk_id": 6,
+    "eval_score": 0.927
+  },
+  {
+    "question": "Những triệu chứng nào phổ biến của viêm tiểu phế quản ở trẻ?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng phổ biến của viêm tiểu phế quản ở trẻ bao gồm thở khò khè, thở nặng nhọc và thiếu oxy. Trong trường hợp nghiêm trọng, trẻ có thể bó bú và toàn thân tím tái.",
+    "citation": "khi bị tác nhân xâm nhập và tấn công gây viêm nhiễm sẽ xẹp lại làm tắc đường thở khiến trẻ luôn thở khò khè, thở nặng nhọc, thiếu oxy để thở... trẻ có thể bó bú, toàn thân tím tái.",
+    "source_chunk_id": 7,
+    "eval_score": 0.86
+  },
+  {
+    "question": "Tại sao trẻ sơ sinh lại dễ mắc viêm tiểu phế quản?",
+    "topic": "cause",
+    "answer": "Trẻ sơ sinh dễ mắc viêm tiểu phế quản do tác nhân xâm nhập như virus hoặc vi khuẩn có thể gây viêm nhiễm tại tiểu phế quản, dẫn tới tình trạng thở khó khăn.",
+    "citation": "khi bị tác nhân xâm nhập và tấn công gây viêm nhiễm sẽ xẹp lại làm tắc đường thở.",
+    "source_chunk_id": 7,
+    "eval_score": 0.789
+  },
+  {
+    "question": "Làm thế nào điều trị viêm tiểu phế quản cho trẻ?",
+    "topic": "treatment",
+    "answer": "Điều trị viêm tiểu phế quản cho trẻ có thể bao gồm chăm sóc tại nhà bằng cách theo dõi và điều trị đúng cách. Trong trường hợp nặng, bác sĩ sẽ can thiệp bằng cách đặt nội khí quản để cải thiện tình trạng thở của trẻ.",
+    "citation": "trẻ mắc viêm tiểu phế quản có thể phục hồi sau khoảng 5-7 ngày nếu bố mẹ chăm sóc và điều trị đúng cách. Ngược lại, trong trường hợp nặng, bác sĩ sẽ can thiệp bằng cách đặt nội khí quản.",
+    "source_chunk_id": 7,
+    "eval_score": 0.831
+  },
+  {
+    "question": "Những biện pháp nào có thể áp dụng để phòng ngừa bệnh hen suyễn?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh hen suyễn, người bệnh nên tránh thuốc có thể làm nặng bệnh, bỏ thuốc lá, vệ sinh không gian sống sạch sẽ, bổ sung đầy đủ dinh dưỡng, uống đủ nước, tập luyện thể thao và tiêm đầy đủ vắc xin phòng cúm mùa và viêm phổi do phế cầu.",
+    "citation": "Để bệnh không tiến triển và gây ra các biến chứng nặng, người bệnh cần tránh các loại thuốc có thể khiến bệnh hen nặng lên, bỏ thuốc lá, thường xuyên vệ sinh không gian sống để đảm bảo không khí trong nhà luôn sạch sẽ, bổ sung đầy đủ chất dinh dưỡng, uống đủ nước, tập luyện thể thao và quan trọng nhất là tiêm đầy đủ vắc xin phòng cúm mùa và viêm phổi do phế cầu.",
+    "source_chunk_id": 7,
+    "eval_score": 0.95
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ mắc bệnh hen suyễn cao nhất?",
+    "topic": "risk_group",
+    "answer": "Những người có tiền sử gia đình mắc bệnh hen suyễn, dị ứng về da và hô hấp, trẻ em có bệnh hô hấp nặng tái phát nhiều lần, và người thừa cân, béo phì có nguy cơ cao mắc bệnh hen suyễn.",
+    "citation": "Những người có tiền sử gia đình mắc bệnh hen suyễn, dị ứng về da và hô hấp hoặc bệnh hô hấp nặng, tái phát nhiều lần ở trẻ em, người thừa cân, béo phì đều có nguy cơ mắc bệnh hen suyễn cao.",
+    "source_chunk_id": 7,
+    "eval_score": 0.941
+  },
+  {
+    "question": "Bệnh xơ nang có thể gây ra những biến chứng nào nếu không được điều trị kịp thời?",
+    "topic": "biến chứng",
+    "answer": "Nếu không được điều trị kịp thời, người bệnh có thể gặp một số biến chứng như tràn khí màng phổi, ho ra máu, nhiễm vi khuẩn lao không điển hình, suy tim phải thứ phát do tăng áp lực mạch phổi.",
+    "citation": "Nếu không được điều trị kịp thời, người bệnh có thể gặp một số biến chứng tràn khí màng phổi, ho ra máu, Aspergillus phế quản phổi dị ứng, nhiễm vi khuẩn lao không điển hình, suy tim phải thứ phát do tăng áp lực mạch phổi.",
+    "source_chunk_id": 8,
+    "eval_score": 0.866
+  },
+  {
+    "question": "Các biểu hiện nào thường gặp khi người bệnh mắc nhiễm trùng hô hấp ở phổi?",
+    "topic": "triệu chứng",
+    "answer": "Người bệnh mắc nhiễm trùng hô hấp ở phổi có thể gặp các biểu hiện như sốt, mệt mỏi, ho nhiều đờm, đau ngực, đau cơ, sổ mũi, khó thở, thở khò khè, người nhợt nhạt, tím tái và có âm thanh rít trong phổi.",
+    "citation": "Nếu không may bị nhiễm trùng hô hấp ở phổi, người bệnh có thể gặp một số biểu hiện phổ biến như sốt, mệt mỏi, ho nhiều đờm, đau ở ngực, đau cơ, sổ mũi, khó thở, thở khò khè, người nhợt nhạt, tím tái và có tiếng rít trong phổi.",
+    "source_chunk_id": 8,
+    "eval_score": 0.939
+  },
+  {
+    "question": "Nguyên nhân gây ra bệnh phổi tắc nghẽn mãn tính (COPD) là gì?",
+    "topic": "nguyên nhân",
+    "answer": "Nguyên nhân gây ra bệnh phổi tắc nghẽn mãn tính (COPD) chủ yếu là do luồng khí bị tắc nghẽn từ phổi, dẫn đến tình trạng viêm mãn tính.",
+    "citation": "Bệnh phổi tắc nghẽn mạn tính (COPD) là một bệnh lý viêm phổi mãn tính, nguyên nhân đến từ luồng khí bị tắc nghẽn từ phổi.",
+    "source_chunk_id": 8,
+    "eval_score": 0.896
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa nhiễm trùng hô hấp ở phổi hiệu quả?",
+    "topic": "phòng ngừa",
+    "answer": "Để phòng ngừa nhiễm trùng hô hấp ở phổi, bạn cần bổ sung đầy đủ chất dinh dưỡng, uống đủ nước, giữ gìn vệ sinh cá nhân, thường xuyên tắm rửa và rửa tay, bỏ các thói quen có hại như thuốc lá, rượu bia, và thăm khám sức khỏe định kỳ ít nhất 6 tháng một lần.",
+    "citation": "Để phòng ngừa nhiễm trùng hô hấp ở phổi cần bổ sung đầy đủ chất dinh dưỡng, uống đủ nước, giữ gìn vệ sinh cá nhân, tắm rửa và rửa tay thường xuyên, bỏ các thói quen có hại cho sức khỏe như thuốc lá, thuốc lá điện tử hay sử dụng nhiều rượu bia.",
+    "source_chunk_id": 8,
+    "eval_score": 0.925
+  },
+  {
+    "question": "Những ai là nhóm người có nguy cơ cao mắc bệnh lao phổi?",
+    "topic": "nhóm nguy cơ",
+    "answer": "Những người có sức đề kháng kém là nhóm có nguy cơ cao mắc bệnh lao phổi, trong khi những người khỏe mạnh sẽ thường biểu hiện ở dạng bệnh lao tiềm ẩn.",
+    "citation": "Những người khỏe mạnh, sức đề kháng tốt, lao phổi biểu hiện ở dạng bệnh không hoạt động, được gọi là bệnh lao tiềm ẩn. Ở những người có sức đề kháng kém, vi khuẩn xâm nhập và tấn công mô phổi.",
+    "source_chunk_id": 8,
+    "eval_score": 0.875
+  },
+  {
+    "question": "Những triệu chứng chính của bệnh lao phổi là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng đặc trưng của bệnh lao phổi bao gồm ho khan, ho có đờm (thường màu trắng), ho có máu, khó thở, và khám phổi thấy ran ẩm, ran nổ vùng tổn thương.",
+    "citation": "...các triệu chứng rất đặc trưng như ho khan, ho có đờm, khạc đờm thường màu trắng, ho có máu đi kèm với khó thở, khám phổi thấy ran ẩm, ran nổ vùng tổn thương.",
+    "source_chunk_id": 9,
+    "eval_score": 0.888
+  },
+  {
+    "question": "Những yếu tố nguy cơ nào có thể dẫn đến ung thư phổi?",
+    "topic": "cause",
+    "answer": "Yếu tố nguy cơ lớn nhất gây bệnh ung thư phổi là hút thuốc lá (cả trực tiếp và thụ động). Ngoài ra, tiếp xúc với radon, các chất khí độc hại như silic, amiăng, thạch tín, cadimi, crom, niken, uranium cũng là những nguyên nhân quan trọng.",
+    "citation": "Theo các chuyên gia, hút thuốc lá (cả trực tiếp và thụ động) là một trong những yếu tố nguy cơ lớn nhất gây bệnh ung thư phổi. Ngoài ra, tiếp xúc với radon (khí phóng xạ tồn tại trong tự nhiên), hít phải các chất khí độc hại (silic, amiăng, thạch tín, cadimi, crom, niken, uranium...).",
+    "source_chunk_id": 9,
+    "eval_score": 0.911
+  },
+  {
+    "question": "Cách điều trị hiệu quả bệnh lao phổi là gì?",
+    "topic": "treatment",
+    "answer": "Để điều trị hiệu quả bệnh lao phổi, người bệnh cần tuân thủ phác đồ điều trị của bác sĩ, nghỉ ngơi hợp lý và tạo môi trường sống thoáng đãng, có ánh sáng, đồng thời cần vệ sinh đúng cách và đeo khẩu trang khi tiếp xúc với người khác.",
+    "citation": "...người bệnh cần được điều trị sớm và đúng phương pháp... Đồng thời, để mau chóng phục hồi sức khỏe, người bệnh cần tuân thủ phác đồ điều trị của bác sĩ, nghỉ ngơi hợp lý, môi trường sống cần có nhiều ánh sáng, thông thoáng...",
+    "source_chunk_id": 9,
+    "eval_score": 0.796
+  },
+  {
+    "question": "Có những phương pháp nào để phòng ngừa bệnh COPD?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa COPD, cần hạn chế tiếp xúc với các yếu tố nguy cơ như khí độc, hóa chất, bụi bẩn, giữ không gian sống sạch sẽ, bổ sung dinh dưỡng đầy đủ, uống đủ nước, tập luyện thể thao, dùng thuốc đúng chỉ định và tiêm vắc xin cúm, vắc xin phế cầu.",
+    "citation": "Để chủ động phòng ngừa bệnh COPD, cần hạn chế đến mức thấp nhất tiếp xúc với các yếu tố nguy cơ gây bệnh như khí độc, hóa chất, khói độc hại, bụi bẩn...tiêm vắc xin cúm và vắc xin phế cầu để bảo vệ lá phổi khỏe mạnh.",
+    "source_chunk_id": 9,
+    "eval_score": 0.848
+  },
+  {
+    "question": "Ai là đối tượng có nguy cơ cao mắc bệnh lao phổi?",
+    "topic": "risk_group",
+    "answer": "Những người có sức đề kháng kém là đối tượng có nguy cơ cao mắc bệnh lao phổi, vì vi khuẩn Mycobacterium Tuberculosis dễ dàng xâm nhập và tấn công mô phổi họ.",
+    "citation": "Ở những người có sức đề kháng kém, vi khuẩn xâm nhập và tấn công mô phổi...",
+    "source_chunk_id": 9,
+    "eval_score": 0.84
+  },
+  {
+    "question": "Những triệu chứng nào có thể gặp phải khi mắc bệnh ung thư phổi?",
+    "topic": "symptom",
+    "answer": "Những triệu chứng khi mắc bệnh ung thư phổi bao gồm ho kéo dài, ho có đờm hoặc máu, mệt mỏi, suy nhược, chán ăn, sụt cân, hụt hơi, thở khò khè, khàn giọng, và đau ngực trầm trọng hơn khi thở sâu, cười hoặc ho.",
+    "citation": "khối u ác tính này phát triển nhanh về kích cỡ gây xâm lấn, chèn ép các cơ quan xung quanh với các biểu hiện ho kéo dài, ho có đờm hoặc máu, mệt mỏi, suy nhược, chán ăn, sụt cân, hụt hơi, thở khò khè, khàn giọng, đau ngực trầm trọng hơn khi thở sâu, cười hoặc ho.",
+    "source_chunk_id": 10,
+    "eval_score": 0.87
+  },
+  {
+    "question": "Các yếu tố nào dẫn đến nguy cơ mắc bệnh ung thư phổi?",
+    "topic": "cause",
+    "answer": "Yếu tố nguy cơ lớn nhất gây bệnh ung thư phổi bao gồm hút thuốc lá (cả trực tiếp và thụ động), tiếp xúc với radon, và hít phải các chất khí độc hại như silic, amiăng, thạch tín, cadimi, crom, niken, uranium.",
+    "citation": "Theo các chuyên gia, hút thuốc lá (cả trực tiếp và thụ động) là một trong những yếu tố nguy cơ lớn nhất gây bệnh ung thư phổi. Ngoài ra, tiếp xúc với radon (khí phóng xạ tồn tại trong tự nhiên), hít phải các chất khí độc hại (silic, amiăng, thạch tín, cadimi, crom, niken, uranium...).",
+    "source_chunk_id": 10,
+    "eval_score": 0.897
+  },
+  {
+    "question": "Biện pháp nào được khuyến cáo để phòng ngừa bệnh đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Biện pháp phòng ngừa bệnh đường hô hấp bao gồm tiêm vắc xin đầy đủ, giữ vệ sinh cá nhân và môi trường sống sạch sẽ, cung cấp đầy đủ chất dinh dưỡng, uống đủ nước, tập luyện thể thao và khám sức khỏe định kỳ.",
+    "citation": "Dưới đây là một số biện pháp phòng ngừa các bệnh về đường hô hấp thường gặp được các chuyên gia y tế khuyến cáo thực hiện: Tiêm chủng Vắc xin là một trong những phát minh vĩ đại của nhân loại, là phương pháp phòng ngừa bệnh tật hiệu quả nhất, trong đó có các bệnh về đường hô hấp thường gặp.",
+    "source_chunk_id": 10,
+    "eval_score": 0.884
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Các nhóm người có nguy cơ cao mắc bệnh đường hô hấp bao gồm trẻ em dưới 5 tuổi, người lớn trên 65 tuổi, và phụ nữ mang thai. Những đối tượng này có sức đề kháng yếu hơn hoặc có các bệnh lý nền mạn tính gây gia tăng nguy cơ mắc bệnh.",
+    "citation": "Tổ chức Y tế thế giới cho biết, các bệnh về đường hô hấp rất phổ biến và có thể xảy ra ở mọi lứa tuổi, mọi đối tượng. Tuy nhiên, nếu bạn thuộc một trong số các đối tượng dễ mắc bệnh ... trẻ em, đặc biệt là trẻ dưới 5 tuổi ... người lớn trên 65 tuổi ... phụ nữ mang thai cũng là một trong số đối tượng có nguy cơ cao mắc các bệnh về hô hấp.",
+    "source_chunk_id": 10,
+    "eval_score": 0.932
+  },
+  {
+    "question": "Nếu không được phát hiện và điều trị kịp thời, bệnh đường hô hấp có thể dẫn đến hậu quả gì?",
+    "topic": "complication",
+    "answer": "Nếu không được phát hiện và điều trị đúng cách, bệnh đường hô hấp có thể dẫn đến nhiều biến chứng nghiêm trọng đến sức khỏe, thậm chí đe dọa tính mạng. Việc mắc bệnh và tái phát nhiều lần cũng sẽ làm chức năng phổi xấu đi.",
+    "citation": "Các bệnh về hô hấp nếu không phát hiện sớm và điều trị đúng cách có thể dẫn đến nhiều biến chứng nghiêm trọng đến sức khỏe, thậm chí là đe dọa tính mạng của con người.",
+    "source_chunk_id": 10,
+    "eval_score": 0.865
+  },
+  {
+    "question": "Những biện pháp nào có thể giúp phòng ngừa các bệnh về đường hô hấp hiệu quả?",
+    "topic": "prevention",
+    "answer": "Có nhiều biện pháp phòng ngừa các bệnh về đường hô hấp, bao gồm tiêm vắc xin phòng bệnh đầy đủ, duy trì vệ sinh cá nhân và môi trường sống, tăng cường sức đề kháng bằng dinh dưỡng khoa học, luyện tập thể dục thể thao, giữ ấm cơ thể, thực hiện các biện pháp phòng bệnh khi đến nơi đông người và tránh xa khói bụi, khói thuốc.",
+    "citation": "Dưới đây là một số biện pháp phòng ngừa các bệnh về đường hô hấp thường gặp được các chuyên gia y tế khuyến cáo thực hiện: Tiêm chủng Vắc xin...giúp giảm thiểu nguy cơ lây nhiễm cho người khác, giảm tỷ lệ nhập viện và tử vong, tạo miễn dịch cộng đồng vững chắc.",
+    "source_chunk_id": 11,
+    "eval_score": 0.908
+  },
+  {
+    "question": "Tại sao việc tiêm chủng vắc xin lại quan trọng trong phòng ngừa bệnh hô hấp?",
+    "topic": "prevention",
+    "answer": "Tiêm chủng vắc xin giúp bảo vệ cơ thể bằng cách cung cấp kháng thể đặc hiệu, tăng cường hệ thống miễn dịch để ngăn ngừa các bệnh hô hấp nguy hiểm và các biến chứng liên quan.",
+    "citation": "Bằng việc tiêm vắc xin phòng bệnh hô hấp đầy đủ, đúng lịch và duy trì tiêm nhắc hàng năm, cả trẻ em và người lớn sẽ được bảo vệ toàn diện với đầy đủ kháng thể đặc hiệu, hệ thống miễn dịch được tăng cường vững chắc để ngăn chặn các bệnh hô hấp nguy hiểm.",
+    "source_chunk_id": 11,
+    "eval_score": 0.867
+  },
+  {
+    "question": "Làm cách nào để tăng cường sức đề kháng cho cơ thể để chống lại các bệnh về đường hô hấp?",
+    "topic": "treatment",
+    "answer": "Để tăng cường sức đề kháng, cần cung cấp chế độ dinh dưỡng khoa học, bao gồm nhiều chất xơ, rau, củ, quả giàu vitamin, khoáng chất thiết yếu, và bổ sung đủ nước hàng ngày. Điều này giúp cơ thể luôn khỏe mạnh và có khả năng chống lại các tác nhân gây bệnh. ",
+    "citation": "Tăng cường sức đề kháng bằng cách cung cấp chế độ dinh dưỡng khoa học, hợp lý (nhiều chất xơ, rau, củ, quả giàu vitamin, khoáng chất thiết yếu), bổ sung đủ nước mỗi ngày.",
+    "source_chunk_id": 11,
+    "eval_score": 0.887
+  },
+  {
+    "question": "Những yếu tố nào có thể làm tăng nguy cơ mắc bệnh về đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Yếu tố nguy cơ mắc bệnh về đường hô hấp có thể bao gồm môi trường sống ẩm thấp, kém vệ sinh, tiếp xúc với khói bụi, khói thuốc và những người mắc bệnh hô hấp. Những người làm việc trong môi trường độc hại cũng có nguy cơ cao.",
+    "citation": "Một trong những nguyên nhân khiến trẻ em và người lớn dễ mắc các bệnh về hô hấp là môi trường sống luôn ẩm thấp, kém vệ sinh, không thông thoáng, đủ ánh sáng.",
+    "source_chunk_id": 11,
+    "eval_score": 0.873
+  },
+  {
+    "question": "Khi nào cần thực hiện các biện pháp phòng ngừa đặc biệt khi đến nơi đông người?",
+    "topic": "prevention",
+    "answer": "Khi đến nơi đông người, cần thực hiện các biện pháp phòng ngừa đặc biệt như đeo khẩu trang, giữ khoảng cách với những người xung quanh, và rửa tay thường xuyên bằng dung dịch sát khuẩn để giảm thiểu nguy cơ lây nhiễm.",
+    "citation": "Nếu phải đến nơi đông người, nơi công cộng thì cần hạn chế tiếp xúc và giữ khoảng cách với những người xung quanh (đặc biệt là những người đang mắc bệnh về hô hấp hoặc nghi ngờ mắc bệnh), đeo khẩu trang kín.",
+    "source_chunk_id": 11,
+    "eval_score": 0.928
+  },
+  {
+    "question": "Những biện pháp nào có thể thực hiện để phòng ngừa bệnh hô hấp ở nơi đông người?",
+    "topic": "prevention",
+    "answer": "Khi đến nơi đông người, cần hạn chế tiếp xúc gần với người khác, đeo khẩu trang kín, rửa tay thường xuyên bằng dung dịch sát khuẩn, và tránh xa khói bụi, khói thuốc.",
+    "citation": "Thực hiện các biện pháp phòng bệnh khi đến nơi đông người. Nếu phải đến nơi đông người, nơi công cộng thì cần hạn chế tiếp xúc và giữ khoảng cách với những người xung quanh (đặc biệt là những người đang mắc bệnh về hô hấp hoặc nghi ngờ mắc bệnh), đeo khẩu trang kín. Đồng thời, rửa tay thường xuyên bằng dung dịch sát khuẩn trong suốt thời gian ở bên ngoài, trước và sau khi ăn/uống, đi vệ sinh, cầm nắm các đồ vật hoặc có chạm tay với người khác. Tránh xa khói bụi, khói thuốc, không khí độc hại.",
+    "source_chunk_id": 12,
+    "eval_score": 0.919
+  },
+  {
+    "question": "Tại sao chúng ta dễ mắc bệnh hô hấp khi giao mùa hay chuyển lạnh?",
+    "topic": "cause",
+    "answer": "Chúng ta dễ mắc bệnh hô hấp khi giao mùa hoặc chuyển lạnh do thời tiết lạnh làm hệ miễn dịch hoạt động kém hơn, cùng với sự phát triển và lây lan nhanh chóng của virus và vi khuẩn gây bệnh trong điều kiện thời tiết thay đổi thất thường.",
+    "citation": "Các chuyên gia cho biết khi giao mùa hay chuyển lạnh rất dễ mắc các bệnh về đường hô hấp bởi nhiều yếu tố liên quan đến môi trường bên ngoài và bên trong cơ thể. Cụ thể là tác động của thời tiết lạnh có thể khiến hệ miễn dịch hoạt động kém hơn bình thường, đặc biệt là ở trẻ nhỏ và người lớn tuổi. Thêm vào đó, trong điều kiện thời tiết thay đổi thất thường, giao mùa, các tác nhân gây bệnh như virus, vi khuẩn gây bệnh cũng phát triển, lây lan nhanh chóng và dễ dàng tấn công đường hô hấp.",
+    "source_chunk_id": 12,
+    "eval_score": 0.939
+  },
+  {
+    "question": "Có nên tự ý mua thuốc khi mắc các bệnh hô hấp thông thường không?",
+    "topic": "treatment",
+    "answer": "Không nên tự ý mua thuốc khi mắc các bệnh hô hấp thông thường. Người bệnh cần có chỉ định của bác sĩ hoặc dược sĩ, vì mỗi lần mắc bệnh có các triệu chứng và biểu hiện khác nhau.",
+    "citation": "Các chuyên gia y tế khuyến cáo không nên tự ý mua thuốc uống hay sử dụng lại đơn thuốc cũ khi mắc các bệnh hô hấp thông thường mà cần có chỉ định của bác sĩ hoặc dược sĩ có chuyên môn. Bởi các bệnh về đường hô hấp có đặc điểm chung là mỗi lần mắc bệnh là một hình thái và triệu chứng khác nhau, diễn biến bệnh khác nhau.",
+    "source_chunk_id": 12,
+    "eval_score": 0.95
+  },
+  {
+    "question": "Những ai thuộc nhóm có nguy cơ cao mắc bệnh hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những nhóm có nguy cơ cao mắc bệnh hô hấp bao gồm trẻ em, người lớn trên 65 tuổi, người có hệ miễn dịch yếu, mắc bệnh nền mạn tính và phụ nữ mang thai.",
+    "citation": "Tóm lại, các bệnh về đường hô hấp có thể xảy ra ở mọi lứa tuổi, mọi đối tượng, đặc biệt là trẻ em, người lớn trên 65 tuổi, người có hệ miễn dịch kém, mắc bệnh nền mạn tính và phụ nữ mang thai.",
+    "source_chunk_id": 12,
+    "eval_score": 0.94
+  },
+  {
+    "question": "Làm thế nào để ngăn chặn các bệnh về đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Ngăn chặn các bệnh về đường hô hấp có thể thực hiện bằng cách thay đổi lối sống khoa học, tiêm phòng vắc xin đầy đủ và đúng lịch.",
+    "citation": "Chính vì vậy, chủ động phòng bệnh bằng cách thay đổi lối sống khoa học, kết hợp tiêm các loại vắc xin phòng bệnh hô hấp đầy đủ, đúng lịch chính là “tuyến phòng thủ” vững chắc và kiên cố nhất để ngăn chặn các bệnh truyền nhiễm và các biến chứng nguy hiểm của chúng đối với sức khỏe con người.",
+    "source_chunk_id": 12,
+    "eval_score": 0.911
+  },
+  {
+    "question": "Những đối tượng nào có nguy cơ cao mắc bệnh về đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Các bệnh về đường hô hấp xảy ra chủ yếu ở trẻ em, người lớn trên 65 tuổi, người có hệ miễn dịch kém, mắc bệnh nền mạn tính và phụ nữ mang thai.",
+    "citation": "\"các bệnh về đường hô hấp có thể xảy ra ở mọi lứa tuổi, mọi đối tượng, đặc biệt là trẻ em, người lớn trên 65 tuổi, người có hệ miễn dịch kém, mắc bệnh nền mạn tính và phụ nữ mang thai.\"",
+    "source_chunk_id": 13,
+    "eval_score": 0.854
+  },
+  {
+    "question": "Thời điểm nào bệnh về đường hô hấp thường xuất hiện nhiều nhất?",
+    "topic": "symptom",
+    "answer": "Bệnh hô hấp thường xuất hiện nhiều vào thời điểm giao mùa và khi thời tiết thay đổi thất thường.",
+    "citation": "\"Bệnh thường xuất hiện nhiều vào thời điểm giao mùa, thời tiết thay đổi thất thường.\"",
+    "source_chunk_id": 13,
+    "eval_score": 0.827
+  },
+  {
+    "question": "Những biện pháp nào có thể giúp phòng ngừa bệnh hô hấp?",
+    "topic": "prevention",
+    "answer": "Chủ động phòng bệnh bằng cách thay đổi lối sống khoa học, kết hợp tiêm các loại vắc xin phòng bệnh hô hấp đầy đủ và đúng lịch là biện pháp hiệu quả nhất để ngăn chặn các bệnh truyền nhiễm và các biến chứng của chúng.",
+    "citation": "\"Chủ động phòng bệnh bằng cách thay đổi lối sống khoa học, kết hợp tiêm các loại vắc xin phòng bệnh hô hấp đầy đủ, đúng lịch chính là “tuyến phòng thủ” vững chắc và kiên cố nhất để ngăn chặn các bệnh truyền nhiễm và các biến chứng nguy hiểm của chúng.\"",
+    "source_chunk_id": 13,
+    "eval_score": 0.914
+  },
+  {
+    "question": "Những nguyên nhân nào khiến bệnh hô hấp trở nên phổ biến?",
+    "topic": "cause",
+    "answer": "Thời tiết thay đổi thất thường, không khí ô nhiễm và bụi mịn là những nguyên nhân chính khiến cho các bệnh đường hô hấp ngày càng phổ biến.",
+    "citation": "\"Thời tiết thay đổi thất thường, không khí ô nhiễm, nhiều bụi mịn khiến cho các bệnh đường hô hấp ngày càng phổ biến.\"",
+    "source_chunk_id": 13,
+    "eval_score": 0.826
+  },
+  {
+    "question": "Tại sao có sự khuyến khích tiêm vắc xin phòng bệnh hô hấp?",
+    "topic": "treatment",
+    "answer": "Tiêm vắc xin phòng bệnh hô hấp giúp bảo vệ cơ thể trước các loại virus và vi khuẩn gây bệnh, từ đó giảm nguy cơ mắc bệnh và các biến chứng nặng nề có thể xảy ra.",
+    "citation": "\"Chủ động phòng bệnh bằng cách … kết hợp tiêm các loại vắc xin phòng bệnh hô hấp đầy đủ, đúng lịch … để ngăn chặn các bệnh truyền nhiễm và các biến chứng nguy hiểm.\"",
+    "source_chunk_id": 13,
+    "eval_score": 0.84
+  }
+]

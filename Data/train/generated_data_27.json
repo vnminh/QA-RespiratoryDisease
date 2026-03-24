@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Các triệu chứng chính của bệnh hen suyễn là gì?",
+    "topic": "symptom",
+    "answer": "Bệnh hen suyễn có thể có nhiều triệu chứng, bao gồm: thở khò khè, ho, cảm giác chặt ở ngực, và khó thở.",
+    "citation": "Asthma có thể có một số triệu chứng, bao gồm: Wheezing, Coughing, Tightness in the chest, Shortness of breath.",
+    "source_chunk_id": 0,
+    "eval_score": 0.721
+  },
+  {
+    "question": "Những nguyên nhân nào có thể dẫn đến bệnh phổi tắc nghẽn mãn tính (COPD)?",
+    "topic": "cause",
+    "answer": "Nguyên nhân hàng đầu gây ra bệnh phổi tắc nghẽn mãn tính (COPD) là do tiếp xúc với khói thuốc lá, cùng với đó, còn có các yếu tố môi trường và di truyền.",
+    "citation": "About eight in 10 cases are linked to exposure to cigarette smoke. Many genetic and environmental factors can lead to lung disease.",
+    "source_chunk_id": 0,
+    "eval_score": 0.863
+  },
+  {
+    "question": "Điều trị bệnh hen suyễn thường bao gồm những gì?",
+    "topic": "treatment",
+    "answer": "Điều trị bệnh hen suyễn thường bao gồm việc sử dụng thuốc phòng ngừa hàng ngày để kiểm soát triệu chứng và ngăn ngừa tái phát.",
+    "citation": "Most people take daily preventive medication to control their symptoms and prevent flare-ups.",
+    "source_chunk_id": 0,
+    "eval_score": 0.858
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh phổi tắc nghẽn mãn tính (COPD)?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh phổi tắc nghẽn mãn tính, việc hạn chế hoặc bỏ thuốc lá là rất quan trọng, vì đây là nguyên nhân chủ yếu dẫn đến bệnh.",
+    "citation": "Smoking is the top preventable cause of many respiratory conditions.",
+    "source_chunk_id": 0,
+    "eval_score": 0.836
+  },
+  {
+    "question": "Những nhóm người nào có nguy cơ cao phát triển bệnh hen suyễn?",
+    "topic": "risk_group",
+    "answer": "Những người có tiền sử gia đình mắc bệnh hen suyễn, dị ứng đường hô hấp, hoặc mắc bệnh đường hô hấp nghiêm trọng từ trẻ em có nguy cơ cao phát triển bệnh hen suyễn.",
+    "citation": "People with a family history of asthma, respiratory allergies, or severe childhood respiratory illness are at a higher risk of developing asthma.",
+    "source_chunk_id": 0,
+    "eval_score": 0.946
+  },
+  {
+    "question": "Các triệu chứng của bệnh Asma bao gồm những gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của bệnh Asma có thể bao gồm: thở khò khè, ho, cảm giác chặt chẽ trong ngực và khó thở.",
+    "citation": "Asthma can have several symptoms, including: Wheezing, Coughing, Tightness in the chest, Shortness of breath.",
+    "source_chunk_id": 1,
+    "eval_score": 0.831
+  },
+  {
+    "question": "Nguyên nhân nào thường liên quan đến sự phát triển bệnh phổi tắc nghẽn mạn tính (COPD)?",
+    "topic": "cause",
+    "answer": "Khoảng tám trong mười trường hợp COPD liên quan đến việc tiếp xúc với khói thuốc lá.",
+    "citation": "About eight in 10 cases are linked to exposure to cigarette smoke.",
+    "source_chunk_id": 1,
+    "eval_score": 0.862
+  },
+  {
+    "question": "Cách nào để chẩn đoán bệnh xơ nang (Cystic Fibrosis) và triệu chứng nào thường xuất hiện ở trẻ em?",
+    "topic": "diagnosis",
+    "answer": "Bệnh xơ nang thường được chẩn đoán sớm trong đời, do trẻ sơ sinh ở Hoa Kỳ được sàng lọc cho bệnh này. Triệu chứng có thể bao gồm ho không dứt, ho có đờm dày hoặc máu, và sự tăng trưởng chậm trong thời thơ ấu.",
+    "citation": "A diagnosis of CF is usually made early in life because newborns in the United States are screened for the disease. ... symptoms that occur in childhood can lead to the diagnosis later on.",
+    "source_chunk_id": 1,
+    "eval_score": 0.891
+  },
+  {
+    "question": "Triệu chứng nào là đặc trưng cho bệnh lao (Tuberculosis)?",
+    "topic": "symptom",
+    "answer": "Một triệu chứng đặc trưng cho bệnh lao là ra mồ hôi đêm.",
+    "citation": "...certain symptoms are specific to one disease or another. For example, night sweats tend to occur in people with tuberculosis.",
+    "source_chunk_id": 1,
+    "eval_score": 0.882
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh ung thư phổi?",
+    "topic": "risk_group",
+    "answer": "Những người hút thuốc lá, cả trực tiếp và gián tiếp, là một trong những yếu tố nguy cơ lớn nhất đối với ung thư phổi.",
+    "citation": "Cigarette smoking—both direct and secondhand—is one of the biggest risk factors for lung cancer.",
+    "source_chunk_id": 1,
+    "eval_score": 0.861
+  },
+  {
+    "question": "Những triệu chứng nào có thể xuất hiện khi mắc ung thư phổi?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của ung thư phổi có thể bao gồm: đau ngực, ho mãn tính, khó thở, thở khò khè, khàn giọng, giảm cân, mệt mỏi hoặc yếu đuối, khó nuốt, ho có đờm máu, sưng mặt hoặc cổ.",
+    "citation": "Khi nó xuất hiện, triệu chứng có thể bao gồm: Đau ngực, Ho mãn tính, Khó thở, Thở khò khè, Khàn giọng, Giảm cân, Mệt mỏi hoặc yếu đuối, Khó nuốt, Một cơn ho sản sinh đờm có máu, Sưng ở mặt hoặc cổ.",
+    "source_chunk_id": 2,
+    "eval_score": 0.7
+  },
+  {
+    "question": "Bệnh nhân nên làm gì khi có triệu chứng ho kéo dài không khỏi hoặc khó thở thường xuyên?",
+    "topic": "treatment",
+    "answer": "Bệnh nhân nên gọi cho bác sĩ để được khám và kiểm tra. Các xét nghiệm có thể giúp xác định loại bệnh phổi nào đang gây ra các vấn đề hô hấp và bác sĩ có thể giới thiệu đến chuyên gia điều trị về bệnh phổi (bác sĩ hô hấp).",
+    "citation": "Nếu bạn có một cơn ho không hết hoặc bạn đang trải qua khó thở thường xuyên, hãy gọi cho bác sĩ.",
+    "source_chunk_id": 2,
+    "eval_score": 0.7
+  },
+  {
+    "question": "Có những triệu chứng nào đặc trưng cho bệnh lao?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng đặc trưng cho bệnh lao bao gồm: ho kéo dài hơn ba tuần, giảm cân, chán ăn, ho có đờm máu, sự yếu đuối, mệt mỏi, sốt, và đổ mồ hôi ban đêm.",
+    "citation": "Các triệu chứng khác của bệnh lao bao gồm: Một cơn ho kéo dài hơn ba tuần, Giảm cân, Chán ăn, Một cơn ho mang theo máu hoặc đờm, Yếu đuối, Mệt mỏi, Sốt, Đổ mồ hôi ban đêm.",
+    "source_chunk_id": 2,
+    "eval_score": 0.7
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp khi mắc viêm phổi?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng phổ biến của viêm phổi bao gồm: Sốt, Ớn lạnh, Ho có đờm, Khó thở, Đau ngực khi ho hoặc thở, Buồn nôn, Nôn mửa, Tiêu chảy.",
+    "citation": "Các triệu chứng phổ biến của viêm phổi là: Sốt, Ớn lạnh, Ho có đờm, Khó thở, Đau ngực khi ho hoặc thở, Buồn nôn, Nôn mửa, Tiêu chảy.",
+    "source_chunk_id": 3,
+    "eval_score": 0.705
+  },
+  {
+    "question": "Viêm phổi có thể có những nguyên nhân nào?",
+    "topic": "cause",
+    "answer": "Có nhiều loại viêm phổi, bao gồm viêm phổi do virus, vi khuẩn, mycoplasma (còn gọi là 'viêm phổi đi bộ'), nấm và hít phải thức ăn hoặc chất lỏng.",
+    "citation": "Có nhiều loại viêm phổi là: Viêm phổi virus, Bacterial, Mycoplasma (còn được gọi là “viêm phổi đi bộ”), Fungal, Aspiration.",
+    "source_chunk_id": 3,
+    "eval_score": 0.73
+  }
+]

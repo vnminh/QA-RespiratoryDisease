@@ -1,0 +1,162 @@
+[
+  {
+    "question": "Cảm cúm có những triệu chứng gì và thời gian ủ bệnh là bao lâu?",
+    "topic": "symptom",
+    "answer": "Cảm cúm có các triệu chứng như sốt, mệt mỏi, đau đầu, đau cơ, đau họng, ho thường nặng và kéo dài, sổ mũi, buồn nôn, nôn, tiêu chảy (nhất là ở trẻ em). Thời gian ủ bệnh thường kéo dài từ 1 tới 4 ngày, có thể kéo dài tới 7 ngày ở người lớn.",
+    "citation": "Các triệu chứng cảm cúm thường gặp gồm: – Sốt – Mệt mỏi – Đau đầu – Đau cơ – Đau họng – Ho thường nặng và kéo dài – Sổ mũi – Buồn nôn, nôn, tiêu chảy, nhất là ở trẻ em. Thời gian ủ bệnh thường kéo dài từ 1 tới 4 ngày, có thể kéo dài tới 7 ngày ở người lớn.",
+    "source_chunk_id": 0,
+    "eval_score": 0.946
+  },
+  {
+    "question": "Bệnh viêm xoang có thể gây ra những triệu chứng nào?",
+    "topic": "symptom",
+    "answer": "Bệnh viêm xoang có các triệu chứng như đau nhức xoang và các vùng lân cận, chảy dịch mũi với màu sắc khác nhau, tắc nghẹt ở một hay cả hai bên mũi, giảm hoặc mất khả năng khứu giác, khó thở, mệt mỏi, đau đầu, sốt nhẹ hoặc cao, chóng mặt hay choáng váng, và đau quanh mắt theo từng cơn.",
+    "citation": "Triệu chứng của bệnh có thể khác nhau tùy theo loại xoang bị viêm nhiễm, mức độ bệnh và thể trạng của mỗi bệnh nhân, bao gồm: – Đau nhức xoang và các vùng lân cận. – Chảy dịch mũi, tùy từng trường hợp dịch có thể có màu trắng, đục, vàng nhạt hay màu xanh – Tắc nghẹt xảy ra ở 1 hay cả 2 bên mũi – Giảm hoặc mất khả năng khứu giác... – Đau đầu – Sốt nhẹ hay sốt cao – Chóng mặt hay choáng váng, đặc biệt khi nghiêng người – Đau quanh mắt theo từng cơn và nhịp mạch đập.",
+    "source_chunk_id": 0,
+    "eval_score": 0.916
+  },
+  {
+    "question": "Nguyên nhân chính gây ra bệnh cảm cúm là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây ra bệnh cảm cúm là virus Influenza, khi virus này xâm nhập vào cơ thể qua đường mũi họng sẽ gây ra bệnh.",
+    "citation": "Bệnh do virus Influenza gây ra. Khi virus xâm nhập vào cơ thể qua đường mũi họng của người sẽ gây bệnh cúm.",
+    "source_chunk_id": 0,
+    "eval_score": 0.855
+  },
+  {
+    "question": "Cách phòng ngừa bệnh cúm vào mùa giao mùa là gì?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh cúm, trong mùa giao mùa bạn nên thực hiện các biện pháp vệ sinh cá nhân như rửa tay thường xuyên, tránh tiếp xúc gần với những người có triệu chứng cúm và tiêm phòng cúm hàng năm nếu có thể.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 0,
+    "eval_score": 0.801
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh cúm và viêm xoang?",
+    "topic": "risk_group",
+    "answer": "Những người có hệ miễn dịch suy giảm, như người già, trẻ em hoặc những người mắc các bệnh mãn tính có nguy cơ cao mắc bệnh cúm và viêm xoang hơn.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 0,
+    "eval_score": 0.801
+  },
+  {
+    "question": "Các triệu chứng phổ biến của bệnh cảm cúm là gì?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng phổ biến của bệnh cảm cúm bao gồm sốt, mệt mỏi, đau đầu, đau cơ, đau họng, ho thường nặng và kéo dài, sổ mũi, buồn nôn, nôn, tiêu chảy, đặc biệt là ở trẻ em.",
+    "citation": "Các triệu chứng cảm cúm thường gặp gồm: – Sốt – Mệt mỏi – Đau đầu – Đau cơ – Đau họng – Ho thường nặng và kéo dài – Sổ mũi – Buồn nôn, nôn, tiêu chảy, nhất là ở trẻ em.",
+    "source_chunk_id": 1,
+    "eval_score": 0.976
+  },
+  {
+    "question": "Nguyên nhân nào gây ra bệnh viêm xoang?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây ra bệnh viêm xoang là do nhiễm trùng ở một hoặc nhiều xoang của cơ thể, Viêm xoang có thể do virus, vi khuẩn hoặc nấm. Các yếu tố khác như ô nhiễm không khí hoặc dị ứng cũng có thể góp phần.",
+    "citation": "Viêm xoang là một bệnh lý nhiễm trùng xảy ra ở một trong các xoang hoặc ở nhiều xoang cùng lúc.",
+    "source_chunk_id": 1,
+    "eval_score": 0.918
+  },
+  {
+    "question": "Phương pháp điều trị viêm phế quản bao gồm những gì?",
+    "topic": "treatment",
+    "answer": "Phương pháp điều trị viêm phế quản thường liên quan đến việc sử dụng thuốc giảm đau, thuốc kháng sinh nếu có nhiễm khuẩn, thuốc trị ho và các biện pháp chăm sóc hỗ trợ như nghỉ ngơi, uống nhiều nước.",
+    "citation": "Các triệu chứng viêm phế quản điển hình gồm: – Ho khan hoặc ho có đờm, người bệnh thường thành từng tiếng.",
+    "source_chunk_id": 1,
+    "eval_score": 0.84
+  },
+  {
+    "question": "Ai là nhóm đối tượng có nguy cơ cao mắc viêm tiểu phế quản?",
+    "topic": "risk_group",
+    "answer": "Các đối tượng có nguy cơ cao mắc viêm tiểu phế quản thường là trẻ nhỏ, đặc biệt là trẻ sơ sinh và trẻ dưới 6 tháng tuổi.",
+    "citation": "Viêm tiểu phế quản là một bệnh đường hô hấp do virus gây ra, thường gặp trong những tháng mùa đông ở trẻ sơ sinh, trẻ dưới 6 tháng tuổi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.955
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh viêm mũi dị ứng?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh viêm mũi dị ứng, người bệnh nên tránh tiếp xúc với các tác nhân gây dị ứng như phấn hoa, bụi bẩn hoặc lông động vật. Đồng thời, cần duy trì vệ sinh môi trường sống sạch sẽ và tránh tiếp xúc với khói thuốc lá.",
+    "citation": "Viêm mũi dị ứng là tình trạng viêm tại chỗ (niêm mạc mũi) do người bệnh tiếp xúc một hay nhiều tác nhân gây bệnh (dị nguyên).",
+    "source_chunk_id": 1,
+    "eval_score": 0.892
+  },
+  {
+    "question": "Các triệu chứng của viêm phế quản là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng điển hình của viêm phế quản bao gồm: ho khan hoặc ho có đờm, tiết đờm nhiều với màu sắc có thể xanh, vàng hoặc trắng, sốt nhẹ hoặc sốt cao, thở khò khè và khó nhọc do lòng phế quản bị thu hẹp.",
+    "citation": "Các triệu chứng viêm phế quản điển hình gồm: – Ho khan hoặc ho có đờm, người bệnh thường thành từng tiếng – Tiết đờm nhiều, đờm có thể màu xanh, vàng hoặc trắng – Sốt nhẹ hoặc sốt cao tùy trường hợp, sốt liên tục kéo dài hoặc thành từng cơn – Thở khò khè, khó nhọc do lòng phế quản bị thu hẹp, không khí khó lưu thông.",
+    "source_chunk_id": 2,
+    "eval_score": 0.944
+  },
+  {
+    "question": "Viêm tiểu phế quản do nguyên nhân nào và thường xuất hiện ở đối tượng nào?",
+    "topic": "cause",
+    "answer": "Viêm tiểu phế quản là bệnh đường hô hấp do virus gây ra, thường gặp ở trẻ sơ sinh và trẻ dưới 6 tháng tuổi. Virus hợp bào (RSV) là tác nhân gây bệnh phổ biến nhất.",
+    "citation": "Viêm tiểu phế quản là một bệnh đường hô hấp do virus gây ra, thường gặp trong những tháng mùa đông ở trẻ sơ sinh, trẻ dưới 6 tháng tuổi. Tác nhân gây bệnh thường gặp nhất là virus hợp bào (RSV).",
+    "source_chunk_id": 2,
+    "eval_score": 0.939
+  },
+  {
+    "question": "Phương pháp chẩn đoán bệnh lý đường hô hấp là gì?",
+    "topic": "diagnosis",
+    "answer": "Chẩn đoán bệnh lý đường hô hấp cần phải đến cơ sở y tế để được khám và làm các xét nghiệm, chụp chiếu cần thiết. Bác sĩ có thể chỉ định làm xét nghiệm máu, đo chức năng hô hấp, chụp X-quang, nội soi tai mũi họng hay siêu âm tim.",
+    "citation": "Khi thấy các triệu chứng nghi ngờ bệnh hô hấp, bạn không nên “tự chẩn bệnh” mà cần đến cơ sở y tế để được khám và làm các xét nghiệm, chụp chiếu cần thiết để chẩn đoán chính xác nguyên nhân và mức độ bệnh.",
+    "source_chunk_id": 2,
+    "eval_score": 0.931
+  },
+  {
+    "question": "Cách điều trị bệnh lý đường hô hấp là gì?",
+    "topic": "treatment",
+    "answer": "Điều trị bệnh lý đường hô hấp phụ thuộc vào loại bệnh, nguyên nhân gây bệnh và mức độ bệnh. Ví dụ, bệnh nhân hen phế quản có thể được chỉ định thuốc cắt cơn hen hoặc điều trị lâu dài.",
+    "citation": "Tùy vào loại bệnh hô hấp, nguyên nhân gây bệnh và mức độ bệnh, bác sĩ sẽ chỉ định phương án phù hợp để điều trị. Ví dụ nếu bị hen phế quản, bệnh nhân có thể được dùng các loại thuốc cắt cơn hen hoặc điều trị lâu dài.",
+    "source_chunk_id": 2,
+    "eval_score": 0.938
+  },
+  {
+    "question": "Ai là đối tượng có nguy cơ dễ mắc bệnh viêm phổi?",
+    "topic": "risk_group",
+    "answer": "Các đối tượng có nguy cơ cao mắc bệnh viêm phổi bao gồm trẻ nhỏ, người cao tuổi và những người có bệnh nền. Họ cần tránh xa những người đang mắc bệnh và chú ý khi có triệu chứng giống viêm phổi.",
+    "citation": "Bệnh viêm phổi có khả năng lây truyền nhanh, đặc biệt ở đối tượng có nguy cơ dễ mắc bệnh như trẻ nhỏ, người cao tuổi, người có bệnh nền.",
+    "source_chunk_id": 2,
+    "eval_score": 0.937
+  },
+  {
+    "question": "Các triệu chứng nào thường gặp ở những người mắc bệnh hô hấp trong thời điểm giao mùa?",
+    "topic": "symptom",
+    "answer": "Trong thời điểm giao mùa, bệnh hô hấp thường gặp có thể biểu hiện qua các triệu chứng như ho, khó thở, và các dấu hiệu khác của bệnh lý đường hô hấp. Bệnh nhân cần lưu ý những dấu hiệu này để chủ động tìm đến bác sĩ khi thấy biểu hiện bất thường.",
+    "citation": "tóm lại, khi thấy các dấu hiệu của bệnh lý đường hô hấp thường gặp trong thời điểm giao mùa, hãy chủ động thăm khám để được điều trị kịp thời.",
+    "source_chunk_id": 3,
+    "eval_score": 0.776
+  },
+  {
+    "question": "Nguyên nhân chính nào gây ra bệnh hô hấp trong các mùa giao mùa?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây bệnh hô hấp trong thời điểm giao mùa thường liên quan đến sự thay đổi thời tiết, làm cho virus và vi khuẩn dễ dàng lây lan, cũng như tăng nguy cơ mắc các bệnh như viêm phế quản hay hen phế quản.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 3,
+    "eval_score": 0.829
+  },
+  {
+    "question": "Phương pháp điều trị nào được áp dụng cho bệnh nhân mắc hen phế quản?",
+    "topic": "treatment",
+    "answer": "Đối với bệnh nhân mắc hen phế quản, bác sĩ có thể chỉ định sử dụng các loại thuốc cắt cơn hen hoặc điều trị lâu dài để kiểm soát triệu chứng và ngăn ngừa cơn hen tái phát.",
+    "citation": "Ví dụ nếu bị hen phế quản, bệnh nhân có thể được dùng các loại thuốc cắt cơn hen hoặc điều trị lâu dài.",
+    "source_chunk_id": 3,
+    "eval_score": 0.852
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh hô hấp trong mùa giao mùa?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh hô hấp trong mùa giao mùa, bệnh nhân nên chú ý đến việc giữ ấm cơ thể, duy trì chế độ dinh dưỡng hợp lý và tránh tiếp xúc với những người đang bị bệnh. Ngoài ra, việc thăm khám định kỳ khi có dấu hiệu nhẹ cũng là cách để phát hiện sớm và điều trị kịp thời.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 3,
+    "eval_score": 0.829
+  },
+  {
+    "question": "Tại sao bệnh nhân cần thăm khám bác sĩ khi phát hiện dấu hiệu bệnh lý đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Bệnh nhân cần thăm khám bác sĩ khi phát hiện các dấu hiệu bệnh lý đường hô hấp vì nếu để bệnh kéo dài hoặc không được điều trị kịp thời có thể dẫn đến những biến chứng nguy hiểm, gây ảnh hưởng đến sức khỏe và chất lượng cuộc sống.",
+    "citation": "tránh để bệnh tăng nặng, gây nguy hiểm.",
+    "source_chunk_id": 3,
+    "eval_score": 0.844
+  }
+]

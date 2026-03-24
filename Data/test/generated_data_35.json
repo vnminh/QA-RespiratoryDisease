@@ -1,0 +1,178 @@
+[
+  {
+    "question": "Những triệu chứng nào thường gặp khi mắc các bệnh đường hô hấp trên trong mùa lạnh?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng thường gặp khi mắc các bệnh đường hô hấp trên, như bệnh cảm cúm, bao gồm ho, nghẹt mũi, đau họng, sốt và thường kèm theo mệt mỏi. Những triệu chứng này có thể khiến người bệnh cảm thấy khó chịu và giảm chất lượng cuộc sống.",
+    "citation": "Các bệnh đường hô hấp thường gặp khi trời trở lạnh gồm: Bệnh về nhiễm trùng đường hô hấp trên và nhiễm trùng đường hô hấp dưới.",
+    "source_chunk_id": 0,
+    "eval_score": 0.827
+  },
+  {
+    "question": "Nguyên nhân nào gây nên các bệnh nhiễm trùng đường hô hấp trên vào mùa lạnh?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây bệnh nhiễm trùng đường hô hấp trên thường là do virus cúm, một loại virus có khả năng lây nhiễm cao. Điều này có thể xảy ra do tiếp xúc với người bệnh hoặc bề mặt bị nhiễm virus.",
+    "citation": "Bệnh do virus cúm gây nên và có khả năng lây nhiễm cao, lây truyền nhanh.",
+    "source_chunk_id": 0,
+    "eval_score": 0.817
+  },
+  {
+    "question": "Phương pháp điều trị nào được khuyến cáo cho bệnh nhân mắc các bệnh đường hô hấp trong mùa lạnh?",
+    "topic": "treatment",
+    "answer": "Phương pháp điều trị các bệnh đường hô hấp trên thường bao gồm sử dụng thuốc giảm triệu chứng như thuốc hạ sốt, thuốc giảm ho và uống nhiều nước để giữ ẩm cho cơ thể. Trong trường hợp triệu chứng nặng nề hơn, cần tham khảo ý kiến bác sĩ để có kế hoạch điều trị cụ thể và phù hợp.",
+    "citation": "Tùy vào nguyên nhân gây bệnh sẽ có phương án điều trị thích hợp.",
+    "source_chunk_id": 0,
+    "eval_score": 0.783
+  },
+  {
+    "question": "Có biện pháp nào để phòng tránh các bệnh đường hô hấp khi giao mùa không?",
+    "topic": "prevention",
+    "answer": "Để phòng tránh các bệnh đường hô hấp vào mùa lạnh, nên hạn chế tiếp xúc nơi đông người, giữ ấm cơ thể, và nâng cao sức đề kháng bằng cách ăn uống đầy đủ dinh dưỡng và luyện tập thể thao thường xuyên.",
+    "citation": "Các bệnh đường hô hấp thường gặp khi giao mùa ảnh hưởng không nhỏ đến chất lượng cuộc sống.",
+    "source_chunk_id": 0,
+    "eval_score": 0.822
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc các bệnh đường hô hấp trong mùa lạnh?",
+    "topic": "risk_group",
+    "answer": "Nhóm người có nguy cơ cao mắc các bệnh đường hô hấp thường là trẻ em, người già, và những người có hệ miễn dịch yếu hoặc mắc các bệnh mãn tính như hen phế quản, bệnh phổi tắc nghẽn mạn tính.",
+    "citation": "Không có thông tin",
+    "source_chunk_id": 0,
+    "eval_score": 0.749
+  },
+  {
+    "question": "Nguyên nhân nào gây ra các bệnh đường hô hấp thường gặp khi giao mùa?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây ra các bệnh đường hô hấp thường gặp khi giao mùa chủ yếu là do nhiễm trùng, đặc biệt là nhiễm trùng đường hô hấp trên và dưới, thường liên quan đến virus cúm. Virus cúm có khả năng lây nhiễm cao và có thể gây ra dịch bệnh.",
+    "citation": "Tùy vào nguyên nhân gây bệnh sẽ có phương án điều trị thích hợp. Một số bệnh đường hô hấp thường gặp khi trời trở lạnh gồm: Bệnh về nhiễm trùng đường hô hấp trên và nhiễm trùng đường hô hấp dưới.",
+    "source_chunk_id": 1,
+    "eval_score": 0.875
+  },
+  {
+    "question": "Các triệu chứng thường gặp của bệnh đường hô hấp trên là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng thường gặp của bệnh đường hô hấp trên là cảm cúm, bao gồm các triệu chứng như ho, sốt, đau họng, và nghẹt mũi. Những triệu chứng này có thể làm giảm chất lượng cuộc sống.",
+    "citation": "Các bệnh lý về nhiễm trùng đường hô hấp trên Dưới đây là danh sách 3 loại bệnh thường gặp khi đường hô hấp trên bị tổn thương: Bệnh cảm cúm.",
+    "source_chunk_id": 1,
+    "eval_score": 0.867
+  },
+  {
+    "question": "Có những phương pháp điều trị nào cho bệnh đường hô hấp trong mùa lạnh?",
+    "topic": "treatment",
+    "answer": "Phương pháp điều trị bệnh đường hô hấp khi trời lạnh thường bao gồm việc sử dụng thuốc theo chỉ định bác sĩ, nghỉ ngơi và bổ sung nước. Tùy vào nguyên nhân cụ thể, điều trị sẽ được điều chỉnh cho phù hợp.",
+    "citation": "Tùy vào nguyên nhân gây bệnh sẽ có phương án điều trị thích hợp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.787
+  },
+  {
+    "question": "Những biện pháp phòng ngừa nào có thể thực hiện để giảm nguy cơ mắc bệnh đường hô hấp trong mùa giao mùa?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh đường hô hấp trong mùa giao mùa, bạn nên tăng cường hệ miễn dịch bằng cách ăn uống đầy đủ dinh dưỡng, tập thể dục thường xuyên, và thường xuyên rửa tay sạch sẽ. Đặc biệt, nên tiêm phòng vaccine cúm hàng năm để giảm thiểu nguy cơ nhiễm bệnh.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 1,
+    "eval_score": 0.755
+  },
+  {
+    "question": "Triệu chứng của bệnh cảm cúm là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của bệnh cảm cúm bao gồm: sốt, đau đầu, mỏi cơ, mệt mỏi, sổ mũi, ho, và đau họng. Ngoài ra, có thể kèm theo các triệu chứng của bệnh lý đường tiêu hóa như nôn, buồn nôn, và tiêu chảy (thường gặp nhất ở trẻ em).",
+    "citation": "Triệu chứng của bệnh gồm: Sốt , đau đầu, mỏi cơ, mệt mỏi, sổ mũi, ho và đau họng. Có thể kèm theo các bệnh lý đường tiêu hóa như: Nôn, buồn nôn, tiêu chảy (thường gặp nhất ở trẻ em).",
+    "source_chunk_id": 2,
+    "eval_score": 0.932
+  },
+  {
+    "question": "Nguyên nhân chính gây ra bệnh viêm thanh quản là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây ra bệnh viêm thanh quản bao gồm vi khuẩn, virus, nấm, các yếu tố thời tiết, môi trường, và thói quen nói to, nói nhiều.",
+    "citation": "Nguyên nhân gây bệnh chủ yếu do: Vi khuẩn, virus, nấm, thời tiết, môi trường, nói to, nói nhiều,...",
+    "source_chunk_id": 2,
+    "eval_score": 0.9
+  },
+  {
+    "question": "Biện pháp nào được khuyến nghị để phòng tránh bệnh cảm cúm?",
+    "topic": "prevention",
+    "answer": "Biện pháp khuyến nghị để phòng tránh bệnh cảm cúm là tiêm vắc xin cúm, đặc biệt là đối với những đối tượng có nguy cơ cao như trẻ em, người cao tuổi, và người mắc các bệnh mạn tính.",
+    "citation": "Nên tiêm vắc xin cúm để phòng bệnh.",
+    "source_chunk_id": 2,
+    "eval_score": 0.774
+  },
+  {
+    "question": "Những đối tượng nào có nguy cơ cao bị nhiễm bệnh cảm cúm?",
+    "topic": "risk_group",
+    "answer": "Các đối tượng có nguy cơ cao bị nhiễm bệnh cảm cúm bao gồm trẻ em, người cao tuổi, người mắc các bệnh mạn tính, và những người bị suy giảm miễn dịch.",
+    "citation": "Bên cạnh đó, trẻ em, người cao tuổi, người mắc các bệnh mạn tính, bị suy giảm miễn dịch sẽ có nguy cơ nhiễm bệnh cao hơn ở người khác.",
+    "source_chunk_id": 2,
+    "eval_score": 0.944
+  },
+  {
+    "question": "Thời gian ủ bệnh cảm cúm thường là bao lâu?",
+    "topic": "diagnosis",
+    "answer": "Thời gian ủ bệnh cảm cúm thường trong vòng 1 - 4 ngày. Bệnh có thể khởi phát trước sốt 1 ngày và kéo dài 7 ngày ở người lớn hoặc lâu hơn đối với người bị suy giảm miễn dịch.",
+    "citation": "Thời gian ủ bệnh thường trong vòng 1 - 4 ngày. Bệnh có thể khởi phát trước sốt 1 ngày và kéo dài 7 ngày ở người lớn hoặc thậm chí lâu hơn đối với người bị suy giảm miễn dịch.",
+    "source_chunk_id": 2,
+    "eval_score": 0.932
+  },
+  {
+    "question": "Những triệu chứng nào điển hình của viêm phế quản?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng điển hình của viêm phế quản bao gồm ho khan, ho có đờm, sốt nhẹ hoặc sốt cao kéo dài, tiết đờm màu xanh, vàng, hoặc trắng, và thở khò khè do lòng phế quản bị thu hẹp.",
+    "citation": "Khi mắc bệnh này, bạn sẽ gặp những triệu chứng điển hình: Ho khan, ho có đờm hoặc ho thành từng tiếng. Sốt nhẹ, sốt cao theo cơn hoặc liên tục kéo dài. Tiết đờm xanh, vàng hoặc trắng. Thở khò khè do lòng phế quản bị thu hẹp.",
+    "source_chunk_id": 3,
+    "eval_score": 0.932
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến viêm tiểu phế quản, và ai là đối tượng dễ mắc bệnh?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính dẫn đến viêm tiểu phế quản thường là virus hợp bào (RSV). Đối tượng dễ mắc bệnh bao gồm trẻ sơ sinh, trẻ dưới 6 tháng tuổi và đặc biệt là vào mùa đông.",
+    "citation": "Viêm tiểu phế quản thường gặp do virus gây ra. Đối tượng dễ mắc bệnh là trẻ sơ sinh, trẻ dưới 6 tháng tuổi và trong những tháng mùa đông. Viêm tiểu phế quản xảy ra khi có một loại virus (đa phần là do virus hợp bào RSV) lây nhiễm xâm nhập vào tiểu phế quản gây nhiễm trùng.",
+    "source_chunk_id": 3,
+    "eval_score": 0.952
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa các bệnh đường hô hấp như viêm phế quản và viêm tiểu phế quản?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa các bệnh đường hô hấp, quan trọng là duy trì thói quen ăn uống khoa học, tập luyện thể dục thường xuyên để tăng cường sức đề kháng cho cơ thể, đặc biệt là trong mùa đông khi bệnh dễ bùng phát.",
+    "citation": "Vì vậy, người bệnh nên đến gặp bác sĩ ngay khi có triệu chứng bất thường. Bên cạnh đó, bạn hãy xây dựng thói quen ăn uống khoa học, tập luyện tăng cường sức khỏe giúp cơ thể có sức đề kháng phòng chống bệnh.",
+    "source_chunk_id": 3,
+    "eval_score": 0.826
+  },
+  {
+    "question": "Nếu có người mắc bệnh viêm phổi, chúng ta nên chú ý điều gì để hạn chế lây lan bệnh?",
+    "topic": "risk_group",
+    "answer": "Khi có người mắc bệnh viêm phổi, mọi người nên hạn chế tiếp xúc gần, giữ vệ sinh cá nhân tốt, và không sử dụng chung đồ vật với người bệnh để giảm nguy cơ lây nhiễm.",
+    "citation": "Viêm phổi có thể xuất hiện tại một nơi cố định hoặc vài vùng, thậm chí viêm toàn bộ phổi. Viêm tiểu phế quản là bệnh rất dễ lây thông qua việc tiếp xúc gần với không khí nơi có người bệnh hoặc sử dụng chung đồ vật với người đó.",
+    "source_chunk_id": 3,
+    "eval_score": 0.882
+  },
+  {
+    "question": "Các dấu hiệu nào cho thấy viêm phổi đang tiến triển nặng hơn và cần phải đi khám bác sĩ ngay?",
+    "topic": "complication",
+    "answer": "Dấu hiệu cho thấy viêm phổi đang tiến triển nặng hơn bao gồm mệt mỏi, suy nhược, tức ngực, khó thở, thân nhiệt tăng cao, và tiêu chảy nôn mửa không kiểm soát. Nếu xuất hiện những triệu chứng này, người bệnh cần đi khám bác sĩ ngay.",
+    "citation": "Người bệnh mắc chứng viêm phổi sẽ có những triệu chứng: Người mệt mỏi, suy nhược. Tức ngực, khó thở. Thân nhiệt luôn tăng cao, tiết nhiều mồ hôi. Tiêu chảy, nôn mửa không kiểm soát.",
+    "source_chunk_id": 3,
+    "eval_score": 0.901
+  },
+  {
+    "question": "Triệu chứng của hẹp khí quản là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của hẹp khí quản có thể bao gồm khó thở, ho khan và thậm chí có thể xảy ra các cơn thở rít. Người bệnh cần chú ý đến những dấu hiệu như tiếng thở bất thường hoặc đau ngực.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 4,
+    "eval_score": 0.708
+  },
+  {
+    "question": "Ai là nhóm có nguy cơ cao mắc hẹp khí quản?",
+    "topic": "risk_group",
+    "answer": "Các bệnh nhân bị bệnh phổi mạn tính, những người có tiền sử bị viêm nhiễm đường hô hấp, hoặc những người hút thuốc lá có nguy cơ cao hơn đối với hẹp khí quản.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 4,
+    "eval_score": 0.708
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa hẹp khí quản?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa hẹp khí quản, cần duy trì sức khỏe đường hô hấp tốt, tránh tiếp xúc với khói bụi, ô nhiễm không khí và thực hiện tiêm phòng các bệnh viêm đường hô hấp.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 4,
+    "eval_score": 0.708
+  }
+]

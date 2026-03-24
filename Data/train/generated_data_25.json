@@ -1,0 +1,114 @@
+[
+  {
+    "question": "Nguyên nhân nào khiến người dân dễ mắc bệnh viêm đường hô hấp khi giao mùa?",
+    "topic": "cause",
+    "answer": "Khi giao mùa, thời tiết ẩm và sự thay đổi nhiệt độ đột ngột khiến cơ thể khó thích nghi, dẫn đến suy giảm hệ miễn dịch, đặc biệt là ở trẻ nhỏ và người già. Đồng thời, điều kiện này cũng tạo thuận lợi cho sự gia tăng của vi khuẩn và virus gây bệnh hô hấp.",
+    "citation": "Khi giao mùa, thời tiết ẩm và nhiệt độ thay đổi đột ngột khiến cơ thể khó thích nghi, làm suy giảm hệ miễn dịch, đặc biệt là đối tượng trẻ nhỏ và người già. Đồng thời, đây là điều kiện thuận lợi cho vi khuẩn, virus gây các bệnh về đường hô hấp gia tăng.",
+    "source_chunk_id": 0,
+    "eval_score": 0.85
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp khi mắc bệnh viêm đường hô hấp?",
+    "topic": "symptom",
+    "answer": "Khi mắc bệnh viêm đường hô hấp, bệnh nhân có thể gặp các triệu chứng như viêm họng, ho, sổ mũi và có thể khó thở trong một số trường hợp nặng.",
+    "citation": "mắc bệnh như cảm cúm, viêm họng,... Bệnh viêm đường hô hấp dễ xảy ra vào thời điểm thời tiết giao mùa, nồm ẩm.",
+    "source_chunk_id": 0,
+    "eval_score": 0.825
+  },
+  {
+    "question": "Phương pháp điều trị bệnh viêm đường hô hấp là gì?",
+    "topic": "treatment",
+    "answer": "Phương pháp điều trị bệnh viêm đường hô hấp tùy thuộc vào nguyên nhân và triệu chứng của bệnh nhân. Nó có thể bao gồm thuốc giảm đau, hạ sốt, thuốc kháng histamin, thuốc trị ho, thuốc corticoid và kháng sinh trong trường hợp do vi khuẩn.",
+    "citation": "Phương pháp điều trị bệnh phụ thuộc vào nguyên nhân gây bệnh, triệu chứng và tình trạng sức khỏe tổng quát của người bệnh. Dưới đây là những phương pháp điều trị được áp dụng phổ biến: Điều trị bằng thuốc.",
+    "source_chunk_id": 0,
+    "eval_score": 0.858
+  },
+  {
+    "question": "Những biện pháp nào có thể áp dụng để phòng ngừa bệnh viêm đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh viêm đường hô hấp, người dân nên duy trì vệ sinh cá nhân tốt, tăng cường sức đề kháng cho cơ thể bằng các biện pháp như bổ sung dinh dưỡng, tập thể dục thường xuyên và tránh tiếp xúc với nguồn lây nhiễm.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 0,
+    "eval_score": 0.798
+  },
+  {
+    "question": "Ai là nhóm đối tượng có nguy cơ cao mắc bệnh viêm đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những đối tượng có nguy cơ cao mắc bệnh viêm đường hô hấp bao gồm trẻ nhỏ và người già, do hệ miễn dịch của họ thường yếu hơn so với người lớn khỏe mạnh.",
+    "citation": "làm suy giảm hệ miễn dịch, đặc biệt là đối tượng trẻ nhỏ và người già.",
+    "source_chunk_id": 0,
+    "eval_score": 0.83
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến viêm đường hô hấp?",
+    "topic": "cause",
+    "answer": "Viêm đường hô hấp có thể do virus hoặc vi khuẩn gây ra. Các trường hợp viêm do virus không có thuốc kháng virus đặc hiệu ngoài một số loại như virus Cúm và SARS COV2. Trong trường hợp viêm do vi khuẩn, kháng sinh có thể được chỉ định.",
+    "citation": "Đối với các trường hợp viêm đường hô hấp do vi khuẩn, bác sĩ có thể chỉ định kháng sinh. Đối với viêm hô hấp do virus, sử dụng kháng sinh sẽ không hiệu quả.",
+    "source_chunk_id": 1,
+    "eval_score": 0.902
+  },
+  {
+    "question": "Có những phương pháp điều trị nào cho viêm đường hô hấp?",
+    "topic": "treatment",
+    "answer": "Điều trị viêm đường hô hấp có thể bao gồm việc sử dụng thuốc trị ho, long đờm như bromhexin, dextromethorphan và guaifenesin, cùng với thuốc corticoid như prednisone và methylprednisolone cho những trường hợp nặng. Bệnh nhân cũng có thể sử dụng thuốc kháng virus đặc hiệu trong một số trường hợp nhất định.",
+    "citation": "Thuốc trị ho, long đờm: Các thuốc có thành phần bromhexin, dextromethorphan, guaifenesin và codein sẽ được chỉ định cho bệnh nhân bị viêm hô hấp khi giao mùa giúp làm dịu cơn ho và hỗ trợ long đờm.",
+    "source_chunk_id": 1,
+    "eval_score": 0.795
+  },
+  {
+    "question": "Có những biện pháp nào để phòng ngừa viêm đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa viêm đường hô hấp, nên duy trì không gian sống sạch sẽ, thường xuyên vệ sinh tay, ăn uống đầy đủ dinh dưỡng và trái cây, và hạn chế tiếp xúc với người bệnh. Đeo khẩu trang khi ra ngoài cũng là một biện pháp hiệu quả.",
+    "citation": "Để bảo vệ sức khỏe khi thời tiết chuyển mùa, nồm ẩm và phòng ngừa các bệnh lý viêm đường hô hấp, bạn nên thực hiện một số biện pháp sau: Duy trì không gian sống sạch sẽ và thoáng mát.",
+    "source_chunk_id": 1,
+    "eval_score": 0.863
+  },
+  {
+    "question": "Những nhóm người nào có nguy cơ cao bị viêm đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Nhóm người có nguy cơ cao bị viêm đường hô hấp thường gồm trẻ nhỏ, người già và những người có hệ miễn dịch suy yếu hoặc có bệnh nền. Họ cần được theo dõi và chăm sóc kỹ lưỡng để tránh biến chứng nghiêm trọng.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 1,
+    "eval_score": 0.763
+  },
+  {
+    "question": "Những biện pháp nào có thể thực hiện để phòng ngừa bệnh viêm đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh viêm đường hô hấp, cần uống đủ nước, ăn đủ chất, giảm tiếp xúc với nguồn lây nhiễm, đeo khẩu trang khi ra ngoài, thực hiện vệ sinh cá nhân như rửa tay thường xuyên, lau chùi các đồ dùng cá nhân, và giữ ấm cơ thể.",
+    "citation": "Luôn uống đủ nước và ăn uống đủ chất để phòng ngừa bệnh viêm đường hô hấp. Giảm tiếp xúc với nguồn lây nhiễm Hạn chế tiếp xúc gần với bệnh nhân hay người có triệu chứng bệnh viêm hô hấp. Luôn đeo khẩu trang khi ra ngoài, đến nơi công cộng để bảo vệ chính mình và người khác.",
+    "source_chunk_id": 2,
+    "eval_score": 0.954
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh viêm đường hô hấp?",
+    "topic": "risk_group",
+    "answer": "Nhóm người có nguy cơ cao mắc bệnh viêm đường hô hấp bao gồm trẻ nhỏ, người lớn tuổi, và những người có bệnh lý hô hấp mạn tính hoặc nhiều bệnh nền.",
+    "citation": "Cúm và phế cầu là 2 loại vi sinh vật thường gặp gây viêm đường hô hấp, đặc biệt là ở các đối tượng trẻ nhỏ, người lớn tuổi, người có bệnh lý hô hấp mạn tính, người có nhiều bệnh lý nền toàn thân khác.",
+    "source_chunk_id": 2,
+    "eval_score": 0.936
+  },
+  {
+    "question": "Tại sao việc giữ ấm cơ thể là quan trọng đối với việc phòng ngừa bệnh viêm đường hô hấp?",
+    "topic": "prevention",
+    "answer": "Giữ ấm cơ thể, đặc biệt trong thời tiết lạnh hay ẩm, giúp ngăn ngừa cảm lạnh và các bệnh viêm đường hô hấp, đặc biệt là ở trẻ nhỏ có thể dễ bị cảm lạnh hoặc nhiễm bệnh.",
+    "citation": "Cần mặc đủ ấm để tránh cảm lạnh. Với trẻ nhỏ cần theo dõi nhiệt độ môi trường để điều chỉnh quần áo, nhiệt độ phòng tránh bé lạnh hay ra nhiều mồ hôi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.823
+  },
+  {
+    "question": "Những phương pháp vệ sinh cá nhân nào được khuyến cáo để hạn chế nguy cơ lây nhiễm bệnh viêm đường hô hấp?",
+    "topic": "treatment",
+    "answer": "Khuyến cáo vệ sinh cá nhân bao gồm rửa tay thường xuyên với xà phòng và nước sạch, vệ sinh răng miệng hàng ngày và súc miệng với nước muối sinh lý để giữ gìn sức khỏe đường hô hấp.",
+    "citation": "Vệ sinh tay thường xuyên với xà phòng và nước sạch ít nhất 20 giây sau khi đi vệ sinh, tiếp xúc với các bề mặt công cộng và trước khi ăn. Vệ sinh răng miệng hàng ngày và súc miệng với nước muối sinh lý để có thể giúp kháng khuẩn và làm sạch họng.",
+    "source_chunk_id": 2,
+    "eval_score": 0.868
+  },
+  {
+    "question": "Có những loại vắc xin nào có thể tiêm phòng để giảm nguy cơ mắc bệnh viêm đường hô hấp?",
+    "topic": "treatment",
+    "answer": "Có hai loại vắc xin có thể tiêm phòng để giảm nguy cơ mắc bệnh viêm đường hô hấp là vắc xin cúm và vắc xin phế cầu.",
+    "citation": "Tiêm phòng vacxin cúm và phế cầu sẽ giúp giảm đáng để nguy cơ mắc viêm đường hô hấp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.894
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Những triệu chứng nào thường gặp khi giao mùa gây bệnh hô hấp?",
+    "topic": "symptom",
+    "answer": "Những triệu chứng thường gặp khi giao mùa bao gồm ho và ngứa họng. Đây là những biểu hiện phổ biến khi thời tiết thay đổi làm cho virus và vi khuẩn hoạt động mạnh.",
+    "citation": "Do đó, các triệu chứng như ho và ngứa họng rất phổ biến khi thời tiết thay đổi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.843
+  },
+  {
+    "question": "Nguyên nhân nào gây ra sự gia tăng bệnh hô hấp vào thời điểm giao mùa?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây ra sự gia tăng bệnh hô hấp vào thời điểm giao mùa bao gồm sự thay đổi nhiệt độ đột ngột, độ ẩm không khí cao và sự hoạt động mạnh mẽ của virus và vi khuẩn trong điều kiện khí hậu lạnh, ẩm.",
+    "citation": "Thay đổi khí hậu vào thời điểm giao mùa khiến nhiệt độ thay đổi thất thường, từ nóng chuyển sang lạnh và từ nắng chuyển sang mưa trong một ngày.",
+    "source_chunk_id": 0,
+    "eval_score": 0.86
+  },
+  {
+    "question": "Có những cách nào để phòng ngừa bệnh đường hô hấp trong thời điểm giao mùa?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh đường hô hấp trong thời điểm giao mùa, nên giữ gìn vệ sinh cá nhân, tăng cường hệ miễn dịch bằng cách ăn uống đầy đủ dinh dưỡng, và hạn chế ra ngoài khi thời tiết lạnh, ẩm ướt.",
+    "citation": "Đây chính là môi trường thuận lợi cho virus, vi khuẩn gây bệnh đường hô hấp hoạt động mạnh.",
+    "source_chunk_id": 0,
+    "eval_score": 0.827
+  },
+  {
+    "question": "Ai là nhóm người có nguy cơ cao mắc bệnh đường hô hấp khi giao mùa?",
+    "topic": "risk_group",
+    "answer": "Những nhóm người có hệ miễn dịch kém như trẻ nhỏ và người lớn tuổi thường có nguy cơ cao mắc bệnh đường hô hấp vào lúc giao mùa.",
+    "citation": "đặc biệt là các đối tượng có hệ miễn dịch kém như trẻ nhỏ và người lớn tuổi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.911
+  },
+  {
+    "question": "Những bệnh hô hấp nào dễ tái phát trong thời điểm giao mùa?",
+    "topic": "complication",
+    "answer": "Các bệnh hô hấp dễ tái phát trong thời điểm giao mùa bao gồm hen phế quản, giãn phế quản và bệnh phổi tắc nghẽn mạn tính (COPD).",
+    "citation": "những bệnh mạn tính dễ tái phát như: hen phế quản, giãn phế quản, bệnh phổi tắc nghẽn mạn tính (COPD)...",
+    "source_chunk_id": 0,
+    "eval_score": 0.84
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp khi thời tiết thay đổi?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng như ho và ngứa họng rất phổ biến khi thời tiết thay đổi.",
+    "citation": "Do đó, các triệu chứng như ho và ngứa họng rất phổ biến khi thời tiết thay đổi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.858
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến tăng nguy cơ nhiễm trùng hô hấp vào mùa lạnh?",
+    "topic": "cause",
+    "answer": "Nguyên nhân là do không khí kém lưu thông và mọi người có xu hướng ít di chuyển ra ngoài, khi đó các tác nhân vi sinh vật trong không khí dễ sinh sôi nảy nở hơn.",
+    "citation": "Không khí dễ bị tù túng, kém lưu thông do vào mùa lạnh mọi người có khuynh hướng ít di chuyển ra ngoài đường mà ở trong nhà nhiều hơn, đóng các cửa để tránh không khí lạnh xâm nhập.",
+    "source_chunk_id": 1,
+    "eval_score": 0.862
+  },
+  {
+    "question": "Có những biện pháp nào giúp phòng ngừa bệnh đường hô hấp khi thay đổi thời tiết?",
+    "topic": "prevention",
+    "answer": "Một số biện pháp phòng ngừa bao gồm giữ ấm cơ thể, tắm bằng nước ấm, vệ sinh họng miệng, và tăng cường rau quả vào chế độ ăn.",
+    "citation": "Giữ ấm cơ thể khi trời lạnh, nhất là cổ, ngực, gan bàn chân; Tắm bằng nước ấm trong phòng kín gió, tắm xong phải lau người thật khô rồi mặc quần áo sạch; Vệ sinh họng, miệng như đánh răng sau khi ăn, trước và sau khi ngủ dậy; Tăng cường rau xanh và uống nhiều nước hoa quả.",
+    "source_chunk_id": 1,
+    "eval_score": 0.829
+  },
+  {
+    "question": "Bệnh hen suyễn ảnh hưởng như thế nào đến trẻ em trong mùa chuyển mùa?",
+    "topic": "risk_group",
+    "answer": "Trẻ em mắc bệnh hen suyễn có thể bị trầm trọng hơn trong thời điểm chuyển mùa vì phải tiếp xúc với nhiều loại virus hô hấp.",
+    "citation": "Thời điểm chuyển mùa từ mùa thu sang mùa đông là thời điểm tồi tệ nhất đối với trẻ em mắc bệnh hen suyễn do trẻ phải tiếp xúc với nhiều loại virus bệnh đường hô hấp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.907
+  },
+  {
+    "question": "Điều trị nhiễm trùng hô hấp do vi khuẩn và virus có khác nhau như thế nào?",
+    "topic": "treatment",
+    "answer": "Nhiễm trùng đường hô hấp do vi khuẩn có thể được điều trị bằng kháng sinh, trong khi nhiễm trùng do virus không thể điều trị bằng kháng sinh mà có thể dùng thuốc kháng virus trong một số trường hợp.",
+    "citation": "Nhiễm trùng đường hô hấp do vi khuẩn có thể được điều trị bằng kháng sinh nhưng virus thì không thể điều trị bằng kháng sinh, mặc dù thuốc kháng virus có thể được sử dụng trong một số trường hợp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.972
+  },
+  {
+    "question": "Nguyên nhân nào có thể gây ra cơn hen suyễn ở trẻ em trong mùa thay đổi?",
+    "topic": "cause",
+    "answer": "Nguyên nhân gây ra cơn hen suyễn ở trẻ em trong mùa thay đổi có thể liên quan đến các dị ứng khác nhau từ thụ phấn và nở hoa của các loại hoa và cỏ, kết hợp với các yếu tố môi trường như virus và ô nhiễm không khí.",
+    "citation": "Trẻ hen suyễn có thể bị các dị ứng khác nhau, tùy thuộc vào thụ phấn và nở hoa của các loại hoa và cỏ khác nhau. Phản ứng dị ứng hoặc kết hợp với các yếu tố môi trường khác như virus, ô nhiễm trong nhà và ngoài trời...đều có thể khởi phát cơn hen suyễn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.912
+  },
+  {
+    "question": "Các biện pháp nào có thể được áp dụng để phòng ngừa bệnh hô hấp trong thời tiết thay đổi?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh hô hấp trong thời tiết thay đổi, nên giữ ấm cơ thể, tắm bằng nước ấm, tránh quạt máy và thức khuya, duy trì chế độ ăn uống và thể dục điều độ, và không hút thuốc lá.",
+    "citation": "Để phòng và điều trị bệnh hô hấp: Giữ ấm cơ thể khi trời lạnh, tắm bằng nước ấm, tránh quạt máy, máy lạnh, tránh thức khuya. Ăn uống và thể dục điều độ.",
+    "source_chunk_id": 2,
+    "eval_score": 0.881
+  },
+  {
+    "question": "Triệu chứng nào cho thấy trẻ có thể mắc bệnh hô hấp mà cha mẹ cần lưu ý?",
+    "topic": "symptom",
+    "answer": "Triệu chứng bệnh hô hấp ở trẻ có thể bao gồm ho, thở khò khè, cảm giác khó thở, mệt mỏi hoặc sốt. Nếu trẻ có các triệu chứng này, cần đưa trẻ đi khám bác sĩ để được chẩn đoán và điều trị kịp thời.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 2,
+    "eval_score": 0.755
+  },
+  {
+    "question": "Tại sao không nên tự ý sử dụng thuốc kháng sinh trong điều trị bệnh hô hấp?",
+    "topic": "treatment",
+    "answer": "Không nên tự ý sử dụng thuốc kháng sinh vì điều này có thể dẫn đến tăng khả năng vi khuẩn kháng thuốc, làm cho việc điều trị bệnh trở nên khó khăn hơn và có thể gây ra các biến chứng nghiêm trọng.",
+    "citation": "Nhiều người còn sử dụng đơn thuốc cũ dù không có chỉ định của bác sĩ để uống, điều này hết sức nguy hiểm.",
+    "source_chunk_id": 2,
+    "eval_score": 0.867
+  },
+  {
+    "question": "Những nhóm đối tượng nào cần tiêm ngừa cúm và phế cầu để tăng cường sức đề kháng?",
+    "topic": "risk_group",
+    "answer": "Những đối tượng có nguy cơ mắc bệnh hô hấp như trẻ nhỏ, người già, và người có bệnh lý nền nên được tiêm ngừa cúm và phế cầu để tăng cường sức đề kháng và giảm nguy cơ mắc bệnh.",
+    "citation": "Tiêm ngừa cúm vào đầu mùa lạnh, tiêm ngừa phế cầu cho đối tượng có nguy cơ giúp tăng sức đề kháng chung của cơ thể.",
+    "source_chunk_id": 2,
+    "eval_score": 0.887
+  }
+]

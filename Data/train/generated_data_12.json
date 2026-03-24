@@ -1,0 +1,162 @@
+[
+  {
+    "question": "Những nhóm đối tượng nào có nguy cơ cao mắc bệnh hô hấp?",
+    "topic": "risk_group",
+    "answer": "Các đối tượng có nguy cơ cao mắc bệnh hô hấp bao gồm trẻ nhỏ dưới 5 tuổi, người cao tuổi trên 65, người có bệnh nền mãn tính, suy giảm miễn dịch và phụ nữ đang mang thai.",
+    "citation": "Các bệnh về đường hô hấp thường gặp nhất vào thời điểm giao mùa, đặc biệt ở trẻ nhỏ dưới 5 tuổi, người cao tuổi trên 65, người có bệnh nền mãn tính, suy giảm miễn dịch và phụ nữ có thai.",
+    "source_chunk_id": 0,
+    "eval_score": 0.895
+  },
+  {
+    "question": "Những triệu chứng nào có thể gặp phải khi mắc bệnh đường hô hấp?",
+    "topic": "symptom",
+    "answer": "Các bệnh về hô hấp có thể gây ra các triệu chứng khó chịu như ho, khó thở, mệt mỏi và có thể có sốt hoặc đau họng, tùy thuộc vào mức độ nghiêm trọng của bệnh.",
+    "citation": "Các bệnh về hô hấp không chỉ gây ra các triệu chứng khó chịu mà còn có thể gây ra các biến chứng nguy hiểm cho sức khỏe.",
+    "source_chunk_id": 0,
+    "eval_score": 0.777
+  },
+  {
+    "question": "Nguyên nhân nào dẫn đến các bệnh hô hấp?",
+    "topic": "cause",
+    "answer": "Các bệnh hô hấp có thể do virus, vi khuẩn hoặc các yếu tố như ô nhiễm không khí, dị ứng hoặc các bệnh lý nền như hen suyễn hoặc viêm phổi.",
+    "citation": "Tuy nhiên, hệ thống hô hấp cũng dễ bị ảnh hưởng bởi nhiều loại bệnh, từ những bệnh đơn giản như cảm lạnh, viêm họng cho đến những bệnh nghiêm trọng như viêm phổi, hen suyễn hay ung thư họng.",
+    "source_chunk_id": 0,
+    "eval_score": 0.744
+  },
+  {
+    "question": "Có biện pháp nào để phòng ngừa các bệnh về hô hấp không?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh hô hấp, cần giữ vệ sinh cá nhân, tiêm phòng các bệnh liên quan đến hô hấp, hạn chế tiếp xúc với môi trường ô nhiễm và duy trì sức khỏe tổng quát để tăng cường miễn dịch.",
+    "citation": "Cần chăm sóc và phòng ngừa cẩn thận.",
+    "source_chunk_id": 0,
+    "eval_score": 0.861
+  },
+  {
+    "question": "Khi nào nên đến bác sĩ để kiểm tra các bệnh hô hấp?",
+    "topic": "treatment",
+    "answer": "Nếu xuất hiện triệu chứng như khó thở, ho kéo dài, sốt cao hoặc các triệu chứng nghiêm trọng khác, người bệnh nên đến bác sĩ để được thăm khám và điều trị kịp thời.",
+    "citation": "Các đối tượng này dễ gặp biến chứng nghiêm trọng nên cần chăm sóc và phòng ngừa cẩn thận.",
+    "source_chunk_id": 0,
+    "eval_score": 0.838
+  },
+  {
+    "question": "Các triệu chứng của cảm cúm là gì?",
+    "topic": "symptom",
+    "answer": "Cảm cúm gây ra các triệu chứng như sốt, đau đầu, đau cơ, mệt mỏi, sổ mũi, đau họng và ho.",
+    "citation": "Cảm cúm là bệnh nhiễm virus cấp tính đường hô hấp, gây ra các triệu chứng như sốt, đau đầu, đau cơ, mệt mỏi, sổ mũi, đau họng và ho.",
+    "source_chunk_id": 1,
+    "eval_score": 0.981
+  },
+  {
+    "question": "Nguyên nhân nào có thể gây ra viêm xoang?",
+    "topic": "cause",
+    "answer": "Viêm xoang có thể do virus, vi khuẩn, nấm, dị ứng hoặc các nguyên nhân khác gây ra.",
+    "citation": "Viêm xoang có thể do virus, vi khuẩn, nấm, dị ứng hoặc các nguyên nhân khác gây ra.",
+    "source_chunk_id": 1,
+    "eval_score": 0.989
+  },
+  {
+    "question": "Các biến chứng có thể xảy ra từ viêm phế quản là gì?",
+    "topic": "complication",
+    "answer": "Viêm phế quản có thể gây ra các biến chứng như viêm phổi, suy hô hấp, hen phế quản.",
+    "citation": "Viêm phế quản có thể gây ra các biến chứng như viêm phổi, suy hô hấp, hen phế quản.",
+    "source_chunk_id": 1,
+    "eval_score": 1.0
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa các bệnh hô hấp?",
+    "topic": "prevention",
+    "answer": "Cần chăm sóc và phòng ngừa cẩn thận, duy trì vệ sinh cá nhân tốt, tránh tiếp xúc với môi trường ô nhiễm và điều chỉnh lối sống để tăng cường sức đề kháng.",
+    "citation": "Các đối tượng này dễ gặp biến chứng nghiêm trọng nên cần chăm sóc và phòng ngừa cẩn thận.",
+    "source_chunk_id": 1,
+    "eval_score": 0.834
+  },
+  {
+    "question": "Ai là nhóm có nguy cơ cao mắc các bệnh hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những người có hệ miễn dịch yếu, người cao tuổi và trẻ em thường dễ mắc các bệnh về hô hấp và gặp biến chứng nghiêm trọng.",
+    "citation": "Các đối tượng này dễ gặp biến chứng nghiêm trọng nên cần chăm sóc và phòng ngừa cẩn thận.",
+    "source_chunk_id": 1,
+    "eval_score": 0.834
+  },
+  {
+    "question": "Các triệu chứng của viêm phế quản là gì?",
+    "topic": "symptom",
+    "answer": "Viêm phế quản gây ra các triệu chứng như ho khan hoặc có đờm, khó thở, đau ngực, sốt, mệt mỏi.",
+    "citation": "Viêm phế quản gây ra các triệu chứng như ho khan hoặc có đờm, khó thở, đau ngực, sốt, mệt mỏi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.98
+  },
+  {
+    "question": "Nguyên nhân nào gây ra viêm phổi?",
+    "topic": "cause",
+    "answer": "Viêm phổi có thể do virus, vi khuẩn, nấm, ký sinh trùng hoặc do hít phải chất lạ như thức ăn, nước, khói, bụi.",
+    "citation": "Viêm phổi có thể do virus, vi khuẩn, nấm, ký sinh trùng hoặc do hít phải chất lạ như thức ăn, nước, khói, bụi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.944
+  },
+  {
+    "question": "Các biện pháp phòng ngừa nào có thể áp dụng để bảo vệ sức khỏe hô hấp?",
+    "topic": "prevention",
+    "answer": "Một số biện pháp chăm sóc sức khỏe hô hấp hàng ngày bao gồm làm sạch đường hô hấp, tập thể dục thường xuyên, uống nhiều nước, ăn nhiều hoa quả và rau xanh, và tránh tiếp xúc với các tác nhân ô nhiễm như khói thuốc lá hay khí thải.",
+    "citation": "Dưới đây là một số biện pháp chăm sóc sức khỏe hô hấp hàng ngày mà bạn có thể áp dụng: Làm sạch đường hô hấp bằng cách xông khí dung bằng nước muối sinh lý hoặc sử dụng các loại thuốc xịt mũi, họng có chứa nước muối. Tập thể dục thường xuyên, đặc biệt là các bài tập aerobic như đi bộ, chạy bộ, bơi lội, đạp xe... Uống nhiều nước, ăn nhiều hoa quả và rau xanh... Tránh tiếp xúc với các tác nhân ô nhiễm trong không khí như khói thuốc lá, khói bụi, khí thải, hóa chất, dị ứng...",
+    "source_chunk_id": 2,
+    "eval_score": 0.917
+  },
+  {
+    "question": "Những ai là nhóm có nguy cơ cao mắc bệnh về hô hấp?",
+    "topic": "risk_group",
+    "answer": "Những người có nguy cơ cao mắc các bệnh về hô hấp bao gồm trẻ em, người già, người mắc bệnh mãn tính, và người làm việc trong môi trường ô nhiễm.",
+    "citation": "Chăm sóc sức khỏe hô hấp hàng ngày là một việc làm cần thiết để phòng ngừa và điều trị các bệnh về hô hấp, đặc biệt là ở những người có nguy cơ cao như trẻ em, người già, người mắc bệnh mãn tính, người làm việc trong môi trường ô nhiễm.",
+    "source_chunk_id": 2,
+    "eval_score": 0.945
+  },
+  {
+    "question": "Viêm phổi có thể gây ra những biến chứng nào?",
+    "topic": "complication",
+    "answer": "Viêm phổi có thể gây ra các biến chứng như nhiễm trùng huyết, suy tim, suy hô hấp cấp, áp xe phổi, và ngừng thở.",
+    "citation": "Viêm phổi có thể gây ra các biến chứng như nhiễm trùng huyết, suy tim, suy hô hấp cấp, áp xe phổi, ngừng thở.",
+    "source_chunk_id": 2,
+    "eval_score": 0.966
+  },
+  {
+    "question": "Tập thể dục có lợi ích gì đối với sức khỏe hô hấp?",
+    "topic": "treatment",
+    "answer": "Tập thể dục, đặc biệt là các bài tập aerobic như đi bộ, chạy bộ, bơi lội, đạp xe, giúp tăng cường khả năng của phổi, cải thiện tuần hoàn máu, giảm khó thở và tăng cường sức đề kháng.",
+    "citation": "Tập thể dục thường xuyên, đặc biệt là các bài tập aerobic như đi bộ, chạy bộ, bơi lội, đạp xe... Điều này giúp tăng cường khả năng của phổi, cải thiện tuần hoàn máu, giảm khó thở, tăng cường sức đề kháng.",
+    "source_chunk_id": 3,
+    "eval_score": 0.846
+  },
+  {
+    "question": "Những thực phẩm nào nên được bổ sung để bảo vệ sức khỏe hô hấp?",
+    "topic": "treatment",
+    "answer": "Nên uống nhiều nước, ăn nhiều hoa quả và rau xanh giàu vitamin C, axit folic, beta-carotene để cung cấp đủ nước và dinh dưỡng cho cơ thể, làm loãng đờm, giảm ho, và tăng cường miễn dịch.",
+    "citation": "Uống nhiều nước, ăn nhiều hoa quả và rau xanh giàu vitamin C, axit folic, beta-carotene... Điều này giúp cung cấp đủ nước và dinh dưỡng cho cơ thể, giúp làm loãng đờm, giảm ho, tăng cường miễn dịch, chống oxy hóa, bảo vệ tế bào phổi.",
+    "source_chunk_id": 3,
+    "eval_score": 0.838
+  },
+  {
+    "question": "Có biện pháp nào để phòng ngừa nhiễm trùng đường hô hấp hiệu quả không?",
+    "topic": "prevention",
+    "answer": "Có thể phòng ngừa nhiễm trùng đường hô hấp bằng cách rửa tay thường xuyên, che miệng và mũi khi ho, hắt hơi, tránh tiếp xúc gần với người bệnh, và tiêm vắc xin phòng các bệnh về hô hấp như cúm, viêm phổi, lao.",
+    "citation": "Phòng ngừa nhiễm trùng đường hô hấp bằng cách rửa tay thường xuyên, che miệng và mũi khi ho, hắt hơi, tránh tiếp xúc gần với người bệnh, tiêm vắc xin phòng các bệnh về hô hấp như cúm, viêm phổi, lao.",
+    "source_chunk_id": 3,
+    "eval_score": 0.937
+  },
+  {
+    "question": "Tại sao nên tránh tiếp xúc với các tác nhân ô nhiễm trong không khí?",
+    "topic": "risk_group",
+    "answer": "Tránh tiếp xúc với các tác nhân ô nhiễm trong không khí như khói thuốc lá, khói bụi, khí thải, hóa chất giúp giảm nguy cơ mắc các bệnh về hô hấp như viêm phế quản, viêm phổi, hen suyễn, và ung thư phổi.",
+    "citation": "Tránh tiếp xúc với các tác nhân ô nhiễm trong không khí như khói thuốc lá, khói bụi, khí thải, hóa chất, dị ứng... Điều này giúp giảm nguy cơ mắc các bệnh về hô hấp như viêm phế quản, viêm phổi, hen suyễn, ung thư phổi.",
+    "source_chunk_id": 3,
+    "eval_score": 0.938
+  },
+  {
+    "question": "Khi có dấu hiệu nào thì nên kiểm tra sức khỏe hô hấp kịp thời?",
+    "topic": "symptom",
+    "answer": "Bạn nên chú ý đến sức khỏe hô hấp của mình và kiểm tra nếu có bất kỳ triệu chứng nào như khó thở, ho kéo dài, hoặc cảm giác nặng nề ở ngực để được tư vấn và điều trị kịp thời.",
+    "citation": "Bạn nên chú ý đến sức khỏe hô hấp của mình, thường xuyên kiểm tra, điều trị kịp thời và áp dụng các biện pháp phòng ngừa hợp lý.",
+    "source_chunk_id": 3,
+    "eval_score": 0.876
+  }
+]

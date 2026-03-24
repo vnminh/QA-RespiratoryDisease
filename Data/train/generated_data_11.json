@@ -1,0 +1,146 @@
+[
+  {
+    "question": "Những triệu chứng nào thường gặp ở bệnh nhân mắc bệnh hô hấp?",
+    "topic": "symptom",
+    "answer": "Bệnh nhân mắc bệnh hô hấp có thể gặp phải các triệu chứng như sổ mũi, ho và khó thở. Những triệu chứng này thường phản ánh tình trạng viêm nhiễm trong đường hô hấp.",
+    "citation": "Kết quả là sự hình thành các triệu chứng của bệnh hô hấp như sổ mũi, ho, khó thở.",
+    "source_chunk_id": 0,
+    "eval_score": 0.878
+  },
+  {
+    "question": "Có những nguyên nhân nào phổ biến gây ra bệnh hô hấp?",
+    "topic": "cause",
+    "answer": "Các bệnh hô hấp có thể do nhiều nguyên nhân, bao gồm vi khuẩn và virus, tiếp xúc với chất ô nhiễm, dị ứng với các yếu tố như phấn hoa hoặc lông động vật, và khói thuốc lá.",
+    "citation": "Bệnh hô hấp có thể xuất phát từ nhiều nguyên nhân khác nhau, điển hình như: vi khuẩn và virus... Tiếp xúc với chất ô nhiễm... Tiếp xúc với dị ứng nguyên... Tiếp xúc với khói thuốc lá.",
+    "source_chunk_id": 0,
+    "eval_score": 0.876
+  },
+  {
+    "question": "Biện pháp phòng ngừa nào nên được thực hiện để giảm nguy cơ mắc bệnh hô hấp?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa các bệnh hô hấp, cần hạn chế tiếp xúc với khói thuốc lá, ô nhiễm môi trường và thường xuyên vệ sinh nơi ở để giảm tiếp xúc với các dị nguyên gây dị ứng.",
+    "citation": "Việc xác định được nguyên nhân gây ra bệnh hô hấp chính là căn cứ để đưa ra biện pháp phòng ngừa.",
+    "source_chunk_id": 0,
+    "eval_score": 0.858
+  },
+  {
+    "question": "Những nhóm người nào có nguy cơ cao mắc bệnh hô hấp hơn?",
+    "topic": "risk_group",
+    "answer": "Những người có tiền sử gia đình mắc bệnh hô hấp như hen suyễn hay viêm phế quản mạn tính có nguy cơ cao mắc các bệnh này, cũng như những người tiếp xúc với khói thuốc và chất ô nhiễm.",
+    "citation": "Một số bệnh hô hấp như hen suyễn và viêm phế quản mạn tính, có thể được di truyền từ thế hệ này sang thế hệ khác.",
+    "source_chunk_id": 0,
+    "eval_score": 0.794
+  },
+  {
+    "question": "Làm thế nào để xác định nguyên nhân gây ra bệnh hô hấp?",
+    "topic": "diagnosis",
+    "answer": "Để xác định nguyên nhân gây ra bệnh hô hấp, bác sĩ cần thực hiện các xét nghiệm lâm sàng và tham khảo tiền sử bệnh của bệnh nhân. Điều này giúp đưa ra phương pháp điều trị phù hợp và hiệu quả.",
+    "citation": "Việc xác định được nguyên nhân gây ra bệnh hô hấp chính là căn cứ để đưa ra biện pháp phòng ngừa và điều trị hiệu quả.",
+    "source_chunk_id": 0,
+    "eval_score": 0.867
+  },
+  {
+    "question": "Các triệu chứng của viêm phổi là gì và khi nào cần tìm kiếm sự chăm sóc y tế?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của viêm phổi bao gồm sốt cao, đau ngực khi thở, ho có đờm, đờm có thể có màu xanh hoặc kèm theo máu. Nếu không được điều trị kịp thời, viêm phổi có thể dẫn đến suy hô hấp và tổn thương phổi, vì vậy cần tìm kiếm sự chăm sóc y tế ngay khi có các triệu chứng trên.",
+    "citation": "Triệu chứng của viêm phổi thường bao gồm sốt cao, đau ngực khi thở, ho có đờm, đờm có thể có màu xanh hoặc kèm theo máu. Nếu không điều trị kịp thời, viêm phổi có thể gây suy hô hấp, tổn thương phổi.",
+    "source_chunk_id": 1,
+    "eval_score": 0.952
+  },
+  {
+    "question": "Nguyên nhân nào gây ra hen suyễn và các tác nhân kích thích nào nên được tránh?",
+    "topic": "cause",
+    "answer": "Hen suyễn thường gây ra bởi các dị nguyên như phấn hoa, lông động vật, bụi nhà và các chất kích ứng khác. Người bệnh nên tránh tiếp xúc với những tác nhân này để kiểm soát cơn hen.",
+    "citation": "Dị ứng là nguyên nhân thường gặp gây viêm mũi dị ứng và hen suyễn. Các loại dị nguyên như phấn hoa, lông động vật, bụi nhà,... có thể gây ra phản ứng dị ứng trong đường hô hấp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.896
+  },
+  {
+    "question": "Phương pháp điều trị nào thường được sử dụng cho bệnh viêm phế quản?",
+    "topic": "treatment",
+    "answer": "Điều trị viêm phế quản thường sử dụng thuốc kháng sinh hoặc thuốc kháng virus, tùy thuộc vào nguyên nhân gây bệnh. Bên cạnh đó, bác sĩ có thể cân nhắc sử dụng thuốc giảm co thắt phế quản để cải thiện tình trạng khó thở cho người bệnh.",
+    "citation": "Điều trị viêm phế quản chủ yếu dùng thuốc kháng sinh hoặc thuốc kháng virus, tùy thuộc vào nguyên nhân gây bệnh. Ngoài ra, dùng thuốc giảm co thắt phế quản cũng có thể được bác sĩ cân nhắc để cải thiện tình trạng khó thở cho người bệnh.",
+    "source_chunk_id": 1,
+    "eval_score": 0.954
+  },
+  {
+    "question": "COPD là gì và các triệu chứng chính của bệnh này là gì?",
+    "topic": "symptom",
+    "answer": "COPD, hay bệnh phổi tắc nghẽn mạn tính, là một loại bệnh hô hấp mạn tính với các triệu chứng chính như khó thở, đau ngực và ho kéo dài. Những triệu chứng này có thể trở nên nghiêm trọng và ảnh hưởng đến khả năng thực hiện các hoạt động hàng ngày.",
+    "citation": "COPD là một loại bệnh hô hấp mạn tính với các triệu chứng điển hình như: khó thở, đau ngực, ho kéo dài.",
+    "source_chunk_id": 1,
+    "eval_score": 0.949
+  },
+  {
+    "question": "Bệnh nhân nào có nguy cơ cao mắc các bệnh hô hấp và cần thực hiện biện pháp nào để bảo vệ sức khỏe?",
+    "topic": "risk_group",
+    "answer": "Những người có tiếp xúc với chất ô nhiễm môi trường như khói thuốc lá, khói bụi và hóa chất công nghiệp có nguy cơ cao mắc bệnh hô hấp. Để bảo vệ sức khỏe, họ nên tránh xa những tác nhân kích thích này, đồng thời duy trì lối sống lành mạnh, bao gồm cả chế độ dinh dưỡng hợp lý.",
+    "citation": "Môi trường ô nhiễm, bao gồm khói thuốc lá, khói bụi, hóa chất công nghiệp và các chất gây kích ứng khác cũng có thể gây ra các vấn đề đối với hệ hô hấp.",
+    "source_chunk_id": 1,
+    "eval_score": 0.812
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp ở bệnh nhân mắc viêm phế quản?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của viêm phế quản thường gồm ho có đờm, đau ngực, khó thở và sổ mũi.",
+    "citation": "Triệu chứng của viêm phế quản thường gồm ho có đờm, đau ngực, khó thở và sổ mũi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.89
+  },
+  {
+    "question": "Bệnh viêm phế quản có thể do nguyên nhân nào gây ra?",
+    "topic": "cause",
+    "answer": "Bệnh thường gây ra bởi virus hoặc vi khuẩn.",
+    "citation": "Bệnh thường gây ra bởi virus hoặc vi khuẩn.",
+    "source_chunk_id": 2,
+    "eval_score": 0.83
+  },
+  {
+    "question": "Phương pháp điều trị nào được áp dụng cho bệnh nhân viêm phế quản?",
+    "topic": "treatment",
+    "answer": "Điều trị viêm phế quản chủ yếu dùng thuốc kháng sinh hoặc thuốc kháng virus, tùy thuộc vào nguyên nhân gây bệnh, bên cạnh đó cũng có thể dùng thuốc giảm co thắt phế quản.",
+    "citation": "Điều trị viêm phế quản chủ yếu dùng thuốc kháng sinh hoặc thuốc kháng virus, tùy thuộc vào nguyên nhân gây bệnh.",
+    "source_chunk_id": 2,
+    "eval_score": 0.871
+  },
+  {
+    "question": "Người bệnh viêm phế quản cần lưu ý điều gì để phòng ngừa bệnh tiến triển nghiêm trọng?",
+    "topic": "prevention",
+    "answer": "Người bệnh cần khám bác sĩ chuyên khoa khi có dấu hiệu bệnh đường hô hấp để chẩn đoán đúng và điều trị tích cực.",
+    "citation": "Khi có dấu hiệu bệnh đường hô hấp người bệnh nên khám bác sĩ chuyên khoa để chẩn đoán đúng và điều trị tích cực.",
+    "source_chunk_id": 2,
+    "eval_score": 0.816
+  },
+  {
+    "question": "Các triệu chứng nào thường gặp khi bị viêm phế quản khó thở?",
+    "topic": "symptom",
+    "answer": "Người bệnh thường phải đối mặt với các triệu chứng như ho nhiều, khò khè, hụt hơi, nặng ngực và khó thở khi gắng sức.",
+    "citation": "Lúc này, người bệnh không chỉ ho nhiều, khò khè mà còn cảm thấy hụt hơi, nặng ngực, khó thở khi gắng sức.",
+    "source_chunk_id": 3,
+    "eval_score": 0.812
+  },
+  {
+    "question": "Viêm phế quản khó thở có nguy cơ xảy ra vào thời điểm nào trong năm?",
+    "topic": "cause",
+    "answer": "Viêm phế quản khó thở có nguy cơ xảy ra nhiều hơn vào mùa lạnh hoặc khi thời tiết thay đổi.",
+    "citation": "Viêm phế quản khó thở có nguy cơ xảy ra nhiều hơn vào mùa lạnh hoặc khi thời tiết thay đổi.",
+    "source_chunk_id": 3,
+    "eval_score": 0.914
+  },
+  {
+    "question": "Những phương pháp nào có thể giúp điều trị và dự phòng hen phế quản?",
+    "topic": "treatment",
+    "answer": "Các phương pháp điều trị và dự phòng hen phế quản bao gồm việc kiểm soát triệu chứng lâu dài, hạn chế các cơn hen cấp nguy hiểm và nâng cao chất lượng cuộc sống.",
+    "citation": "Điều trị và dự phòng hen phế quản là yếu tố then chốt giúp người bệnh kiểm soát triệu chứng lâu dài, hạn chế các cơn hen cấp nguy hiểm và nâng cao chất lượng cuộc sống.",
+    "source_chunk_id": 3,
+    "eval_score": 0.856
+  },
+  {
+    "question": "Khi nào người bệnh nên tìm đến sự trợ giúp y tế về viêm phế quản khó thở?",
+    "topic": "risk_group",
+    "answer": "Nếu triệu chứng trở nên nghiêm trọng hơn hoặc không cải thiện sau khi áp dụng các biện pháp tự chăm sóc, người bệnh nên tìm đến sự trợ giúp y tế ngay.",
+    "citation": "Không có thông tin.",
+    "source_chunk_id": 3,
+    "eval_score": 0.744
+  }
+]

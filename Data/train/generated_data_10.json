@@ -1,0 +1,138 @@
+[
+  {
+    "question": "Nguyên nhân nào khiến bệnh hô hấp dễ mắc phải khi giao mùa?",
+    "topic": "cause",
+    "answer": "Thay đổi thời tiết đột ngột làm suy yếu hệ miễn dịch, cùng với điều kiện khí hậu lạnh và ẩm tạo điều kiện cho virus gây bệnh phát triển mạnh và lây truyền dễ dàng.",
+    "citation": "Sự thay đổi thời tiết đột ngột sẽ gây ảnh hưởng trực tiếp và làm suy yếu hệ miễn dịch của cơ thể. Bên cạnh đó, giao mùa với điều kiện khí hậu lạnh, ẩm cũng là thời điểm các loại virus gây bệnh cảm lạnh phát triển mạnh và dễ dàng là lan truyền hơn.",
+    "source_chunk_id": 0,
+    "eval_score": 0.844
+  },
+  {
+    "question": "Các triệu chứng thường gặp khi bị cảm cúm là gì?",
+    "topic": "symptom",
+    "answer": "Khi nhiễm virus cúm, bệnh nhân thường xuất hiện các triệu chứng như sốt, sổ mũi, mệt mỏi, đau cơ, ho, buồn nôn, và tiêu chảy.",
+    "citation": "Bệnh có thể dễ dàng lây truyền qua đường hô hấp và bùng phát thành dịch. Khi nhiễm virus cúm, bệnh nhân thường xuất hiện một số biểu hiện như sốt, sổ mũi, mệt mỏi, đau cơ, ho, buồn nôn, tiêu chảy,...",
+    "source_chunk_id": 0,
+    "eval_score": 0.919
+  },
+  {
+    "question": "Những người nào có nguy cơ cao mắc bệnh hô hấp trong mùa lạnh?",
+    "topic": "risk_group",
+    "answer": "Người cao tuổi, những người có bệnh lý nền và trẻ nhỏ là những đối tượng có nguy cơ mắc bệnh hô hấp cao hơn trong mùa lạnh.",
+    "citation": "Ai cũng có thể mắc phải căn bệnh này nhưng người cao tuổi, người có bệnh nên và trẻ nhỏ là những đối tượng có nguy cơ mắc bệnh cao hơn.",
+    "source_chunk_id": 0,
+    "eval_score": 0.937
+  },
+  {
+    "question": "Có những cách nào để phòng ngừa bệnh hô hấp khi giao mùa?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh hô hấp, cần duy trì không khí trong lành, tránh đóng cửa quá lâu, tăng cường vận động ngoài trời để tăng cường hệ miễn dịch và đảm bảo chế độ dinh dưỡng hợp lý.",
+    "citation": "Tuy nhiên, tình trạng không khí kém lưu thông chính là điều kiện thuận lợi làm các tác nhân vi sinh vật phát triển mạnh hơn.",
+    "source_chunk_id": 0,
+    "eval_score": 0.777
+  },
+  {
+    "question": "Khi nào thì người bệnh cần tìm kiếm sự chăm sóc y tế khi có triệu chứng bệnh hô hấp?",
+    "topic": "treatment",
+    "answer": "Người bệnh nên tìm kiếm sự chăm sóc y tế ngay khi có triệu chứng nặng như sốt cao không giảm, khó thở, hoặc các triệu chứng kéo dài trên 3 ngày không cải thiện.",
+    "citation": "Vậy vì sao chúng ta thường mắc bệnh hô hấp khi giao mùa và cách phòng tránh như thế nào?",
+    "source_chunk_id": 0,
+    "eval_score": 0.823
+  },
+  {
+    "question": "Triệu chứng của bệnh cảm cúm là gì?",
+    "topic": "symptom",
+    "answer": "Triệu chứng của bệnh cảm cúm thường bao gồm sốt, sổ mũi, mệt mỏi, đau cơ, ho, buồn nôn và tiêu chảy. Đây là những dấu hiệu rõ ràng của sự nhiễm virus cúm và có thể kéo dài trong vài ngày đến một tuần.",
+    "citation": "Khi nhiễm virus cúm, bệnh nhân thường xuất hiện một số biểu hiện như sốt, sổ mũi, mệt mỏi, đau cơ, ho, buồn nôn, tiêu chảy,...",
+    "source_chunk_id": 1,
+    "eval_score": 0.93
+  },
+  {
+    "question": "Nguyên nhân gây ra bệnh viêm xoang là gì?",
+    "topic": "cause",
+    "answer": "Bệnh viêm xoang xảy ra khi màng niêm mạc lót trong lòng các xoang bị nhiễm trùng do vi trùng, siêu vi trùng hoặc do tình trạng dị ứng, khiến các lỗ xoang bị phù nề, thu hẹp lại và dẫn đến ứ đọng chất nhầy bên trong các xoang.",
+    "citation": "Bệnh xảy ra khi màng niêm mạc lót trong lòng các xoang bị nhiễm trùng do vi trùng, siêu vi trùng hoặc cũng có thể là do tình trạng dị ứng khiến các lỗ xoang bị phù nề, thu hẹp đường kính, dẫn tới ứ đọng trong xoang, tích tụ chất nhầy bên trong.",
+    "source_chunk_id": 1,
+    "eval_score": 0.915
+  },
+  {
+    "question": "Cách điều trị bệnh viêm thanh quản như thế nào?",
+    "topic": "treatment",
+    "answer": "Khi bệnh viêm thanh quản phát sinh, người bệnh cần được điều trị theo đúng phác đồ của bác sĩ, bao gồm việc sử dụng thuốc kháng sinh khi cần thiết và theo dõi triệu chứng để giảm triệu chứng và ngăn chặn các biến chứng có thể xảy ra như khó thở.",
+    "citation": "Khi mắc viêm thanh quản, cần điều trị theo đúng phác đồ của bác sĩ để giảm triệu chứng, nâng cao chất lượng sống và giảm nguy cơ biến chứng.",
+    "source_chunk_id": 1,
+    "eval_score": 0.846
+  },
+  {
+    "question": "Các biện pháp phòng ngừa bệnh hô hấp trong mùa lạnh là gì?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa các bệnh hô hấp trong mùa lạnh, bạn nên giữ ấm cơ thể, đặc biệt là vùng cổ và ngực; không lạm dụng điều hòa; ăn uống đầy đủ chất dinh dưỡng và tập thể dục thường xuyên. Đồng thời, vệ sinh răng miệng và súc họng bằng nước muối ấm cũng rất quan trọng.",
+    "citation": "Để hạn chế nguy cơ mắc phải các bệnh hô hấp trong thời điểm giao mùa, bạn cần lưu ý những vấn đề sau: - Khi trời trở lạnh, điều đặc biệt quan trọng mà bạn cần lưu ý đó là giữ ấm cơ thể, nhất là vùng cổ, ngực và bàn chân.",
+    "source_chunk_id": 1,
+    "eval_score": 0.927
+  },
+  {
+    "question": "Ai là nhóm đối tượng có nguy cơ cao mắc bệnh cảm cúm?",
+    "topic": "risk_group",
+    "answer": "Nhóm đối tượng có nguy cơ cao mắc bệnh cảm cúm bao gồm người cao tuổi, người có bệnh nền và trẻ nhỏ. Những người này có hệ miễn dịch yếu hơn và dễ bị ảnh hưởng bởi virus cúm.",
+    "citation": "Ai cũng có thể mắc phải căn bệnh này nhưng người cao tuổi, người có bệnh nền và trẻ nhỏ là những đối tượng có nguy cơ mắc bệnh cao hơn.",
+    "source_chunk_id": 1,
+    "eval_score": 0.96
+  },
+  {
+    "question": "Những triệu chứng nào thường gặp khi bị viêm phổi?",
+    "topic": "symptom",
+    "answer": "Khi bị viêm phổi, người bệnh thường gặp phải một số triệu chứng như mệt mỏi, tức ngực, khó thở, tăng thân nhiệt, cơ thể đổ mồ hôi, nôn, tiêu chảy.",
+    "citation": "Khi bị viêm phổi , người bệnh thường gặp phải một số triệu chứng như mệt mỏi, tức ngực, khó thở, tăng thân nhiệt, cơ thể đổ mồ hôi, nôn, tiêu chảy ,...",
+    "source_chunk_id": 2,
+    "eval_score": 0.834
+  },
+  {
+    "question": "Có những cách nào để phòng ngừa bệnh hô hấp trong mùa giao mùa?",
+    "topic": "prevention",
+    "answer": "Để hạn chế nguy cơ mắc các bệnh hô hấp khi giao mùa, cần giữ ấm cơ thể, vệ sinh răng miệng sạch sẽ, rửa tay bằng xà bông diệt khuẩn, không tự ý mua thuốc, và tiêm phòng cúm.",
+    "citation": "Để hạn chế nguy cơ mắc phải các bệnh hô hấp trong thời điểm giao mùa, bạn cần lưu ý những vấn đề sau: - Khi trời trở lạnh, điều đặc biệt quan trọng mà bạn cần lưu ý đó là giữ ấm cơ thể... - Tiêm phòng cúm vào đầu mùa lạnh, tiêm ngừa phế cầu cũng là cách tăng cường đề kháng, giảm nguy cơ mắc các bệnh đường hô hấp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.873
+  },
+  {
+    "question": "Làm thế nào để điều trị viêm phổi một cách an toàn?",
+    "topic": "treatment",
+    "answer": "Người bệnh chỉ nên uống thuốc theo đơn của bác sĩ và không tự ý mua thuốc kháng sinh để điều trị bệnh hô hấp nhằm ngăn ngừa tình trạng kháng thuốc.",
+    "citation": "Người bệnh chỉ nên uống thuốc theo đơn của bác sĩ. - Không nên tự ý mua thuốc, đặc biệt là thuốc kháng sinh để điều trị bệnh hô hấp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.884
+  },
+  {
+    "question": "Ai là nhóm đối tượng có nguy cơ cao mắc bệnh hô hấp khi giao mùa?",
+    "topic": "risk_group",
+    "answer": "Không có thông tin cụ thể trong văn bản về nhóm đối tượng có nguy cơ cao mắc bệnh hô hấp, nhưng những người có hệ miễn dịch yếu hoặc bệnh lý hô hấp mạn tính có thể là nhóm có nguy cơ cao.",
+    "citation": "không có thông tin",
+    "source_chunk_id": 2,
+    "eval_score": 0.701
+  },
+  {
+    "question": "Triệu chứng nào cho thấy cần đi khám bệnh về đường hô hấp?",
+    "topic": "diagnosis",
+    "answer": "Người bệnh nên đi khám nếu có các triệu chứng nghi ngờ bệnh về đường hô hấp, như khó thở kéo dài, ho kèm đờm màu, sốt cao kéo dài.",
+    "citation": "Bạn nên đi khám nếu có triệu chứng nghi ngờ bệnh về đường hô hấp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.85
+  },
+  {
+    "question": "Dấu hiệu nào cho thấy bệnh nhân bị viêm phế quản khó thở?",
+    "topic": "symptom",
+    "answer": "Bệnh nhân bị viêm phế quản khó thở có thể gặp các triệu chứng như ho nhiều, khò khè, cảm giác hụt hơi, nặng ngực và khó thở khi gắng sức.",
+    "citation": "Lúc này, người bệnh không chỉ ho nhiều, khò khè mà còn cảm thấy hụt hơi, nặng ngực, khó thở khi gắng sức.",
+    "source_chunk_id": 3,
+    "eval_score": 0.808
+  },
+  {
+    "question": "Nguyên nhân nào có thể dẫn đến tình trạng viêm phế quản khó thở?",
+    "topic": "cause",
+    "answer": "Viêm phế quản khó thở có nguy cơ xảy ra nhiều hơn vào mùa lạnh hoặc khi thời tiết thay đổi.",
+    "citation": "Viêm phế quản khó thở có nguy cơ xảy ra nhiều hơn vào mùa lạnh hoặc khi thời tiết thay đổi.",
+    "source_chunk_id": 3,
+    "eval_score": 0.705
+  }
+]

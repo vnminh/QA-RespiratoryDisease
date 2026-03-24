@@ -1,0 +1,146 @@
+[
+  {
+    "question": "Các triệu chứng của bệnh cảm cúm ở trẻ em là gì?",
+    "topic": "symptom",
+    "answer": "Bệnh cảm cúm ở trẻ em thường có các triệu chứng như sốt cao (39 đến 41 độ C), ớn lạnh, đổ mồ hôi, ho khan, viêm họng, nghẹt mũi, chảy nước mũi, đau đầu, mệt mỏi, khó thở, nôn mửa và tiêu chảy. Triệu chứng sốt có thể cao hơn và nôn mửa, tiêu chảy thường gặp hơn ở trẻ em so với người lớn.",
+    "citation": "Triệu chứng thường gặp ở người bệnh cảm cúm là sốt cao (39 đến 41 độ C), kèm theo các dấu hiệu cảm thấy ớn lạnh, đổ mồ hôi; ho khan; viêm họng; nghẹt mũi, chảy nước mũi; đau đầu; mệt mỏi, khó thở; nôn mửa, tiêu chảy. Đối với trẻ em, triệu chứng sốt có thể sốt cao hơn và nôn mửa, tiêu chảy thường gặp ở nhóm đối tượng này hơn so với bình thường.",
+    "source_chunk_id": 0,
+    "eval_score": 0.933
+  },
+  {
+    "question": "Nguyên nhân chính gây bệnh hen suyễn ở trẻ em là gì?",
+    "topic": "cause",
+    "answer": "Nguyên nhân chính gây bệnh hen suyễn ở trẻ em thường liên quan đến sự tiếp xúc với các tác nhân kích thích như khói thuốc lá, phấn hoa, nấm mốc, lông thú cưng và mạt bụi. Những tác nhân này có thể kích thích cơn hen xuất hiện.",
+    "citation": "Cơn hen có thể xảy ra khi trẻ tiếp xúc với các tác nhân gây bệnh như khói thuốc lá, phấn hoa, nấm mốc, lông thú cưng và mạt bụi.",
+    "source_chunk_id": 0,
+    "eval_score": 0.906
+  },
+  {
+    "question": "Cách điều trị bệnh viêm phế quản ở trẻ em là gì?",
+    "topic": "treatment",
+    "answer": "Điều trị viêm phế quản ở trẻ em thường bao gồm việc theo dõi triệu chứng và cung cấp chăm sóc hỗ trợ như nghỉ ngơi, uống nhiều nước và sử dụng thuốc giảm đau hoặc sốt nếu cần thiết. Chú ý theo dõi và tư vấn bác sĩ khi triệu chứng kéo dài hoặc nặng hơn.",
+    "citation": "Viêm phế quản có thể có các triệu chứng sổ mũi, đau ngực, sốt lạnh, mệt mỏi, khò khè và đau họng. Triệu chứng ho của bé có thể kéo dài 3-4 tuần.",
+    "source_chunk_id": 0,
+    "eval_score": 0.83
+  },
+  {
+    "question": "Cần làm gì để phòng ngừa bệnh cảm lạnh ở trẻ em?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa bệnh cảm lạnh ở trẻ em, cần tăng cường sức khỏe miễn dịch cho trẻ bằng cách duy trì chế độ ăn uống lành mạnh, đầy đủ dinh dưỡng, cho trẻ vận động và ngủ đủ giấc. Ngoài ra, tránh cho trẻ tiếp xúc với những người bị cảm lạnh hoặc cúm và vệ sinh tay thường xuyên để hạn chế lây nhiễm.",
+    "citation": "Cảm lạnh thường không nghiêm trọng và sẽ tự khỏi trong vài ngày, trẻ thường bị bệnh này vài lần trong năm. Cần tăng cường sức khỏe miễn dịch cho trẻ để tránh bị cảm lạnh thường xuyên.",
+    "source_chunk_id": 0,
+    "eval_score": 0.935
+  },
+  {
+    "question": "Ai là đối tượng có nguy cơ cao bị viêm phổi?",
+    "topic": "risk_group",
+    "answer": "Trẻ nhỏ dưới 5 tuổi và những trẻ chưa tiêm đủ các vắc xin phòng bệnh có nguy cơ cao mắc viêm phổi. Viêm phổi có thể tiến triển nguy hiểm nếu không phát hiện sớm và điều trị đúng cách, dẫn đến suy hô hấp có thể gây tử vong.",
+    "citation": "Diễn tiến bệnh nhanh và khó lường ở trẻ nhỏ dưới 5 tuổi và chưa tiêm đủ các vắc xin phòng bệnh.",
+    "source_chunk_id": 0,
+    "eval_score": 0.907
+  },
+  {
+    "question": "Triệu chứng nào phổ biến khi trẻ bị viêm phế quản?",
+    "topic": "symptom",
+    "answer": "Các triệu chứng của viêm phế quản bao gồm sổ mũi, đau ngực, sốt lạnh, mệt mỏi, khò khè và đau họng. Triệu chứng ho có thể kéo dài từ 3-4 tuần.",
+    "citation": "Viêm phế quản có thể có các triệu chứng sổ mũi, đau ngực, sốt lạnh, mệt mỏi, khò khè và đau họng. Triệu chứng ho của bé có thể kéo dài kéo dài 3-4 tuần.",
+    "source_chunk_id": 1,
+    "eval_score": 0.862
+  },
+  {
+    "question": "Nguyên nhân nào thường gây ra viêm phế quản ở trẻ em?",
+    "topic": "cause",
+    "answer": "Viêm phế quản thường do virus gây ra và có thể khởi đầu sau khi mắc cảm lạnh hay cúm.",
+    "citation": "Bệnh thường do vi rút gây ra và có thể khởi đầu sau khi mắc cảm lạnh hay cúm.",
+    "source_chunk_id": 1,
+    "eval_score": 0.87
+  },
+  {
+    "question": "Ba mẹ nên làm gì để phòng ngừa viêm phổi cho trẻ?",
+    "topic": "prevention",
+    "answer": "Để phòng ngừa viêm phổi, ba mẹ cần giữ không gian sống thoáng mát sạch sẽ, vệ sinh các đồ vật thường xuyên tiếp xúc, và tiêm vắc xin phòng bệnh đầy đủ và đúng lịch.",
+    "citation": "Vì vậy, phụ huynh cần giữ không gian sống của bé thoáng mát sạch sẽ, vệ sinh những đồ vật thường tiếp xúc như tay nắm cửa, ban công, tay vịn cầu thang,... Tiêm phòng là biện pháp phòng ngừa bệnh lý hô hấp hiệu quả nhất.",
+    "source_chunk_id": 1,
+    "eval_score": 0.865
+  },
+  {
+    "question": "Trẻ em nào có nguy cơ cao mắc bệnh viêm phế quản?",
+    "topic": "risk_group",
+    "answer": "Trẻ em bị hen phế quản, dị ứng hoặc có tiền sử viêm xoang mãn tính có nguy cơ cao bị viêm phế quản.",
+    "citation": "Trẻ em bị hen phế quản hoặc dị ứng hoặc có tiền sử viêm xoang mãn tính có nguy cơ cao bị viêm phế quản.",
+    "source_chunk_id": 1,
+    "eval_score": 0.86
+  },
+  {
+    "question": "Bác sĩ cần chẩn đoán bệnh gì để phân biệt với viêm phế quản ở trẻ em?",
+    "topic": "diagnosis",
+    "answer": "Triệu chứng bệnh hen suyễn dễ nhầm lẫn với viêm phế quản, vì vậy khi trẻ bệnh, cần đưa trẻ đến gặp bác sĩ để được chẩn đoán và điều trị hợp lý.",
+    "citation": "Triệu chứng bệnh hen suyễn dễ nhầm lẫn với viêm phế quản và ngược lại, vì vậy khi bé bệnh hãy đưa bé đến gặp bác sĩ để được chẩn đoán và điều trị hợp lý.",
+    "source_chunk_id": 1,
+    "eval_score": 0.792
+  },
+  {
+    "question": "Dinh dưỡng có vai trò gì trong việc phòng ngừa bệnh hô hấp cho trẻ em?",
+    "topic": "preventive",
+    "answer": "Dinh dưỡng đóng vai trò rất quan trọng trong việc tăng cường hệ miễn dịch, giúp phòng bệnh hô hấp hiệu quả. Trẻ cần được ăn uống đa dạng thức ăn và cung cấp đầy đủ vitamin và khoáng chất.",
+    "citation": "Dinh dưỡng đóng vai trò rất quan trọng trong việc tăng cường hệ miễn dịch, phòng bệnh hô hấp hiệu quả, vì vậy trẻ cần được ăn uống đa dạng thức ăn và được cung cấp đầy đủ các loại vitamin và khoáng chất cho cơ thể.",
+    "source_chunk_id": 2,
+    "eval_score": 0.942
+  },
+  {
+    "question": "Tập luyện thể thao có lợi ích gì cho sức khỏe hô hấp của trẻ?",
+    "topic": "treatment",
+    "answer": "Tập luyện thể thao đều đặn giúp nâng cao sức khỏe và tăng cường thể lực, từ đó giúp bảo vệ trẻ khỏi các bệnh hô hấp. Cha mẹ nên khuyến khích trẻ tham gia vào các hoạt động thể chất như đạp xe và đi bộ.",
+    "citation": "Tập luyện thể thao đều đặn nâng cao sức khỏe, khuyến khích bé tham gia các hoạt động thể chất như đạp xe, đi bộ để tăng cường thể lực, sức khỏe tốt phòng bệnh hô hấp.",
+    "source_chunk_id": 2,
+    "eval_score": 0.869
+  },
+  {
+    "question": "Các loại vắc xin nào cần được tiêm để phòng bệnh hô hấp cho trẻ?",
+    "topic": "risk_group",
+    "answer": "Các loại vắc xin cần tiêm phòng cho trẻ bao gồm vắc xin cúm và vắc xin phế cầu, nhằm phòng tránh các bệnh hô hấp như viêm phổi do phế cầu gây ra.",
+    "citation": "Các loại vắc xin cần tiêm phòng như vắc xin cúm, vắc xin phế cầu phòng tránh bệnh hô hấp do phế cầu gây ra, nhất là viêm phổi.",
+    "source_chunk_id": 2,
+    "eval_score": 0.968
+  },
+  {
+    "question": "Khi nào thì cha mẹ nên đưa trẻ đi khám bác sĩ về các triệu chứng hô hấp?",
+    "topic": "symptom",
+    "answer": "Cha mẹ cần lưu ý các triệu chứng bệnh để đưa trẻ đến bác sĩ thăm khám và điều trị kịp thời, đặc biệt khi trẻ có dấu hiệu bị bệnh hô hấp như ho, khó thở hoặc sốt.",
+    "citation": "Bệnh hô hấp ở trẻ em xảy ra quanh năm, đặc biệt là khi thời tiết giao mùa. Bệnh có thể gây biến chứng nặng đến sức khỏe, do đó hãy lưu ý các triệu chứng bệnh để đưa trẻ đến bác sĩ để được thăm khám và điều trị kịp thời.",
+    "source_chunk_id": 2,
+    "eval_score": 0.876
+  },
+  {
+    "question": "Lợi ích của việc ngủ đủ giấc đối với sức khỏe hô hấp của trẻ là gì?",
+    "topic": "treatment",
+    "answer": "Ngủ đủ giấc giúp trẻ nâng cao sức đề kháng chống lại bệnh tật, bao gồm cả các bệnh hô hấp. Cha mẹ cần xây dựng thói quen ăn ngủ đúng giờ và nâng cao chất lượng giấc ngủ cho trẻ.",
+    "citation": "Đối với trẻ nhỏ, việc ngủ đủ giấc giúp cho học tập tốt và có sức đề kháng chống lại bệnh tật. Xây dựng thói quen ăn ngủ đúng giờ cho bé, ngủ đủ giấc và nâng cao chất lượng giấc ngủ mỗi ngày.",
+    "source_chunk_id": 2,
+    "eval_score": 0.867
+  },
+  {
+    "question": "Bệnh MERS là bệnh gì và nguyên nhân gây ra nó?",
+    "topic": "cause",
+    "answer": "Bệnh hội chứng hô hấp Trung Đông (MERS) là một bệnh nhiễm trùng đường hô hấp cấp tính do virus MERS-CoV gây ra.",
+    "citation": "Bệnh hội chứng hô hấp Trung Đông (MERS) là một bệnh nhiễm trùng đường hô hấp cấp tính do virus MERS-CoV gây ra.",
+    "source_chunk_id": 3,
+    "eval_score": 0.939
+  },
+  {
+    "question": "Acetylcystein có tác dụng gì trong điều trị bệnh liên quan đến đường hô hấp?",
+    "topic": "treatment",
+    "answer": "Acetylcystein là thuốc được sử dụng phổ biến để điều trị các bệnh liên quan đến đường hô hấp với tác dụng tiêu chất nhầy, giúp cải thiện nhanh chóng tình trạng sức khỏe của người bệnh.",
+    "citation": "Acetylcystein là thuốc được sử dụng phổ biến để điều trị các bệnh liên quan đến đường hô hấp. Thuốc này loại có tác dụng tiêu chất nhầy, giúp cải thiện nhanh chóng tình trạng sức khỏe của người bệnh.",
+    "source_chunk_id": 3,
+    "eval_score": 0.935
+  },
+  {
+    "question": "Làm thế nào để phòng ngừa bệnh hô hấp khi giao mùa?",
+    "topic": "prevention",
+    "answer": "Việc bổ sung các loại vitamin cần thiết là vô cùng quan trọng để tăng cường sức đề kháng và bảo vệ sức khỏe trong mùa giao mùa.",
+    "citation": "Để tăng cường sức đề kháng và bảo vệ sức khỏe, việc bổ sung các loại vitamin cần thiết là vô cùng quan trọng.",
+    "source_chunk_id": 3,
+    "eval_score": 0.815
+  }
+]
